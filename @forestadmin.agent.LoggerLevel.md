@@ -20,7 +20,7 @@ Logger Level
 
 #### Defined in
 
-[packages/agent/src/types.ts:5](https://github.com/ForestAdmin/agent-nodejs/blob/c0b2f95/packages/agent/src/types.ts#L5)
+[packages/agent/src/types.ts:5](https://github.com/ForestAdmin/agent-nodejs/blob/7e3f68f/packages/agent/src/types.ts#L5)
 
 ___
 
@@ -30,7 +30,7 @@ ___
 
 #### Defined in
 
-[packages/agent/src/types.ts:3](https://github.com/ForestAdmin/agent-nodejs/blob/c0b2f95/packages/agent/src/types.ts#L3)
+[packages/agent/src/types.ts:3](https://github.com/ForestAdmin/agent-nodejs/blob/7e3f68f/packages/agent/src/types.ts#L3)
 
 ___
 
@@ -40,4 +40,4 @@ ___
 
 #### Defined in
 
-[packages/agent/src/types.ts:4](https://github.com/ForestAdmin/agent-nodejs/blob/c0b2f95/packages/agent/src/types.ts#L4)
+[packages/agent/src/types.ts:4](https://github.com/ForestAdmin/agent-nodejs/blob/7e3f68f/packages/agent/src/types.ts#L4)
