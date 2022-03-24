@@ -128,7 +128,7 @@ ___
 
 #### Inherited from
 
-Array.\_\_@species@57483
+Array.\_\_@species@57475
 
 #### Defined in
 
@@ -146,7 +146,7 @@ node_modules/typescript/lib/lib.es2015.symbol.wellknown.d.ts:314
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/sort/index.ts:8](https://github.com/ForestAdmin/agent-nodejs/blob/3a00feb/packages/datasource-toolkit/src/interfaces/query/sort/index.ts#L8)
+[packages/datasource-toolkit/src/interfaces/query/sort/index.ts:8](https://github.com/ForestAdmin/agent-nodejs/blob/f8b83d0/packages/datasource-toolkit/src/interfaces/query/sort/index.ts#L8)
 
 ## Methods
 
@@ -162,7 +162,7 @@ Iterator
 
 #### Inherited from
 
-Array.\_\_@iterator@56972
+Array.\_\_@iterator@56964
 
 #### Defined in
 
@@ -193,7 +193,7 @@ when they will be absent when used in a 'with' statement.
 
 #### Inherited from
 
-Array.\_\_@unscopables@56974
+Array.\_\_@unscopables@56966
 
 #### Defined in
 
@@ -217,7 +217,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/sort/index.ts:41](https://github.com/ForestAdmin/agent-nodejs/blob/3a00feb/packages/datasource-toolkit/src/interfaces/query/sort/index.ts#L41)
+[packages/datasource-toolkit/src/interfaces/query/sort/index.ts:41](https://github.com/ForestAdmin/agent-nodejs/blob/f8b83d0/packages/datasource-toolkit/src/interfaces/query/sort/index.ts#L41)
 
 ___
 
@@ -732,7 +732,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/sort/index.ts:24](https://github.com/ForestAdmin/agent-nodejs/blob/3a00feb/packages/datasource-toolkit/src/interfaces/query/sort/index.ts#L24)
+[packages/datasource-toolkit/src/interfaces/query/sort/index.ts:24](https://github.com/ForestAdmin/agent-nodejs/blob/f8b83d0/packages/datasource-toolkit/src/interfaces/query/sort/index.ts#L24)
 
 ___
 
@@ -858,7 +858,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/sort/index.ts:18](https://github.com/ForestAdmin/agent-nodejs/blob/3a00feb/packages/datasource-toolkit/src/interfaces/query/sort/index.ts#L18)
+[packages/datasource-toolkit/src/interfaces/query/sort/index.ts:18](https://github.com/ForestAdmin/agent-nodejs/blob/f8b83d0/packages/datasource-toolkit/src/interfaces/query/sort/index.ts#L18)
 
 ___
 
@@ -1077,7 +1077,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/sort/index.ts:12](https://github.com/ForestAdmin/agent-nodejs/blob/3a00feb/packages/datasource-toolkit/src/interfaces/query/sort/index.ts#L12)
+[packages/datasource-toolkit/src/interfaces/query/sort/index.ts:12](https://github.com/ForestAdmin/agent-nodejs/blob/f8b83d0/packages/datasource-toolkit/src/interfaces/query/sort/index.ts#L12)
 
 ___
 
@@ -1311,7 +1311,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/sort/index.ts:28](https://github.com/ForestAdmin/agent-nodejs/blob/3a00feb/packages/datasource-toolkit/src/interfaces/query/sort/index.ts#L28)
+[packages/datasource-toolkit/src/interfaces/query/sort/index.ts:28](https://github.com/ForestAdmin/agent-nodejs/blob/f8b83d0/packages/datasource-toolkit/src/interfaces/query/sort/index.ts#L28)
 
 ___
 

@@ -46,7 +46,7 @@ BaseDataSource&lt;SequelizeCollection\&gt;.constructor
 
 #### Defined in
 
-[packages/datasource-sequelize/src/datasource.ts:10](https://github.com/ForestAdmin/agent-nodejs/blob/3a00feb/packages/datasource-sequelize/src/datasource.ts#L10)
+[packages/datasource-sequelize/src/datasource.ts:10](https://github.com/ForestAdmin/agent-nodejs/blob/f8b83d0/packages/datasource-sequelize/src/datasource.ts#L10)
 
 ## Properties
 
@@ -74,7 +74,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-sequelize/src/datasource.ts:8](https://github.com/ForestAdmin/agent-nodejs/blob/3a00feb/packages/datasource-sequelize/src/datasource.ts#L8)
+[packages/datasource-sequelize/src/datasource.ts:8](https://github.com/ForestAdmin/agent-nodejs/blob/f8b83d0/packages/datasource-sequelize/src/datasource.ts#L8)
 
 ## Accessors
 
