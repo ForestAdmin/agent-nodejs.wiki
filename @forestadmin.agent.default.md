@@ -23,10 +23,14 @@ new AgentBuilder(options)
 
 - [action](../wiki/@forestadmin.agent.default#action)
 - [compositeDatasource](../wiki/@forestadmin.agent.default#compositedatasource)
-- [computed](../wiki/@forestadmin.agent.default#computed)
+- [earlyComputed](../wiki/@forestadmin.agent.default#earlycomputed)
+- [earlyOpEmulate](../wiki/@forestadmin.agent.default#earlyopemulate)
+- [earlyOpReplace](../wiki/@forestadmin.agent.default#earlyopreplace)
 - [forestAdminHttpDriver](../wiki/@forestadmin.agent.default#forestadminhttpdriver)
-- [operatorEmulate](../wiki/@forestadmin.agent.default#operatoremulate)
-- [operatorReplace](../wiki/@forestadmin.agent.default#operatorreplace)
+- [jointure](../wiki/@forestadmin.agent.default#jointure)
+- [lateComputed](../wiki/@forestadmin.agent.default#latecomputed)
+- [lateOpEmulate](../wiki/@forestadmin.agent.default#lateopemulate)
+- [lateOpReplace](../wiki/@forestadmin.agent.default#lateopreplace)
 - [publication](../wiki/@forestadmin.agent.default#publication)
 - [rename](../wiki/@forestadmin.agent.default#rename)
 - [search](../wiki/@forestadmin.agent.default#search)
@@ -76,7 +80,7 @@ new AgentBuilder(options)
 
 #### Defined in
 
-[packages/agent/src/builder/agent.ts:88](https://github.com/ForestAdmin/agent-nodejs/blob/4660c13/packages/agent/src/builder/agent.ts#L88)
+[packages/agent/src/builder/agent.ts:90](https://github.com/ForestAdmin/agent-nodejs/blob/b6be495/packages/agent/src/builder/agent.ts#L90)
 
 ## Properties
 
@@ -86,7 +90,7 @@ new AgentBuilder(options)
 
 #### Defined in
 
-[packages/agent/src/builder/agent.ts:52](https://github.com/ForestAdmin/agent-nodejs/blob/4660c13/packages/agent/src/builder/agent.ts#L52)
+[packages/agent/src/builder/agent.ts:50](https://github.com/ForestAdmin/agent-nodejs/blob/b6be495/packages/agent/src/builder/agent.ts#L50)
 
 ___
 
@@ -96,17 +100,37 @@ ___
 
 #### Defined in
 
-[packages/agent/src/builder/agent.ts:34](https://github.com/ForestAdmin/agent-nodejs/blob/4660c13/packages/agent/src/builder/agent.ts#L34)
+[packages/agent/src/builder/agent.ts:35](https://github.com/ForestAdmin/agent-nodejs/blob/b6be495/packages/agent/src/builder/agent.ts#L35)
 
 ___
 
-### computed
+### earlyComputed
 
-• **computed**: `default`<`default`\>
+• **earlyComputed**: `default`<`default`\>
 
 #### Defined in
 
-[packages/agent/src/builder/agent.ts:40](https://github.com/ForestAdmin/agent-nodejs/blob/4660c13/packages/agent/src/builder/agent.ts#L40)
+[packages/agent/src/builder/agent.ts:37](https://github.com/ForestAdmin/agent-nodejs/blob/b6be495/packages/agent/src/builder/agent.ts#L37)
+
+___
+
+### earlyOpEmulate
+
+• **earlyOpEmulate**: `default`<`default`\>
+
+#### Defined in
+
+[packages/agent/src/builder/agent.ts:38](https://github.com/ForestAdmin/agent-nodejs/blob/b6be495/packages/agent/src/builder/agent.ts#L38)
+
+___
+
+### earlyOpReplace
+
+• **earlyOpReplace**: `default`<`default`\>
+
+#### Defined in
+
+[packages/agent/src/builder/agent.ts:39](https://github.com/ForestAdmin/agent-nodejs/blob/b6be495/packages/agent/src/builder/agent.ts#L39)
 
 ___
 
@@ -116,27 +140,47 @@ ___
 
 #### Defined in
 
-[packages/agent/src/builder/agent.ts:54](https://github.com/ForestAdmin/agent-nodejs/blob/4660c13/packages/agent/src/builder/agent.ts#L54)
+[packages/agent/src/builder/agent.ts:56](https://github.com/ForestAdmin/agent-nodejs/blob/b6be495/packages/agent/src/builder/agent.ts#L56)
 
 ___
 
-### operatorEmulate
+### jointure
 
-• **operatorEmulate**: `default`<`default`\>
+• **jointure**: `default`<`default`\>
 
 #### Defined in
 
-[packages/agent/src/builder/agent.ts:36](https://github.com/ForestAdmin/agent-nodejs/blob/4660c13/packages/agent/src/builder/agent.ts#L36)
+[packages/agent/src/builder/agent.ts:41](https://github.com/ForestAdmin/agent-nodejs/blob/b6be495/packages/agent/src/builder/agent.ts#L41)
 
 ___
 
-### operatorReplace
+### lateComputed
 
-• **operatorReplace**: `default`<`default`\>
+• **lateComputed**: `default`<`default`\>
 
 #### Defined in
 
-[packages/agent/src/builder/agent.ts:38](https://github.com/ForestAdmin/agent-nodejs/blob/4660c13/packages/agent/src/builder/agent.ts#L38)
+[packages/agent/src/builder/agent.ts:43](https://github.com/ForestAdmin/agent-nodejs/blob/b6be495/packages/agent/src/builder/agent.ts#L43)
+
+___
+
+### lateOpEmulate
+
+• **lateOpEmulate**: `default`<`default`\>
+
+#### Defined in
+
+[packages/agent/src/builder/agent.ts:44](https://github.com/ForestAdmin/agent-nodejs/blob/b6be495/packages/agent/src/builder/agent.ts#L44)
+
+___
+
+### lateOpReplace
+
+• **lateOpReplace**: `default`<`default`\>
+
+#### Defined in
+
+[packages/agent/src/builder/agent.ts:45](https://github.com/ForestAdmin/agent-nodejs/blob/b6be495/packages/agent/src/builder/agent.ts#L45)
 
 ___
 
@@ -146,7 +190,7 @@ ___
 
 #### Defined in
 
-[packages/agent/src/builder/agent.ts:46](https://github.com/ForestAdmin/agent-nodejs/blob/4660c13/packages/agent/src/builder/agent.ts#L46)
+[packages/agent/src/builder/agent.ts:54](https://github.com/ForestAdmin/agent-nodejs/blob/b6be495/packages/agent/src/builder/agent.ts#L54)
 
 ___
 
@@ -156,7 +200,7 @@ ___
 
 #### Defined in
 
-[packages/agent/src/builder/agent.ts:44](https://github.com/ForestAdmin/agent-nodejs/blob/4660c13/packages/agent/src/builder/agent.ts#L44)
+[packages/agent/src/builder/agent.ts:53](https://github.com/ForestAdmin/agent-nodejs/blob/b6be495/packages/agent/src/builder/agent.ts#L53)
 
 ___
 
@@ -166,7 +210,7 @@ ___
 
 #### Defined in
 
-[packages/agent/src/builder/agent.ts:50](https://github.com/ForestAdmin/agent-nodejs/blob/4660c13/packages/agent/src/builder/agent.ts#L50)
+[packages/agent/src/builder/agent.ts:51](https://github.com/ForestAdmin/agent-nodejs/blob/b6be495/packages/agent/src/builder/agent.ts#L51)
 
 ___
 
@@ -176,7 +220,7 @@ ___
 
 #### Defined in
 
-[packages/agent/src/builder/agent.ts:42](https://github.com/ForestAdmin/agent-nodejs/blob/4660c13/packages/agent/src/builder/agent.ts#L42)
+[packages/agent/src/builder/agent.ts:49](https://github.com/ForestAdmin/agent-nodejs/blob/b6be495/packages/agent/src/builder/agent.ts#L49)
 
 ___
 
@@ -186,7 +230,7 @@ ___
 
 #### Defined in
 
-[packages/agent/src/builder/agent.ts:48](https://github.com/ForestAdmin/agent-nodejs/blob/4660c13/packages/agent/src/builder/agent.ts#L48)
+[packages/agent/src/builder/agent.ts:47](https://github.com/ForestAdmin/agent-nodejs/blob/b6be495/packages/agent/src/builder/agent.ts#L47)
 
 ## Accessors
 
@@ -209,7 +253,7 @@ const server = http.createServer(agent.httpCallback);
 
 #### Defined in
 
-[packages/agent/src/builder/agent.ts:65](https://github.com/ForestAdmin/agent-nodejs/blob/4660c13/packages/agent/src/builder/agent.ts#L65)
+[packages/agent/src/builder/agent.ts:67](https://github.com/ForestAdmin/agent-nodejs/blob/b6be495/packages/agent/src/builder/agent.ts#L67)
 
 ## Methods
 
@@ -231,7 +275,7 @@ Add a datasource
 
 #### Defined in
 
-[packages/agent/src/builder/agent.ts:117](https://github.com/ForestAdmin/agent-nodejs/blob/4660c13/packages/agent/src/builder/agent.ts#L117)
+[packages/agent/src/builder/agent.ts:119](https://github.com/ForestAdmin/agent-nodejs/blob/b6be495/packages/agent/src/builder/agent.ts#L119)
 
 ___
 
@@ -259,7 +303,7 @@ Allow to interact with a decorated collection
 
 #### Defined in
 
-[packages/agent/src/builder/agent.ts:135](https://github.com/ForestAdmin/agent-nodejs/blob/4660c13/packages/agent/src/builder/agent.ts#L135)
+[packages/agent/src/builder/agent.ts:137](https://github.com/ForestAdmin/agent-nodejs/blob/b6be495/packages/agent/src/builder/agent.ts#L137)
 
 ___
 
@@ -275,7 +319,7 @@ Start the agent.
 
 #### Defined in
 
-[packages/agent/src/builder/agent.ts:146](https://github.com/ForestAdmin/agent-nodejs/blob/4660c13/packages/agent/src/builder/agent.ts#L146)
+[packages/agent/src/builder/agent.ts:148](https://github.com/ForestAdmin/agent-nodejs/blob/b6be495/packages/agent/src/builder/agent.ts#L148)
 
 ___
 
@@ -291,4 +335,4 @@ Stop the agent gracefully.
 
 #### Defined in
 
-[packages/agent/src/builder/agent.ts:153](https://github.com/ForestAdmin/agent-nodejs/blob/4660c13/packages/agent/src/builder/agent.ts#L153)
+[packages/agent/src/builder/agent.ts:155](https://github.com/ForestAdmin/agent-nodejs/blob/b6be495/packages/agent/src/builder/agent.ts#L155)

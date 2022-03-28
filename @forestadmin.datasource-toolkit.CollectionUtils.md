@@ -11,9 +11,9 @@
 ### Methods
 
 - [aggregateRelation](../wiki/@forestadmin.datasource-toolkit.CollectionUtils#aggregaterelation)
-- [getCollectionFromToManyRelation](../wiki/@forestadmin.datasource-toolkit.CollectionUtils#getcollectionfromtomanyrelation)
 - [getFieldSchema](../wiki/@forestadmin.datasource-toolkit.CollectionUtils#getfieldschema)
 - [getInverseRelation](../wiki/@forestadmin.datasource-toolkit.CollectionUtils#getinverserelation)
+- [getValue](../wiki/@forestadmin.datasource-toolkit.CollectionUtils#getvalue)
 - [listRelation](../wiki/@forestadmin.datasource-toolkit.CollectionUtils#listrelation)
 
 ## Constructors
@@ -26,7 +26,7 @@
 
 ### aggregateRelation
 
-▸ `Static` **aggregateRelation**(`collection`, `id`, `relationName`, `paginatedFilter`, `aggregation`): `Promise`<[`AggregateResult`](../wiki/@forestadmin.datasource-toolkit#aggregateresult)[]\>
+▸ `Static` **aggregateRelation**(`collection`, `id`, `relationName`, `foreignFilter`, `aggregation`, `limit?`): `Promise`<[`AggregateResult`](../wiki/@forestadmin.datasource-toolkit#aggregateresult)[]\>
 
 #### Parameters
 
@@ -35,8 +35,9 @@
 | `collection` | [`Collection`](../wiki/@forestadmin.datasource-toolkit.Collection) |
 | `id` | [`CompositeId`](../wiki/@forestadmin.datasource-toolkit#compositeid) |
 | `relationName` | `string` |
-| `paginatedFilter` | [`PaginatedFilter`](../wiki/@forestadmin.datasource-toolkit.PaginatedFilter) |
+| `foreignFilter` | [`PaginatedFilter`](../wiki/@forestadmin.datasource-toolkit.PaginatedFilter) |
 | `aggregation` | [`Aggregation`](../wiki/@forestadmin.datasource-toolkit.Aggregation) |
+| `limit?` | `number` |
 
 #### Returns
 
@@ -44,28 +45,7 @@
 
 #### Defined in
 
-[packages/datasource-toolkit/src/utils/collection.ts:113](https://github.com/ForestAdmin/agent-nodejs/blob/4660c13/packages/datasource-toolkit/src/utils/collection.ts#L113)
-
-___
-
-### getCollectionFromToManyRelation
-
-▸ `Static` **getCollectionFromToManyRelation**(`collection`, `relation`): [`Collection`](../wiki/@forestadmin.datasource-toolkit.Collection)
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `collection` | [`Collection`](../wiki/@forestadmin.datasource-toolkit.Collection) |
-| `relation` | [`OneToManySchema`](../wiki/@forestadmin.datasource-toolkit#onetomanyschema) \| [`ManyToManySchema`](../wiki/@forestadmin.datasource-toolkit#manytomanyschema) |
-
-#### Returns
-
-[`Collection`](../wiki/@forestadmin.datasource-toolkit.Collection)
-
-#### Defined in
-
-[packages/datasource-toolkit/src/utils/collection.ts:143](https://github.com/ForestAdmin/agent-nodejs/blob/4660c13/packages/datasource-toolkit/src/utils/collection.ts#L143)
+[packages/datasource-toolkit/src/utils/collection.ts:106](https://github.com/ForestAdmin/agent-nodejs/blob/b6be495/packages/datasource-toolkit/src/utils/collection.ts#L106)
 
 ___
 
@@ -86,7 +66,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/utils/collection.ts:19](https://github.com/ForestAdmin/agent-nodejs/blob/4660c13/packages/datasource-toolkit/src/utils/collection.ts#L19)
+[packages/datasource-toolkit/src/utils/collection.ts:13](https://github.com/ForestAdmin/agent-nodejs/blob/b6be495/packages/datasource-toolkit/src/utils/collection.ts#L13)
 
 ___
 
@@ -107,13 +87,35 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/utils/collection.ts:48](https://github.com/ForestAdmin/agent-nodejs/blob/4660c13/packages/datasource-toolkit/src/utils/collection.ts#L48)
+[packages/datasource-toolkit/src/utils/collection.ts:42](https://github.com/ForestAdmin/agent-nodejs/blob/b6be495/packages/datasource-toolkit/src/utils/collection.ts#L42)
+
+___
+
+### getValue
+
+▸ `Static` **getValue**(`collection`, `id`, `field`): `Promise`<`unknown`\>
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `collection` | [`Collection`](../wiki/@forestadmin.datasource-toolkit.Collection) |
+| `id` | [`CompositeId`](../wiki/@forestadmin.datasource-toolkit#compositeid) |
+| `field` | `string` |
+
+#### Returns
+
+`Promise`<`unknown`\>
+
+#### Defined in
+
+[packages/datasource-toolkit/src/utils/collection.ts:147](https://github.com/ForestAdmin/agent-nodejs/blob/b6be495/packages/datasource-toolkit/src/utils/collection.ts#L147)
 
 ___
 
 ### listRelation
 
-▸ `Static` **listRelation**(`collection`, `id`, `relationName`, `paginatedFilter`, `projection`): `Promise`<[`RecordData`](../wiki/@forestadmin.datasource-toolkit#recorddata)[]\>
+▸ `Static` **listRelation**(`collection`, `id`, `relationName`, `foreignFilter`, `projection`): `Promise`<[`RecordData`](../wiki/@forestadmin.datasource-toolkit#recorddata)[]\>
 
 #### Parameters
 
@@ -122,7 +124,7 @@ ___
 | `collection` | [`Collection`](../wiki/@forestadmin.datasource-toolkit.Collection) |
 | `id` | [`CompositeId`](../wiki/@forestadmin.datasource-toolkit#compositeid) |
 | `relationName` | `string` |
-| `paginatedFilter` | [`PaginatedFilter`](../wiki/@forestadmin.datasource-toolkit.PaginatedFilter) |
+| `foreignFilter` | [`PaginatedFilter`](../wiki/@forestadmin.datasource-toolkit.PaginatedFilter) |
 | `projection` | [`Projection`](../wiki/@forestadmin.datasource-toolkit.Projection) |
 
 #### Returns
@@ -131,4 +133,4 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/utils/collection.ts:80](https://github.com/ForestAdmin/agent-nodejs/blob/4660c13/packages/datasource-toolkit/src/utils/collection.ts#L80)
+[packages/datasource-toolkit/src/utils/collection.ts:74](https://github.com/ForestAdmin/agent-nodejs/blob/b6be495/packages/datasource-toolkit/src/utils/collection.ts#L74)

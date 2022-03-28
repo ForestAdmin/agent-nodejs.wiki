@@ -10,7 +10,6 @@
 
 ### Methods
 
-- [getForeignKeyName](../wiki/@forestadmin.datasource-toolkit.SchemaUtils#getforeignkeyname)
 - [getPrimaryKeys](../wiki/@forestadmin.datasource-toolkit.SchemaUtils#getprimarykeys)
 - [getToManyRelation](../wiki/@forestadmin.datasource-toolkit.SchemaUtils#gettomanyrelation)
 - [isSolelyForeignKey](../wiki/@forestadmin.datasource-toolkit.SchemaUtils#issolelyforeignkey)
@@ -22,27 +21,6 @@
 • **new SchemaUtils**()
 
 ## Methods
-
-### getForeignKeyName
-
-▸ `Static` **getForeignKeyName**(`schema`, `relationName`): `string`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `schema` | [`CollectionSchema`](../wiki/@forestadmin.datasource-toolkit#collectionschema) |
-| `relationName` | `string` |
-
-#### Returns
-
-`string`
-
-#### Defined in
-
-[packages/datasource-toolkit/src/utils/schema.ts:10](https://github.com/ForestAdmin/agent-nodejs/blob/4660c13/packages/datasource-toolkit/src/utils/schema.ts#L10)
-
-___
 
 ### getPrimaryKeys
 
@@ -60,7 +38,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/utils/schema.ts:16](https://github.com/ForestAdmin/agent-nodejs/blob/4660c13/packages/datasource-toolkit/src/utils/schema.ts#L16)
+[packages/datasource-toolkit/src/utils/schema.ts:9](https://github.com/ForestAdmin/agent-nodejs/blob/b6be495/packages/datasource-toolkit/src/utils/schema.ts#L9)
 
 ___
 
@@ -81,7 +59,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/utils/schema.ts:36](https://github.com/ForestAdmin/agent-nodejs/blob/4660c13/packages/datasource-toolkit/src/utils/schema.ts#L36)
+[packages/datasource-toolkit/src/utils/schema.ts:29](https://github.com/ForestAdmin/agent-nodejs/blob/b6be495/packages/datasource-toolkit/src/utils/schema.ts#L29)
 
 ___
 
@@ -102,4 +80,4 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/utils/schema.ts:24](https://github.com/ForestAdmin/agent-nodejs/blob/4660c13/packages/datasource-toolkit/src/utils/schema.ts#L24)
+[packages/datasource-toolkit/src/utils/schema.ts:17](https://github.com/ForestAdmin/agent-nodejs/blob/b6be495/packages/datasource-toolkit/src/utils/schema.ts#L17)

@@ -22,8 +22,13 @@
 - [segment](../wiki/@forestadmin.datasource-toolkit.Filter#segment)
 - [timezone](../wiki/@forestadmin.datasource-toolkit.Filter#timezone)
 
+### Accessors
+
+- [isNestable](../wiki/@forestadmin.datasource-toolkit.Filter#isnestable)
+
 ### Methods
 
+- [nest](../wiki/@forestadmin.datasource-toolkit.Filter#nest)
 - [override](../wiki/@forestadmin.datasource-toolkit.Filter#override)
 
 ## Constructors
@@ -40,7 +45,7 @@
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts:18](https://github.com/ForestAdmin/agent-nodejs/blob/4660c13/packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts#L18)
+[packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts:22](https://github.com/ForestAdmin/agent-nodejs/blob/b6be495/packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts#L22)
 
 ## Properties
 
@@ -50,7 +55,7 @@
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts:12](https://github.com/ForestAdmin/agent-nodejs/blob/4660c13/packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts#L12)
+[packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts:12](https://github.com/ForestAdmin/agent-nodejs/blob/b6be495/packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts#L12)
 
 ___
 
@@ -60,7 +65,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts:13](https://github.com/ForestAdmin/agent-nodejs/blob/4660c13/packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts#L13)
+[packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts:13](https://github.com/ForestAdmin/agent-nodejs/blob/b6be495/packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts#L13)
 
 ___
 
@@ -70,7 +75,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts:14](https://github.com/ForestAdmin/agent-nodejs/blob/4660c13/packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts#L14)
+[packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts:14](https://github.com/ForestAdmin/agent-nodejs/blob/b6be495/packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts#L14)
 
 ___
 
@@ -80,7 +85,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts:15](https://github.com/ForestAdmin/agent-nodejs/blob/4660c13/packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts#L15)
+[packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts:15](https://github.com/ForestAdmin/agent-nodejs/blob/b6be495/packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts#L15)
 
 ___
 
@@ -90,9 +95,43 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts:16](https://github.com/ForestAdmin/agent-nodejs/blob/4660c13/packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts#L16)
+[packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts:16](https://github.com/ForestAdmin/agent-nodejs/blob/b6be495/packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts#L16)
+
+## Accessors
+
+### isNestable
+
+• `get` **isNestable**(): `boolean`
+
+#### Returns
+
+`boolean`
+
+#### Defined in
+
+[packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts:18](https://github.com/ForestAdmin/agent-nodejs/blob/b6be495/packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts#L18)
 
 ## Methods
+
+### nest
+
+▸ **nest**(`prefix`): [`Filter`](../wiki/@forestadmin.datasource-toolkit.Filter)
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `prefix` | `string` |
+
+#### Returns
+
+[`Filter`](../wiki/@forestadmin.datasource-toolkit.Filter)
+
+#### Defined in
+
+[packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts:34](https://github.com/ForestAdmin/agent-nodejs/blob/b6be495/packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts#L34)
+
+___
 
 ### override
 
@@ -110,4 +149,4 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts:26](https://github.com/ForestAdmin/agent-nodejs/blob/4660c13/packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts#L26)
+[packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts:30](https://github.com/ForestAdmin/agent-nodejs/blob/b6be495/packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts#L30)
