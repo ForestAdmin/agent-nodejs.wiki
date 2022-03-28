@@ -38,7 +38,7 @@
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:24](https://github.com/ForestAdmin/agent-nodejs/blob/b6be495/packages/agent/src/builder/collection.ts#L24)
+[packages/agent/src/builder/collection.ts:24](https://github.com/ForestAdmin/agent-nodejs/blob/5fa24e1/packages/agent/src/builder/collection.ts#L24)
 
 ## Methods
 
@@ -67,7 +67,7 @@ As for all the emulation method, the field filtering will be done in-memory.
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:267](https://github.com/ForestAdmin/agent-nodejs/blob/b6be495/packages/agent/src/builder/collection.ts#L267)
+[packages/agent/src/builder/collection.ts:267](https://github.com/ForestAdmin/agent-nodejs/blob/5fa24e1/packages/agent/src/builder/collection.ts#L267)
 
 ___
 
@@ -95,7 +95,7 @@ As for all the emulation method, the field sorting will be done in-memory.
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:228](https://github.com/ForestAdmin/agent-nodejs/blob/b6be495/packages/agent/src/builder/collection.ts#L228)
+[packages/agent/src/builder/collection.ts:228](https://github.com/ForestAdmin/agent-nodejs/blob/5fa24e1/packages/agent/src/builder/collection.ts#L228)
 
 ___
 
@@ -128,7 +128,7 @@ Allow to provide an implementation for a specific operator on a specific field.
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:287](https://github.com/ForestAdmin/agent-nodejs/blob/b6be495/packages/agent/src/builder/collection.ts#L287)
+[packages/agent/src/builder/collection.ts:287](https://github.com/ForestAdmin/agent-nodejs/blob/5fa24e1/packages/agent/src/builder/collection.ts#L287)
 
 ___
 
@@ -162,7 +162,7 @@ Allow to provide an implementation for the sorting.
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:249](https://github.com/ForestAdmin/agent-nodejs/blob/b6be495/packages/agent/src/builder/collection.ts#L249)
+[packages/agent/src/builder/collection.ts:249](https://github.com/ForestAdmin/agent-nodejs/blob/5fa24e1/packages/agent/src/builder/collection.ts#L249)
 
 ___
 
@@ -192,7 +192,7 @@ Import a field from a many to one or one to one relation.
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:39](https://github.com/ForestAdmin/agent-nodejs/blob/b6be495/packages/agent/src/builder/collection.ts#L39)
+[packages/agent/src/builder/collection.ts:39](https://github.com/ForestAdmin/agent-nodejs/blob/5fa24e1/packages/agent/src/builder/collection.ts#L39)
 
 ___
 
@@ -219,7 +219,7 @@ Publish an array of fields by setting its visibility to true.
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:83](https://github.com/ForestAdmin/agent-nodejs/blob/b6be495/packages/agent/src/builder/collection.ts#L83)
+[packages/agent/src/builder/collection.ts:83](https://github.com/ForestAdmin/agent-nodejs/blob/5fa24e1/packages/agent/src/builder/collection.ts#L83)
 
 ___
 
@@ -252,7 +252,7 @@ return responseBuilder.success(`Is live!`);
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:119](https://github.com/ForestAdmin/agent-nodejs/blob/b6be495/packages/agent/src/builder/collection.ts#L119)
+[packages/agent/src/builder/collection.ts:119](https://github.com/ForestAdmin/agent-nodejs/blob/5fa24e1/packages/agent/src/builder/collection.ts#L119)
 
 ___
 
@@ -284,7 +284,7 @@ Register a new field on the collection.
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:138](https://github.com/ForestAdmin/agent-nodejs/blob/b6be495/packages/agent/src/builder/collection.ts#L138)
+[packages/agent/src/builder/collection.ts:138](https://github.com/ForestAdmin/agent-nodejs/blob/5fa24e1/packages/agent/src/builder/collection.ts#L138)
 
 ___
 
@@ -316,7 +316,7 @@ Create a jointure between two collections.
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:191](https://github.com/ForestAdmin/agent-nodejs/blob/b6be495/packages/agent/src/builder/collection.ts#L191)
+[packages/agent/src/builder/collection.ts:191](https://github.com/ForestAdmin/agent-nodejs/blob/5fa24e1/packages/agent/src/builder/collection.ts#L191)
 
 ___
 
@@ -347,7 +347,7 @@ Register a new segment on the collection.
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:210](https://github.com/ForestAdmin/agent-nodejs/blob/b6be495/packages/agent/src/builder/collection.ts#L210)
+[packages/agent/src/builder/collection.ts:210](https://github.com/ForestAdmin/agent-nodejs/blob/5fa24e1/packages/agent/src/builder/collection.ts#L210)
 
 ___
 
@@ -375,7 +375,7 @@ Allow to rename a field of a given collection.
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:69](https://github.com/ForestAdmin/agent-nodejs/blob/b6be495/packages/agent/src/builder/collection.ts#L69)
+[packages/agent/src/builder/collection.ts:69](https://github.com/ForestAdmin/agent-nodejs/blob/5fa24e1/packages/agent/src/builder/collection.ts#L69)
 
 ___
 
@@ -402,4 +402,4 @@ Unpublish an array of fields by setting its visibility to false.
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:98](https://github.com/ForestAdmin/agent-nodejs/blob/b6be495/packages/agent/src/builder/collection.ts#L98)
+[packages/agent/src/builder/collection.ts:98](https://github.com/ForestAdmin/agent-nodejs/blob/5fa24e1/packages/agent/src/builder/collection.ts#L98)
