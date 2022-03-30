@@ -6,7 +6,7 @@
 
 | Name | Type |
 | :------ | :------ |
-| `T` | extends [`Collection`](../wiki/@forestadmin.datasource-toolkit.Collection) |
+| `T` | extends [`Collection`](../wiki/@forestadmin.datasource-toolkit.Collection) = [`Collection`](../wiki/@forestadmin.datasource-toolkit.Collection) |
 
 ## Hierarchy
 
@@ -47,7 +47,7 @@
 
 | Name | Type |
 | :------ | :------ |
-| `T` | extends [`Collection`](../wiki/@forestadmin.datasource-toolkit.Collection) |
+| `T` | extends [`Collection`](../wiki/@forestadmin.datasource-toolkit.Collection) = [`Collection`](../wiki/@forestadmin.datasource-toolkit.Collection) |
 
 ## Properties
 
@@ -61,7 +61,7 @@
 
 #### Defined in
 
-[packages/datasource-toolkit/src/base-datasource.ts:4](https://github.com/ForestAdmin/agent-nodejs/blob/c3f319a/packages/datasource-toolkit/src/base-datasource.ts#L4)
+[packages/datasource-toolkit/src/base-datasource.ts:4](https://github.com/ForestAdmin/agent-nodejs/blob/6355fcd/packages/datasource-toolkit/src/base-datasource.ts#L4)
 
 ## Accessors
 
@@ -79,7 +79,7 @@ DataSource.collections
 
 #### Defined in
 
-[packages/datasource-toolkit/src/base-datasource.ts:6](https://github.com/ForestAdmin/agent-nodejs/blob/c3f319a/packages/datasource-toolkit/src/base-datasource.ts#L6)
+[packages/datasource-toolkit/src/base-datasource.ts:6](https://github.com/ForestAdmin/agent-nodejs/blob/6355fcd/packages/datasource-toolkit/src/base-datasource.ts#L6)
 
 ## Methods
 
@@ -103,7 +103,7 @@ DataSource.collections
 
 #### Defined in
 
-[packages/datasource-toolkit/src/base-datasource.ts:18](https://github.com/ForestAdmin/agent-nodejs/blob/c3f319a/packages/datasource-toolkit/src/base-datasource.ts#L18)
+[packages/datasource-toolkit/src/base-datasource.ts:18](https://github.com/ForestAdmin/agent-nodejs/blob/6355fcd/packages/datasource-toolkit/src/base-datasource.ts#L18)
 
 ___
 
@@ -127,4 +127,4 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/base-datasource.ts:10](https://github.com/ForestAdmin/agent-nodejs/blob/c3f319a/packages/datasource-toolkit/src/base-datasource.ts#L10)
+[packages/datasource-toolkit/src/base-datasource.ts:10](https://github.com/ForestAdmin/agent-nodejs/blob/6355fcd/packages/datasource-toolkit/src/base-datasource.ts#L10)
