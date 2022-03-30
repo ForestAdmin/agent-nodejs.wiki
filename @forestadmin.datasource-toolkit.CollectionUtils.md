@@ -35,7 +35,7 @@
 | `collection` | [`Collection`](../wiki/@forestadmin.datasource-toolkit.Collection) |
 | `id` | [`CompositeId`](../wiki/@forestadmin.datasource-toolkit#compositeid) |
 | `relationName` | `string` |
-| `foreignFilter` | [`PaginatedFilter`](../wiki/@forestadmin.datasource-toolkit.PaginatedFilter) |
+| `foreignFilter` | [`Filter`](../wiki/@forestadmin.datasource-toolkit.Filter) |
 | `aggregation` | [`Aggregation`](../wiki/@forestadmin.datasource-toolkit.Aggregation) |
 | `limit?` | `number` |
 
@@ -45,7 +45,7 @@
 
 #### Defined in
 
-[packages/datasource-toolkit/src/utils/collection.ts:106](https://github.com/ForestAdmin/agent-nodejs/blob/6c7f5f6/packages/datasource-toolkit/src/utils/collection.ts#L106)
+[packages/datasource-toolkit/src/utils/collection.ts:106](https://github.com/ForestAdmin/agent-nodejs/blob/c3f319a/packages/datasource-toolkit/src/utils/collection.ts#L106)
 
 ___
 
@@ -66,7 +66,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/utils/collection.ts:13](https://github.com/ForestAdmin/agent-nodejs/blob/6c7f5f6/packages/datasource-toolkit/src/utils/collection.ts#L13)
+[packages/datasource-toolkit/src/utils/collection.ts:13](https://github.com/ForestAdmin/agent-nodejs/blob/c3f319a/packages/datasource-toolkit/src/utils/collection.ts#L13)
 
 ___
 
@@ -87,7 +87,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/utils/collection.ts:42](https://github.com/ForestAdmin/agent-nodejs/blob/6c7f5f6/packages/datasource-toolkit/src/utils/collection.ts#L42)
+[packages/datasource-toolkit/src/utils/collection.ts:42](https://github.com/ForestAdmin/agent-nodejs/blob/c3f319a/packages/datasource-toolkit/src/utils/collection.ts#L42)
 
 ___
 
@@ -109,7 +109,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/utils/collection.ts:147](https://github.com/ForestAdmin/agent-nodejs/blob/6c7f5f6/packages/datasource-toolkit/src/utils/collection.ts#L147)
+[packages/datasource-toolkit/src/utils/collection.ts:147](https://github.com/ForestAdmin/agent-nodejs/blob/c3f319a/packages/datasource-toolkit/src/utils/collection.ts#L147)
 
 ___
 
@@ -133,4 +133,4 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/utils/collection.ts:74](https://github.com/ForestAdmin/agent-nodejs/blob/6c7f5f6/packages/datasource-toolkit/src/utils/collection.ts#L74)
+[packages/datasource-toolkit/src/utils/collection.ts:74](https://github.com/ForestAdmin/agent-nodejs/blob/c3f319a/packages/datasource-toolkit/src/utils/collection.ts#L74)
