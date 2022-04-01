@@ -16,4 +16,4 @@
 
 #### Defined in
 
-[packages/datasource-toolkit/src/decorators/computed/types.ts:21](https://github.com/ForestAdmin/agent-nodejs/blob/a3d1c97/packages/datasource-toolkit/src/decorators/computed/types.ts#L21)
+[packages/datasource-toolkit/src/decorators/computed/types.ts:21](https://github.com/ForestAdmin/agent-nodejs/blob/6d94dca/packages/datasource-toolkit/src/decorators/computed/types.ts#L21)
