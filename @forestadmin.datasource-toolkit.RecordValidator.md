@@ -37,4 +37,4 @@
 
 #### Defined in
 
-[packages/datasource-toolkit/src/validation/record.ts:8](https://github.com/ForestAdmin/agent-nodejs/blob/7b97014/packages/datasource-toolkit/src/validation/record.ts#L8)
+[packages/datasource-toolkit/src/validation/record.ts:8](https://github.com/ForestAdmin/agent-nodejs/blob/77b7a3a/packages/datasource-toolkit/src/validation/record.ts#L8)
