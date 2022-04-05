@@ -5,13 +5,12 @@
 Allow to create a new Forest Admin agent from scratch.
 Builds the application by composing and configuring all the collection decorators.
 
-**`example`**
 Minimal code to add a datasource
-```
+
+**`example`**
 new AgentBuilder(options)
  .addDatasource(new SomeDatasource())
  .start();
-```
 
 ## Table of contents
 
@@ -27,11 +26,11 @@ new AgentBuilder(options)
 - [earlyOpEmulate](../wiki/@forestadmin.agent.default#earlyopemulate)
 - [earlyOpReplace](../wiki/@forestadmin.agent.default#earlyopreplace)
 - [forestAdminHttpDriver](../wiki/@forestadmin.agent.default#forestadminhttpdriver)
-- [jointure](../wiki/@forestadmin.agent.default#jointure)
 - [lateComputed](../wiki/@forestadmin.agent.default#latecomputed)
 - [lateOpEmulate](../wiki/@forestadmin.agent.default#lateopemulate)
 - [lateOpReplace](../wiki/@forestadmin.agent.default#lateopreplace)
 - [publication](../wiki/@forestadmin.agent.default#publication)
+- [relation](../wiki/@forestadmin.agent.default#relation)
 - [rename](../wiki/@forestadmin.agent.default#rename)
 - [search](../wiki/@forestadmin.agent.default#search)
 - [segment](../wiki/@forestadmin.agent.default#segment)
@@ -67,11 +66,9 @@ If any options are missing, the default will be applied:
 ```
 
 **`example`**
-```
 new AgentBuilder(options)
  .addDatasource(new Datasource())
  .start();
-```
 
 #### Parameters
 
@@ -81,7 +78,7 @@ new AgentBuilder(options)
 
 #### Defined in
 
-[packages/agent/src/builder/agent.ts:90](https://github.com/ForestAdmin/agent-nodejs/blob/0ccc45e/packages/agent/src/builder/agent.ts#L90)
+[packages/agent/src/builder/agent.ts:84](https://github.com/ForestAdmin/agent-nodejs/blob/b9146df/packages/agent/src/builder/agent.ts#L84)
 
 ## Properties
 
@@ -91,7 +88,7 @@ new AgentBuilder(options)
 
 #### Defined in
 
-[packages/agent/src/builder/agent.ts:43](https://github.com/ForestAdmin/agent-nodejs/blob/0ccc45e/packages/agent/src/builder/agent.ts#L43)
+[packages/agent/src/builder/agent.ts:41](https://github.com/ForestAdmin/agent-nodejs/blob/b9146df/packages/agent/src/builder/agent.ts#L41)
 
 ___
 
@@ -101,7 +98,7 @@ ___
 
 #### Defined in
 
-[packages/agent/src/builder/agent.ts:40](https://github.com/ForestAdmin/agent-nodejs/blob/0ccc45e/packages/agent/src/builder/agent.ts#L40)
+[packages/agent/src/builder/agent.ts:38](https://github.com/ForestAdmin/agent-nodejs/blob/b9146df/packages/agent/src/builder/agent.ts#L38)
 
 ___
 
@@ -111,7 +108,7 @@ ___
 
 #### Defined in
 
-[packages/agent/src/builder/agent.ts:44](https://github.com/ForestAdmin/agent-nodejs/blob/0ccc45e/packages/agent/src/builder/agent.ts#L44)
+[packages/agent/src/builder/agent.ts:42](https://github.com/ForestAdmin/agent-nodejs/blob/b9146df/packages/agent/src/builder/agent.ts#L42)
 
 ___
 
@@ -121,7 +118,7 @@ ___
 
 #### Defined in
 
-[packages/agent/src/builder/agent.ts:45](https://github.com/ForestAdmin/agent-nodejs/blob/0ccc45e/packages/agent/src/builder/agent.ts#L45)
+[packages/agent/src/builder/agent.ts:43](https://github.com/ForestAdmin/agent-nodejs/blob/b9146df/packages/agent/src/builder/agent.ts#L43)
 
 ___
 
@@ -131,7 +128,7 @@ ___
 
 #### Defined in
 
-[packages/agent/src/builder/agent.ts:46](https://github.com/ForestAdmin/agent-nodejs/blob/0ccc45e/packages/agent/src/builder/agent.ts#L46)
+[packages/agent/src/builder/agent.ts:44](https://github.com/ForestAdmin/agent-nodejs/blob/b9146df/packages/agent/src/builder/agent.ts#L44)
 
 ___
 
@@ -141,17 +138,7 @@ ___
 
 #### Defined in
 
-[packages/agent/src/builder/agent.ts:37](https://github.com/ForestAdmin/agent-nodejs/blob/0ccc45e/packages/agent/src/builder/agent.ts#L37)
-
-___
-
-### jointure
-
-• **jointure**: `default`<`default`\>
-
-#### Defined in
-
-[packages/agent/src/builder/agent.ts:47](https://github.com/ForestAdmin/agent-nodejs/blob/0ccc45e/packages/agent/src/builder/agent.ts#L47)
+[packages/agent/src/builder/agent.ts:35](https://github.com/ForestAdmin/agent-nodejs/blob/b9146df/packages/agent/src/builder/agent.ts#L35)
 
 ___
 
@@ -161,7 +148,7 @@ ___
 
 #### Defined in
 
-[packages/agent/src/builder/agent.ts:48](https://github.com/ForestAdmin/agent-nodejs/blob/0ccc45e/packages/agent/src/builder/agent.ts#L48)
+[packages/agent/src/builder/agent.ts:46](https://github.com/ForestAdmin/agent-nodejs/blob/b9146df/packages/agent/src/builder/agent.ts#L46)
 
 ___
 
@@ -171,7 +158,7 @@ ___
 
 #### Defined in
 
-[packages/agent/src/builder/agent.ts:49](https://github.com/ForestAdmin/agent-nodejs/blob/0ccc45e/packages/agent/src/builder/agent.ts#L49)
+[packages/agent/src/builder/agent.ts:47](https://github.com/ForestAdmin/agent-nodejs/blob/b9146df/packages/agent/src/builder/agent.ts#L47)
 
 ___
 
@@ -181,7 +168,7 @@ ___
 
 #### Defined in
 
-[packages/agent/src/builder/agent.ts:50](https://github.com/ForestAdmin/agent-nodejs/blob/0ccc45e/packages/agent/src/builder/agent.ts#L50)
+[packages/agent/src/builder/agent.ts:48](https://github.com/ForestAdmin/agent-nodejs/blob/b9146df/packages/agent/src/builder/agent.ts#L48)
 
 ___
 
@@ -191,7 +178,17 @@ ___
 
 #### Defined in
 
-[packages/agent/src/builder/agent.ts:51](https://github.com/ForestAdmin/agent-nodejs/blob/0ccc45e/packages/agent/src/builder/agent.ts#L51)
+[packages/agent/src/builder/agent.ts:49](https://github.com/ForestAdmin/agent-nodejs/blob/b9146df/packages/agent/src/builder/agent.ts#L49)
+
+___
+
+### relation
+
+• **relation**: `default`<`default`\>
+
+#### Defined in
+
+[packages/agent/src/builder/agent.ts:45](https://github.com/ForestAdmin/agent-nodejs/blob/b9146df/packages/agent/src/builder/agent.ts#L45)
 
 ___
 
@@ -201,7 +198,7 @@ ___
 
 #### Defined in
 
-[packages/agent/src/builder/agent.ts:52](https://github.com/ForestAdmin/agent-nodejs/blob/0ccc45e/packages/agent/src/builder/agent.ts#L52)
+[packages/agent/src/builder/agent.ts:50](https://github.com/ForestAdmin/agent-nodejs/blob/b9146df/packages/agent/src/builder/agent.ts#L50)
 
 ___
 
@@ -211,7 +208,7 @@ ___
 
 #### Defined in
 
-[packages/agent/src/builder/agent.ts:53](https://github.com/ForestAdmin/agent-nodejs/blob/0ccc45e/packages/agent/src/builder/agent.ts#L53)
+[packages/agent/src/builder/agent.ts:51](https://github.com/ForestAdmin/agent-nodejs/blob/b9146df/packages/agent/src/builder/agent.ts#L51)
 
 ___
 
@@ -221,7 +218,7 @@ ___
 
 #### Defined in
 
-[packages/agent/src/builder/agent.ts:54](https://github.com/ForestAdmin/agent-nodejs/blob/0ccc45e/packages/agent/src/builder/agent.ts#L54)
+[packages/agent/src/builder/agent.ts:52](https://github.com/ForestAdmin/agent-nodejs/blob/b9146df/packages/agent/src/builder/agent.ts#L52)
 
 ___
 
@@ -231,7 +228,7 @@ ___
 
 #### Defined in
 
-[packages/agent/src/builder/agent.ts:55](https://github.com/ForestAdmin/agent-nodejs/blob/0ccc45e/packages/agent/src/builder/agent.ts#L55)
+[packages/agent/src/builder/agent.ts:53](https://github.com/ForestAdmin/agent-nodejs/blob/b9146df/packages/agent/src/builder/agent.ts#L53)
 
 ___
 
@@ -241,7 +238,7 @@ ___
 
 #### Defined in
 
-[packages/agent/src/builder/agent.ts:56](https://github.com/ForestAdmin/agent-nodejs/blob/0ccc45e/packages/agent/src/builder/agent.ts#L56)
+[packages/agent/src/builder/agent.ts:54](https://github.com/ForestAdmin/agent-nodejs/blob/b9146df/packages/agent/src/builder/agent.ts#L54)
 
 ## Accessors
 
@@ -252,11 +249,9 @@ ___
 Native nodejs HttpCallback object
 
 **`example`**
-```
 import http from 'http';
 ...
 const server = http.createServer(agent.httpCallback);
-```
 
 #### Returns
 
@@ -264,7 +259,7 @@ const server = http.createServer(agent.httpCallback);
 
 #### Defined in
 
-[packages/agent/src/builder/agent.ts:67](https://github.com/ForestAdmin/agent-nodejs/blob/0ccc45e/packages/agent/src/builder/agent.ts#L67)
+[packages/agent/src/builder/agent.ts:63](https://github.com/ForestAdmin/agent-nodejs/blob/b9146df/packages/agent/src/builder/agent.ts#L63)
 
 ## Methods
 
@@ -286,7 +281,7 @@ Add a datasource
 
 #### Defined in
 
-[packages/agent/src/builder/agent.ts:130](https://github.com/ForestAdmin/agent-nodejs/blob/0ccc45e/packages/agent/src/builder/agent.ts#L130)
+[packages/agent/src/builder/agent.ts:124](https://github.com/ForestAdmin/agent-nodejs/blob/b9146df/packages/agent/src/builder/agent.ts#L124)
 
 ___
 
@@ -297,9 +292,7 @@ ___
 Allow to interact with a decorated collection
 
 **`example`**
-```
 .customizeCollection('books', books => books.renameField('xx', 'yy'))
-```
 
 #### Parameters
 
@@ -314,7 +307,7 @@ Allow to interact with a decorated collection
 
 #### Defined in
 
-[packages/agent/src/builder/agent.ts:148](https://github.com/ForestAdmin/agent-nodejs/blob/0ccc45e/packages/agent/src/builder/agent.ts#L148)
+[packages/agent/src/builder/agent.ts:140](https://github.com/ForestAdmin/agent-nodejs/blob/b9146df/packages/agent/src/builder/agent.ts#L140)
 
 ___
 
@@ -330,7 +323,7 @@ Start the agent.
 
 #### Defined in
 
-[packages/agent/src/builder/agent.ts:159](https://github.com/ForestAdmin/agent-nodejs/blob/0ccc45e/packages/agent/src/builder/agent.ts#L159)
+[packages/agent/src/builder/agent.ts:151](https://github.com/ForestAdmin/agent-nodejs/blob/b9146df/packages/agent/src/builder/agent.ts#L151)
 
 ___
 
@@ -346,4 +339,4 @@ Stop the agent gracefully.
 
 #### Defined in
 
-[packages/agent/src/builder/agent.ts:166](https://github.com/ForestAdmin/agent-nodejs/blob/0ccc45e/packages/agent/src/builder/agent.ts#L166)
+[packages/agent/src/builder/agent.ts:158](https://github.com/ForestAdmin/agent-nodejs/blob/b9146df/packages/agent/src/builder/agent.ts#L158)

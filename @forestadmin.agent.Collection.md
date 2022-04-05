@@ -10,19 +10,18 @@
 
 ### Methods
 
-- [emulateOperator](../wiki/@forestadmin.agent.Collection#emulateoperator)
-- [emulateSort](../wiki/@forestadmin.agent.Collection#emulatesort)
-- [implementOperator](../wiki/@forestadmin.agent.Collection#implementoperator)
-- [implementSort](../wiki/@forestadmin.agent.Collection#implementsort)
-- [implementWrite](../wiki/@forestadmin.agent.Collection#implementwrite)
+- [addAction](../wiki/@forestadmin.agent.Collection#addaction)
+- [addField](../wiki/@forestadmin.agent.Collection#addfield)
+- [addRelation](../wiki/@forestadmin.agent.Collection#addrelation)
+- [addSegment](../wiki/@forestadmin.agent.Collection#addsegment)
+- [emulateFieldSorting](../wiki/@forestadmin.agent.Collection#emulatefieldsorting)
+- [emulateOperatorField](../wiki/@forestadmin.agent.Collection#emulateoperatorfield)
 - [importField](../wiki/@forestadmin.agent.Collection#importfield)
-- [publishFields](../wiki/@forestadmin.agent.Collection#publishfields)
-- [registerAction](../wiki/@forestadmin.agent.Collection#registeraction)
-- [registerField](../wiki/@forestadmin.agent.Collection#registerfield)
-- [registerJointure](../wiki/@forestadmin.agent.Collection#registerjointure)
-- [registerSegment](../wiki/@forestadmin.agent.Collection#registersegment)
+- [removeField](../wiki/@forestadmin.agent.Collection#removefield)
 - [renameField](../wiki/@forestadmin.agent.Collection#renamefield)
-- [unpublishFields](../wiki/@forestadmin.agent.Collection#unpublishfields)
+- [replaceFieldOperator](../wiki/@forestadmin.agent.Collection#replacefieldoperator)
+- [replaceFieldSorting](../wiki/@forestadmin.agent.Collection#replacefieldsorting)
+- [replaceFieldWriting](../wiki/@forestadmin.agent.Collection#replacefieldwriting)
 
 ## Constructors
 
@@ -39,235 +38,23 @@
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:25](https://github.com/ForestAdmin/agent-nodejs/blob/0ccc45e/packages/agent/src/builder/collection.ts#L25)
+[packages/agent/src/builder/collection.ts:25](https://github.com/ForestAdmin/agent-nodejs/blob/b9146df/packages/agent/src/builder/collection.ts#L25)
 
 ## Methods
 
-### emulateOperator
+### addAction
 
-▸ **emulateOperator**(`name`, `operator`): [`Collection`](../wiki/@forestadmin.agent.Collection)
+▸ **addAction**(`name`, `definition`): [`Collection`](../wiki/@forestadmin.agent.Collection)
 
-Enable filtering on a specific field with a specific operator using emulation.
-As for all the emulation method, the field filtering will be done in-memory.
-
-**`example`**
-```
-.emulateOperator('aField', Operator.In);
-```
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `name` | `string` | the name of the field to enable emulation on |
-| `operator` | `Operator` | the operator to emulate |
-
-#### Returns
-
-[`Collection`](../wiki/@forestadmin.agent.Collection)
-
-#### Defined in
-
-[packages/agent/src/builder/collection.ts:270](https://github.com/ForestAdmin/agent-nodejs/blob/0ccc45e/packages/agent/src/builder/collection.ts#L270)
-
-___
-
-### emulateSort
-
-▸ **emulateSort**(`name`): [`Collection`](../wiki/@forestadmin.agent.Collection)
-
-Enable sorting on a specific field using emulation.
-As for all the emulation method, the field sorting will be done in-memory.
+Add a new action on the collection.
 
 **`example`**
-```
-.emulateSort('fullName');
-```
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `name` | `string` | the name of the field to enable emulation on |
-
-#### Returns
-
-[`Collection`](../wiki/@forestadmin.agent.Collection)
-
-#### Defined in
-
-[packages/agent/src/builder/collection.ts:231](https://github.com/ForestAdmin/agent-nodejs/blob/0ccc45e/packages/agent/src/builder/collection.ts#L231)
-
-___
-
-### implementOperator
-
-▸ **implementOperator**(`name`, `operator`, `replacer`): [`Collection`](../wiki/@forestadmin.agent.Collection)
-
-Allow to provide an implementation for a specific operator on a specific field.
-
-**`example`**
-```
-.implementOperator('booksCount', Operator.Equal, async (value: unknown) => {
-  return new ConditionTreeLeaf('booksCount', Operator.In, [value]),
-});
-```
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `name` | `string` | the name of the field to filter on |
-| `operator` | `Operator` | the operator to implement |
-| `replacer` | `OperatorReplacer` | the proposed implementation |
-
-#### Returns
-
-[`Collection`](../wiki/@forestadmin.agent.Collection)
-
-#### Defined in
-
-[packages/agent/src/builder/collection.ts:288](https://github.com/ForestAdmin/agent-nodejs/blob/0ccc45e/packages/agent/src/builder/collection.ts#L288)
-
-___
-
-### implementSort
-
-▸ **implementSort**(`name`, `equivalentSort`): [`Collection`](../wiki/@forestadmin.agent.Collection)
-
-Allow to provide an implementation for the sorting.
-
-**`example`**
-```
-.implementSort(
-  'fullName',
-  [
-    { field: 'firstName', ascending: true },
-    { field: 'lastName',  ascending: true },
-  ]
-)
-```
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `name` | `string` | the name of the field to enable sort |
-| `equivalentSort` | `SortClause`[] | the sort equivalent |
-
-#### Returns
-
-[`Collection`](../wiki/@forestadmin.agent.Collection)
-
-#### Defined in
-
-[packages/agent/src/builder/collection.ts:252](https://github.com/ForestAdmin/agent-nodejs/blob/0ccc45e/packages/agent/src/builder/collection.ts#L252)
-
-___
-
-### implementWrite
-
-▸ **implementWrite**(`name`, `handler`): [`Collection`](../wiki/@forestadmin.agent.Collection)
-
-Allow override the write behavior of a field.
-
-**`example`**
-```
-.implementWrite('fullName', async (patch: unknown, context: WriteHandlerContext) => {
-  const [firstName, lastName] = patch.split(' ');
-  return { firstName, lastName };
-});
-```
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `name` | `string` | the name of the field |
-| `handler` | `WriteHandlerDefinition` | the function represent the write behavior. |
-
-#### Returns
-
-[`Collection`](../wiki/@forestadmin.agent.Collection)
-
-#### Defined in
-
-[packages/agent/src/builder/collection.ts:308](https://github.com/ForestAdmin/agent-nodejs/blob/0ccc45e/packages/agent/src/builder/collection.ts#L308)
-
-___
-
-### importField
-
-▸ **importField**(`name`, `options`): [`Collection`](../wiki/@forestadmin.agent.Collection)
-
-Import a field from a many to one or one to one relation.
-
-**`example`**
-```
-.importField('authorName', { path: 'author:fullName' })
-```
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `name` | `string` | the name of the field that will be created on the collection |
-| `options` | `Object` | options to import the field |
-| `options.beforeJointures?` | `boolean` | - |
-| `options.path` | `string` | - |
-
-#### Returns
-
-[`Collection`](../wiki/@forestadmin.agent.Collection)
-
-#### Defined in
-
-[packages/agent/src/builder/collection.ts:40](https://github.com/ForestAdmin/agent-nodejs/blob/0ccc45e/packages/agent/src/builder/collection.ts#L40)
-
-___
-
-### publishFields
-
-▸ **publishFields**(`names`): [`Collection`](../wiki/@forestadmin.agent.Collection)
-
-Publish an array of fields by setting its visibility to true.
-
-**`example`**
-```
-.publishFields(['aFieldToPublish']);
-```
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `names` | `string`[] | the array of field to publish |
-
-#### Returns
-
-[`Collection`](../wiki/@forestadmin.agent.Collection)
-
-#### Defined in
-
-[packages/agent/src/builder/collection.ts:84](https://github.com/ForestAdmin/agent-nodejs/blob/0ccc45e/packages/agent/src/builder/collection.ts#L84)
-
-___
-
-### registerAction
-
-▸ **registerAction**(`name`, `definition`): [`Collection`](../wiki/@forestadmin.agent.Collection)
-
-Register a new action on the collection
-
-**`example`**
-```
-.registerAction('is live', {
-scope: ActionScope.Single,
-execute: async (context, responseBuilder) => {
-return responseBuilder.success(`Is live!`);
-},
-})
-```
+.addAction('is live', {
+   scope: ActionScope.Single,
+   execute: async (context, responseBuilder) => {
+     return responseBuilder.success(`Is live!`);
+   },
+ })
 
 #### Parameters
 
@@ -282,24 +69,22 @@ return responseBuilder.success(`Is live!`);
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:120](https://github.com/ForestAdmin/agent-nodejs/blob/0ccc45e/packages/agent/src/builder/collection.ts#L120)
+[packages/agent/src/builder/collection.ts:97](https://github.com/ForestAdmin/agent-nodejs/blob/b9146df/packages/agent/src/builder/collection.ts#L97)
 
 ___
 
-### registerField
+### addField
 
-▸ **registerField**(`name`, `definition`): [`Collection`](../wiki/@forestadmin.agent.Collection)
+▸ **addField**(`name`, `definition`): [`Collection`](../wiki/@forestadmin.agent.Collection)
 
-Register a new field on the collection.
+Add a new field on the collection.
 
 **`example`**
-```
-.registerField('fullName', {
+.addField('fullName', {
    columnType: PrimitiveTypes.String,
    dependencies: ['firstName', 'lastName'],
    getValues: (records) => records.map(record => `${record.lastName} ${record.firstName}`),
 });
-```
 
 #### Parameters
 
@@ -314,31 +99,29 @@ Register a new field on the collection.
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:139](https://github.com/ForestAdmin/agent-nodejs/blob/0ccc45e/packages/agent/src/builder/collection.ts#L139)
+[packages/agent/src/builder/collection.ts:114](https://github.com/ForestAdmin/agent-nodejs/blob/b9146df/packages/agent/src/builder/collection.ts#L114)
 
 ___
 
-### registerJointure
+### addRelation
 
-▸ **registerJointure**(`name`, `definition`): [`Collection`](../wiki/@forestadmin.agent.Collection)
+▸ **addRelation**(`name`, `definition`): [`Collection`](../wiki/@forestadmin.agent.Collection)
 
-Create a jointure between two collections.
+Add a relation between two collections.
 
 **`example`**
-```
-.registerJointure('author', {
+.addRelation('author', {
   type: FieldTypes.ManyToOne,
   foreignCollection: 'persons',
   foreignKey: 'authorId'
 });
-```
 
 #### Parameters
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `name` | `string` | name of the new jointure |
-| `definition` | `PartialRelationSchema` | definition of the new jointure |
+| `name` | `string` | name of the new relation |
+| `definition` | `PartialRelationSchema` | definition of the new relation |
 
 #### Returns
 
@@ -346,30 +129,28 @@ Create a jointure between two collections.
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:192](https://github.com/ForestAdmin/agent-nodejs/blob/0ccc45e/packages/agent/src/builder/collection.ts#L192)
+[packages/agent/src/builder/collection.ts:165](https://github.com/ForestAdmin/agent-nodejs/blob/b9146df/packages/agent/src/builder/collection.ts#L165)
 
 ___
 
-### registerSegment
+### addSegment
 
-▸ **registerSegment**(`name`, `conditionTreeGenerator`): [`Collection`](../wiki/@forestadmin.agent.Collection)
+▸ **addSegment**(`name`, `definition`): [`Collection`](../wiki/@forestadmin.agent.Collection)
 
-Register a new segment on the collection.
+Add a new segment on the collection.
 
 **`example`**
-```
-.registerSegment(
+.addSegment(
    'Wrote more than 2 books',
-   async (timezone) => new ConditionTreeLeaf('booksCount', Operator.GreaterThan, 2),
+   new ConditionTreeLeaf('booksCount', Operator.GreaterThan, 2),
 );
-```
 
 #### Parameters
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `name` | `string` | the name of the segment |
-| `conditionTreeGenerator` | (`timezone`: `string`) => `Promise`<`default`\> | a function used   to generate a condition tree |
+| `definition` | `SegmentDefinition` | a function used to generate a condition tree or a condition tree |
 
 #### Returns
 
@@ -377,7 +158,113 @@ Register a new segment on the collection.
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:211](https://github.com/ForestAdmin/agent-nodejs/blob/0ccc45e/packages/agent/src/builder/collection.ts#L211)
+[packages/agent/src/builder/collection.ts:182](https://github.com/ForestAdmin/agent-nodejs/blob/b9146df/packages/agent/src/builder/collection.ts#L182)
+
+___
+
+### emulateFieldSorting
+
+▸ **emulateFieldSorting**(`name`): [`Collection`](../wiki/@forestadmin.agent.Collection)
+
+Enable sorting on a specific field using emulation.
+As for all the emulation method, the field sorting will be done in-memory.
+
+**`example`**
+.emulateFieldSorting('fullName');
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `name` | `string` | the name of the field to enable emulation on |
+
+#### Returns
+
+[`Collection`](../wiki/@forestadmin.agent.Collection)
+
+#### Defined in
+
+[packages/agent/src/builder/collection.ts:195](https://github.com/ForestAdmin/agent-nodejs/blob/b9146df/packages/agent/src/builder/collection.ts#L195)
+
+___
+
+### emulateOperatorField
+
+▸ **emulateOperatorField**(`name`, `operator`): [`Collection`](../wiki/@forestadmin.agent.Collection)
+
+Enable filtering on a specific field with a specific operator using emulation.
+As for all the emulation method, the field filtering will be done in-memory.
+
+**`example`**
+.emulateOperatorField('aField', Operator.In);
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `name` | `string` | the name of the field to enable emulation on |
+| `operator` | `Operator` | the operator to emulate |
+
+#### Returns
+
+[`Collection`](../wiki/@forestadmin.agent.Collection)
+
+#### Defined in
+
+[packages/agent/src/builder/collection.ts:231](https://github.com/ForestAdmin/agent-nodejs/blob/b9146df/packages/agent/src/builder/collection.ts#L231)
+
+___
+
+### importField
+
+▸ **importField**(`name`, `options`): [`Collection`](../wiki/@forestadmin.agent.Collection)
+
+Import a field from a many to one or one to one relation.
+
+**`example`**
+.importField('authorName', { path: 'author:fullName' })
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `name` | `string` | the name of the field that will be created on the collection |
+| `options` | `Object` | options to import the field |
+| `options.beforeRelations?` | `boolean` | - |
+| `options.path` | `string` | - |
+
+#### Returns
+
+[`Collection`](../wiki/@forestadmin.agent.Collection)
+
+#### Defined in
+
+[packages/agent/src/builder/collection.ts:38](https://github.com/ForestAdmin/agent-nodejs/blob/b9146df/packages/agent/src/builder/collection.ts#L38)
+
+___
+
+### removeField
+
+▸ **removeField**(...`names`): [`Collection`](../wiki/@forestadmin.agent.Collection)
+
+Remove field by setting its visibility to false.
+
+**`example`**
+.removeField('aFieldToRemove', 'anOtherFieldToRemove');
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `...names` | `string`[] | the fields to remove |
+
+#### Returns
+
+[`Collection`](../wiki/@forestadmin.agent.Collection)
+
+#### Defined in
+
+[packages/agent/src/builder/collection.ts:78](https://github.com/ForestAdmin/agent-nodejs/blob/b9146df/packages/agent/src/builder/collection.ts#L78)
 
 ___
 
@@ -388,9 +275,7 @@ ___
 Allow to rename a field of a given collection.
 
 **`example`**
-```
-.renameField('theCurrentNameOfTheFieldIntheCollection', 'theNewNameOfTheField');
-```
+.renameField('theCurrentNameOfTheField', 'theNewNameOfTheField');
 
 #### Parameters
 
@@ -405,26 +290,29 @@ Allow to rename a field of a given collection.
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:70](https://github.com/ForestAdmin/agent-nodejs/blob/0ccc45e/packages/agent/src/builder/collection.ts#L70)
+[packages/agent/src/builder/collection.ts:66](https://github.com/ForestAdmin/agent-nodejs/blob/b9146df/packages/agent/src/builder/collection.ts#L66)
 
 ___
 
-### unpublishFields
+### replaceFieldOperator
 
-▸ **unpublishFields**(`names`): [`Collection`](../wiki/@forestadmin.agent.Collection)
+▸ **replaceFieldOperator**(`name`, `operator`, `replacer`): [`Collection`](../wiki/@forestadmin.agent.Collection)
 
-Unpublish an array of fields by setting its visibility to false.
+Replace an implementation for a specific operator on a specific field.
+The operator replacement will be done by the datasource.
 
 **`example`**
-```
-.unpublishFields(['aFieldToUnpublish']);
-```
+.replaceFieldOperator('booksCount', Operator.Equal, ({ value }) => new ConditionTreeNot(
+  new ConditionTreeLeaf('booksCount', Operator.Equal, value),
+));
 
 #### Parameters
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `names` | `string`[] | the array of field to unpublish |
+| `name` | `string` | the name of the field to filter on |
+| `operator` | `Operator` | the operator to replace |
+| `replacer` | `OperatorReplacer` | the proposed implementation |
 
 #### Returns
 
@@ -432,4 +320,66 @@ Unpublish an array of fields by setting its visibility to false.
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:99](https://github.com/ForestAdmin/agent-nodejs/blob/0ccc45e/packages/agent/src/builder/collection.ts#L99)
+[packages/agent/src/builder/collection.ts:248](https://github.com/ForestAdmin/agent-nodejs/blob/b9146df/packages/agent/src/builder/collection.ts#L248)
+
+___
+
+### replaceFieldSorting
+
+▸ **replaceFieldSorting**(`name`, `equivalentSort`): [`Collection`](../wiki/@forestadmin.agent.Collection)
+
+Replace an implementation for the sorting.
+The field sorting will be done by the datasource.
+
+**`example`**
+.replaceFieldSorting(
+  'fullName',
+  [
+    { field: 'firstName', ascending: true },
+    { field: 'lastName',  ascending: true },
+  ]
+)
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `name` | `string` | the name of the field to enable sort |
+| `equivalentSort` | `SortClause`[] | the sort equivalent |
+
+#### Returns
+
+[`Collection`](../wiki/@forestadmin.agent.Collection)
+
+#### Defined in
+
+[packages/agent/src/builder/collection.ts:215](https://github.com/ForestAdmin/agent-nodejs/blob/b9146df/packages/agent/src/builder/collection.ts#L215)
+
+___
+
+### replaceFieldWriting
+
+▸ **replaceFieldWriting**(`name`, `definition`): [`Collection`](../wiki/@forestadmin.agent.Collection)
+
+Replace the write behavior of a field.
+
+**`example`**
+.replaceFieldWriting('fullName', ({ patch: fullName }) => {
+  const [firstName, lastName] = fullName.split(' ');
+  return { firstName, lastName };
+});
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `name` | `string` | the name of the field |
+| `definition` | `WriteDefinition` | the function or a value to represent the write behavior |
+
+#### Returns
+
+[`Collection`](../wiki/@forestadmin.agent.Collection)
+
+#### Defined in
+
+[packages/agent/src/builder/collection.ts:266](https://github.com/ForestAdmin/agent-nodejs/blob/b9146df/packages/agent/src/builder/collection.ts#L266)
