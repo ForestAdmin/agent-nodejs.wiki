@@ -25,7 +25,7 @@
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/schema.ts:76](https://github.com/ForestAdmin/agent-nodejs/blob/31843f9/packages/datasource-toolkit/src/interfaces/schema.ts#L76)
+[packages/datasource-toolkit/src/interfaces/schema.ts:76](https://github.com/ForestAdmin/agent-nodejs/blob/fa92933/packages/datasource-toolkit/src/interfaces/schema.ts#L76)
 
 ___
 
@@ -35,7 +35,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/schema.ts:77](https://github.com/ForestAdmin/agent-nodejs/blob/31843f9/packages/datasource-toolkit/src/interfaces/schema.ts#L77)
+[packages/datasource-toolkit/src/interfaces/schema.ts:77](https://github.com/ForestAdmin/agent-nodejs/blob/fa92933/packages/datasource-toolkit/src/interfaces/schema.ts#L77)
 
 ___
 
@@ -45,7 +45,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/schema.ts:78](https://github.com/ForestAdmin/agent-nodejs/blob/31843f9/packages/datasource-toolkit/src/interfaces/schema.ts#L78)
+[packages/datasource-toolkit/src/interfaces/schema.ts:78](https://github.com/ForestAdmin/agent-nodejs/blob/fa92933/packages/datasource-toolkit/src/interfaces/schema.ts#L78)
 
 ___
 
@@ -55,7 +55,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/schema.ts:79](https://github.com/ForestAdmin/agent-nodejs/blob/31843f9/packages/datasource-toolkit/src/interfaces/schema.ts#L79)
+[packages/datasource-toolkit/src/interfaces/schema.ts:79](https://github.com/ForestAdmin/agent-nodejs/blob/fa92933/packages/datasource-toolkit/src/interfaces/schema.ts#L79)
 
 ___
 
@@ -65,7 +65,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/schema.ts:80](https://github.com/ForestAdmin/agent-nodejs/blob/31843f9/packages/datasource-toolkit/src/interfaces/schema.ts#L80)
+[packages/datasource-toolkit/src/interfaces/schema.ts:80](https://github.com/ForestAdmin/agent-nodejs/blob/fa92933/packages/datasource-toolkit/src/interfaces/schema.ts#L80)
 
 ___
 
@@ -75,7 +75,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/schema.ts:81](https://github.com/ForestAdmin/agent-nodejs/blob/31843f9/packages/datasource-toolkit/src/interfaces/schema.ts#L81)
+[packages/datasource-toolkit/src/interfaces/schema.ts:81](https://github.com/ForestAdmin/agent-nodejs/blob/fa92933/packages/datasource-toolkit/src/interfaces/schema.ts#L81)
 
 ___
 
@@ -85,7 +85,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/schema.ts:82](https://github.com/ForestAdmin/agent-nodejs/blob/31843f9/packages/datasource-toolkit/src/interfaces/schema.ts#L82)
+[packages/datasource-toolkit/src/interfaces/schema.ts:82](https://github.com/ForestAdmin/agent-nodejs/blob/fa92933/packages/datasource-toolkit/src/interfaces/schema.ts#L82)
 
 ___
 
@@ -95,7 +95,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/schema.ts:83](https://github.com/ForestAdmin/agent-nodejs/blob/31843f9/packages/datasource-toolkit/src/interfaces/schema.ts#L83)
+[packages/datasource-toolkit/src/interfaces/schema.ts:83](https://github.com/ForestAdmin/agent-nodejs/blob/fa92933/packages/datasource-toolkit/src/interfaces/schema.ts#L83)
 
 ___
 
@@ -105,7 +105,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/schema.ts:84](https://github.com/ForestAdmin/agent-nodejs/blob/31843f9/packages/datasource-toolkit/src/interfaces/schema.ts#L84)
+[packages/datasource-toolkit/src/interfaces/schema.ts:84](https://github.com/ForestAdmin/agent-nodejs/blob/fa92933/packages/datasource-toolkit/src/interfaces/schema.ts#L84)
 
 ___
 
@@ -115,4 +115,4 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/schema.ts:85](https://github.com/ForestAdmin/agent-nodejs/blob/31843f9/packages/datasource-toolkit/src/interfaces/schema.ts#L85)
+[packages/datasource-toolkit/src/interfaces/schema.ts:85](https://github.com/ForestAdmin/agent-nodejs/blob/fa92933/packages/datasource-toolkit/src/interfaces/schema.ts#L85)
