@@ -17,7 +17,7 @@
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/aggregation.ts:44](https://github.com/ForestAdmin/agent-nodejs/blob/8ffb59d/packages/datasource-toolkit/src/interfaces/query/aggregation.ts#L44)
+[packages/datasource-toolkit/src/interfaces/query/aggregation.ts:44](https://github.com/ForestAdmin/agent-nodejs/blob/888d6e5/packages/datasource-toolkit/src/interfaces/query/aggregation.ts#L44)
 
 ___
 
@@ -27,4 +27,4 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/aggregation.ts:45](https://github.com/ForestAdmin/agent-nodejs/blob/8ffb59d/packages/datasource-toolkit/src/interfaces/query/aggregation.ts#L45)
+[packages/datasource-toolkit/src/interfaces/query/aggregation.ts:45](https://github.com/ForestAdmin/agent-nodejs/blob/888d6e5/packages/datasource-toolkit/src/interfaces/query/aggregation.ts#L45)
