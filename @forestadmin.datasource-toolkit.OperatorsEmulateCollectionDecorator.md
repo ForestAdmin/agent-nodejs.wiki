@@ -58,7 +58,7 @@ CollectionDecorator.constructor
 
 #### Defined in
 
-[packages/datasource-toolkit/src/decorators/collection-decorator.ts:32](https://github.com/ForestAdmin/agent-nodejs/blob/888d6e5/packages/datasource-toolkit/src/decorators/collection-decorator.ts#L32)
+[packages/datasource-toolkit/src/decorators/collection-decorator.ts:32](https://github.com/ForestAdmin/agent-nodejs/blob/e51dad6/packages/datasource-toolkit/src/decorators/collection-decorator.ts#L32)
 
 ## Properties
 
@@ -72,7 +72,7 @@ CollectionDecorator.childCollection
 
 #### Defined in
 
-[packages/datasource-toolkit/src/decorators/collection-decorator.ts:12](https://github.com/ForestAdmin/agent-nodejs/blob/888d6e5/packages/datasource-toolkit/src/decorators/collection-decorator.ts#L12)
+[packages/datasource-toolkit/src/decorators/collection-decorator.ts:12](https://github.com/ForestAdmin/agent-nodejs/blob/e51dad6/packages/datasource-toolkit/src/decorators/collection-decorator.ts#L12)
 
 ___
 
@@ -86,7 +86,7 @@ CollectionDecorator.dataSource
 
 #### Defined in
 
-[packages/datasource-toolkit/src/decorators/operators-emulate/collection.ts:19](https://github.com/ForestAdmin/agent-nodejs/blob/888d6e5/packages/datasource-toolkit/src/decorators/operators-emulate/collection.ts#L19)
+[packages/datasource-toolkit/src/decorators/operators-emulate/collection.ts:19](https://github.com/ForestAdmin/agent-nodejs/blob/e51dad6/packages/datasource-toolkit/src/decorators/operators-emulate/collection.ts#L19)
 
 ## Accessors
 
@@ -104,7 +104,7 @@ CollectionDecorator.name
 
 #### Defined in
 
-[packages/datasource-toolkit/src/decorators/collection-decorator.ts:28](https://github.com/ForestAdmin/agent-nodejs/blob/888d6e5/packages/datasource-toolkit/src/decorators/collection-decorator.ts#L28)
+[packages/datasource-toolkit/src/decorators/collection-decorator.ts:28](https://github.com/ForestAdmin/agent-nodejs/blob/e51dad6/packages/datasource-toolkit/src/decorators/collection-decorator.ts#L28)
 
 ___
 
@@ -122,7 +122,7 @@ CollectionDecorator.schema
 
 #### Defined in
 
-[packages/datasource-toolkit/src/decorators/collection-decorator.ts:17](https://github.com/ForestAdmin/agent-nodejs/blob/888d6e5/packages/datasource-toolkit/src/decorators/collection-decorator.ts#L17)
+[packages/datasource-toolkit/src/decorators/collection-decorator.ts:17](https://github.com/ForestAdmin/agent-nodejs/blob/e51dad6/packages/datasource-toolkit/src/decorators/collection-decorator.ts#L17)
 
 ## Methods
 
@@ -148,7 +148,7 @@ CollectionDecorator.aggregate
 
 #### Defined in
 
-[packages/datasource-toolkit/src/decorators/collection-decorator.ts:71](https://github.com/ForestAdmin/agent-nodejs/blob/888d6e5/packages/datasource-toolkit/src/decorators/collection-decorator.ts#L71)
+[packages/datasource-toolkit/src/decorators/collection-decorator.ts:71](https://github.com/ForestAdmin/agent-nodejs/blob/e51dad6/packages/datasource-toolkit/src/decorators/collection-decorator.ts#L71)
 
 ___
 
@@ -172,7 +172,7 @@ CollectionDecorator.create
 
 #### Defined in
 
-[packages/datasource-toolkit/src/decorators/collection-decorator.ts:49](https://github.com/ForestAdmin/agent-nodejs/blob/888d6e5/packages/datasource-toolkit/src/decorators/collection-decorator.ts#L49)
+[packages/datasource-toolkit/src/decorators/collection-decorator.ts:49](https://github.com/ForestAdmin/agent-nodejs/blob/e51dad6/packages/datasource-toolkit/src/decorators/collection-decorator.ts#L49)
 
 ___
 
@@ -196,7 +196,7 @@ CollectionDecorator.delete
 
 #### Defined in
 
-[packages/datasource-toolkit/src/decorators/collection-decorator.ts:65](https://github.com/ForestAdmin/agent-nodejs/blob/888d6e5/packages/datasource-toolkit/src/decorators/collection-decorator.ts#L65)
+[packages/datasource-toolkit/src/decorators/collection-decorator.ts:65](https://github.com/ForestAdmin/agent-nodejs/blob/e51dad6/packages/datasource-toolkit/src/decorators/collection-decorator.ts#L65)
 
 ___
 
@@ -217,7 +217,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/decorators/operators-emulate/collection.ts:22](https://github.com/ForestAdmin/agent-nodejs/blob/888d6e5/packages/datasource-toolkit/src/decorators/operators-emulate/collection.ts#L22)
+[packages/datasource-toolkit/src/decorators/operators-emulate/collection.ts:22](https://github.com/ForestAdmin/agent-nodejs/blob/e51dad6/packages/datasource-toolkit/src/decorators/operators-emulate/collection.ts#L22)
 
 ___
 
@@ -243,7 +243,7 @@ CollectionDecorator.execute
 
 #### Defined in
 
-[packages/datasource-toolkit/src/decorators/collection-decorator.ts:37](https://github.com/ForestAdmin/agent-nodejs/blob/888d6e5/packages/datasource-toolkit/src/decorators/collection-decorator.ts#L37)
+[packages/datasource-toolkit/src/decorators/collection-decorator.ts:37](https://github.com/ForestAdmin/agent-nodejs/blob/e51dad6/packages/datasource-toolkit/src/decorators/collection-decorator.ts#L37)
 
 ___
 
@@ -269,7 +269,7 @@ CollectionDecorator.getForm
 
 #### Defined in
 
-[packages/datasource-toolkit/src/decorators/collection-decorator.ts:43](https://github.com/ForestAdmin/agent-nodejs/blob/888d6e5/packages/datasource-toolkit/src/decorators/collection-decorator.ts#L43)
+[packages/datasource-toolkit/src/decorators/collection-decorator.ts:43](https://github.com/ForestAdmin/agent-nodejs/blob/e51dad6/packages/datasource-toolkit/src/decorators/collection-decorator.ts#L43)
 
 ___
 
@@ -294,7 +294,7 @@ CollectionDecorator.list
 
 #### Defined in
 
-[packages/datasource-toolkit/src/decorators/collection-decorator.ts:53](https://github.com/ForestAdmin/agent-nodejs/blob/888d6e5/packages/datasource-toolkit/src/decorators/collection-decorator.ts#L53)
+[packages/datasource-toolkit/src/decorators/collection-decorator.ts:53](https://github.com/ForestAdmin/agent-nodejs/blob/e51dad6/packages/datasource-toolkit/src/decorators/collection-decorator.ts#L53)
 
 ___
 
@@ -312,7 +312,7 @@ CollectionDecorator.markSchemaAsDirty
 
 #### Defined in
 
-[packages/datasource-toolkit/src/decorators/collection-decorator.ts:81](https://github.com/ForestAdmin/agent-nodejs/blob/888d6e5/packages/datasource-toolkit/src/decorators/collection-decorator.ts#L81)
+[packages/datasource-toolkit/src/decorators/collection-decorator.ts:81](https://github.com/ForestAdmin/agent-nodejs/blob/e51dad6/packages/datasource-toolkit/src/decorators/collection-decorator.ts#L81)
 
 ___
 
@@ -336,7 +336,7 @@ CollectionDecorator.refineFilter
 
 #### Defined in
 
-[packages/datasource-toolkit/src/decorators/operators-emulate/collection.ts:73](https://github.com/ForestAdmin/agent-nodejs/blob/888d6e5/packages/datasource-toolkit/src/decorators/operators-emulate/collection.ts#L73)
+[packages/datasource-toolkit/src/decorators/operators-emulate/collection.ts:73](https://github.com/ForestAdmin/agent-nodejs/blob/e51dad6/packages/datasource-toolkit/src/decorators/operators-emulate/collection.ts#L73)
 
 ___
 
@@ -360,7 +360,7 @@ CollectionDecorator.refineSchema
 
 #### Defined in
 
-[packages/datasource-toolkit/src/decorators/operators-emulate/collection.ts:52](https://github.com/ForestAdmin/agent-nodejs/blob/888d6e5/packages/datasource-toolkit/src/decorators/operators-emulate/collection.ts#L52)
+[packages/datasource-toolkit/src/decorators/operators-emulate/collection.ts:52](https://github.com/ForestAdmin/agent-nodejs/blob/e51dad6/packages/datasource-toolkit/src/decorators/operators-emulate/collection.ts#L52)
 
 ___
 
@@ -382,7 +382,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/decorators/operators-emulate/collection.ts:26](https://github.com/ForestAdmin/agent-nodejs/blob/888d6e5/packages/datasource-toolkit/src/decorators/operators-emulate/collection.ts#L26)
+[packages/datasource-toolkit/src/decorators/operators-emulate/collection.ts:26](https://github.com/ForestAdmin/agent-nodejs/blob/e51dad6/packages/datasource-toolkit/src/decorators/operators-emulate/collection.ts#L26)
 
 ___
 
@@ -407,4 +407,4 @@ CollectionDecorator.update
 
 #### Defined in
 
-[packages/datasource-toolkit/src/decorators/collection-decorator.ts:59](https://github.com/ForestAdmin/agent-nodejs/blob/888d6e5/packages/datasource-toolkit/src/decorators/collection-decorator.ts#L59)
+[packages/datasource-toolkit/src/decorators/collection-decorator.ts:59](https://github.com/ForestAdmin/agent-nodejs/blob/e51dad6/packages/datasource-toolkit/src/decorators/collection-decorator.ts#L59)
