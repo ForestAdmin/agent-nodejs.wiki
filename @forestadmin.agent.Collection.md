@@ -39,7 +39,7 @@
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:24](https://github.com/ForestAdmin/agent-nodejs/blob/62556ff/packages/agent/src/builder/collection.ts#L24)
+[packages/agent/src/builder/collection.ts:24](https://github.com/ForestAdmin/agent-nodejs/blob/b35dfbc/packages/agent/src/builder/collection.ts#L24)
 
 ## Methods
 
@@ -51,7 +51,7 @@ Add a new action on the collection.
 
 **`example`**
 .addAction('is live', {
-   scope: ActionScope.Single,
+   scope: 'Single',
    execute: async (context, responseBuilder) => {
      return responseBuilder.success(`Is live!`);
    },
@@ -70,7 +70,7 @@ Add a new action on the collection.
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:100](https://github.com/ForestAdmin/agent-nodejs/blob/62556ff/packages/agent/src/builder/collection.ts#L100)
+[packages/agent/src/builder/collection.ts:100](https://github.com/ForestAdmin/agent-nodejs/blob/b35dfbc/packages/agent/src/builder/collection.ts#L100)
 
 ___
 
@@ -82,7 +82,7 @@ Add a new field on the collection.
 
 **`example`**
 .addField('fullName', {
-   columnType: PrimitiveTypes.String,
+   columnType: 'String',
    dependencies: ['firstName', 'lastName'],
    getValues: (records) => records.map(record => `${record.lastName} ${record.firstName}`),
 });
@@ -100,7 +100,7 @@ Add a new field on the collection.
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:117](https://github.com/ForestAdmin/agent-nodejs/blob/62556ff/packages/agent/src/builder/collection.ts#L117)
+[packages/agent/src/builder/collection.ts:117](https://github.com/ForestAdmin/agent-nodejs/blob/b35dfbc/packages/agent/src/builder/collection.ts#L117)
 
 ___
 
@@ -112,7 +112,7 @@ Add a relation between two collections.
 
 **`example`**
 .addRelation('author', {
-  type: FieldTypes.ManyToOne,
+  type: 'ManyToOne',
   foreignCollection: 'persons',
   foreignKey: 'authorId'
 });
@@ -130,7 +130,7 @@ Add a relation between two collections.
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:139](https://github.com/ForestAdmin/agent-nodejs/blob/62556ff/packages/agent/src/builder/collection.ts#L139)
+[packages/agent/src/builder/collection.ts:139](https://github.com/ForestAdmin/agent-nodejs/blob/b35dfbc/packages/agent/src/builder/collection.ts#L139)
 
 ___
 
@@ -143,7 +143,7 @@ Add a new segment on the collection.
 **`example`**
 .addSegment(
    'Wrote more than 2 books',
-   new ConditionTreeLeaf('booksCount', Operator.GreaterThan, 2),
+   new ConditionTreeLeaf('booksCount', 'GreaterThan', 2),
 );
 
 #### Parameters
@@ -159,7 +159,7 @@ Add a new segment on the collection.
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:156](https://github.com/ForestAdmin/agent-nodejs/blob/62556ff/packages/agent/src/builder/collection.ts#L156)
+[packages/agent/src/builder/collection.ts:156](https://github.com/ForestAdmin/agent-nodejs/blob/b35dfbc/packages/agent/src/builder/collection.ts#L156)
 
 ___
 
@@ -185,7 +185,7 @@ As for all the emulation method, the field filtering will be done in-memory.
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:204](https://github.com/ForestAdmin/agent-nodejs/blob/62556ff/packages/agent/src/builder/collection.ts#L204)
+[packages/agent/src/builder/collection.ts:204](https://github.com/ForestAdmin/agent-nodejs/blob/b35dfbc/packages/agent/src/builder/collection.ts#L204)
 
 ___
 
@@ -197,14 +197,14 @@ Enable filtering on a specific field with a specific operator using emulation.
 As for all the emulation method, the field filtering will be done in-memory.
 
 **`example`**
-.emulateFieldOperator('aField', Operator.In);
+.emulateFieldOperator('aField', 'In');
 
 #### Parameters
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `name` | `string` | the name of the field to enable emulation on |
-| `operator` | `Operator` | the operator to emulate |
+| `operator` | ``"Equal"`` \| ``"NotEqual"`` \| ``"LessThan"`` \| ``"GreaterThan"`` \| ``"Like"`` \| ``"NotContains"`` \| ``"LongerThan"`` \| ``"ShorterThan"`` \| ``"IncludesAll"`` \| ``"Today"`` \| ``"Yesterday"`` \| ``"PreviousMonth"`` \| ``"PreviousQuarter"`` \| ``"PreviousWeek"`` \| ``"PreviousYear"`` \| ``"PreviousMonthToDate"`` \| ``"PreviousQuarterToDate"`` \| ``"PreviousWeekToDate"`` \| ``"PreviousXDaysToDate"`` \| ``"PreviousXDays"`` \| ``"PreviousYearToDate"`` \| ``"Present"`` \| ``"Blank"`` \| ``"Missing"`` \| ``"In"`` \| ``"NotIn"`` \| ``"StartsWith"`` \| ``"EndsWith"`` \| ``"Contains"`` \| ``"Before"`` \| ``"After"`` \| ``"AfterXHoursAgo"`` \| ``"BeforeXHoursAgo"`` \| ``"Future"`` \| ``"Past"`` | the operator to emulate |
 
 #### Returns
 
@@ -212,7 +212,7 @@ As for all the emulation method, the field filtering will be done in-memory.
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:225](https://github.com/ForestAdmin/agent-nodejs/blob/62556ff/packages/agent/src/builder/collection.ts#L225)
+[packages/agent/src/builder/collection.ts:225](https://github.com/ForestAdmin/agent-nodejs/blob/b35dfbc/packages/agent/src/builder/collection.ts#L225)
 
 ___
 
@@ -238,7 +238,7 @@ As for all the emulation method, the field sorting will be done in-memory.
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:169](https://github.com/ForestAdmin/agent-nodejs/blob/62556ff/packages/agent/src/builder/collection.ts#L169)
+[packages/agent/src/builder/collection.ts:169](https://github.com/ForestAdmin/agent-nodejs/blob/b35dfbc/packages/agent/src/builder/collection.ts#L169)
 
 ___
 
@@ -266,7 +266,7 @@ Import a field from a many to one or one to one relation.
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:37](https://github.com/ForestAdmin/agent-nodejs/blob/62556ff/packages/agent/src/builder/collection.ts#L37)
+[packages/agent/src/builder/collection.ts:37](https://github.com/ForestAdmin/agent-nodejs/blob/b35dfbc/packages/agent/src/builder/collection.ts#L37)
 
 ___
 
@@ -291,7 +291,7 @@ Remove field by setting its visibility to false.
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:81](https://github.com/ForestAdmin/agent-nodejs/blob/62556ff/packages/agent/src/builder/collection.ts#L81)
+[packages/agent/src/builder/collection.ts:81](https://github.com/ForestAdmin/agent-nodejs/blob/b35dfbc/packages/agent/src/builder/collection.ts#L81)
 
 ___
 
@@ -317,7 +317,7 @@ Allow to rename a field of a given collection.
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:69](https://github.com/ForestAdmin/agent-nodejs/blob/62556ff/packages/agent/src/builder/collection.ts#L69)
+[packages/agent/src/builder/collection.ts:69](https://github.com/ForestAdmin/agent-nodejs/blob/b35dfbc/packages/agent/src/builder/collection.ts#L69)
 
 ___
 
@@ -329,8 +329,8 @@ Replace an implementation for a specific operator on a specific field.
 The operator replacement will be done by the datasource.
 
 **`example`**
-.replaceFieldOperator('booksCount', Operator.Equal, ({ value }) => new ConditionTreeNot(
-  new ConditionTreeLeaf('booksCount', Operator.Equal, value),
+.replaceFieldOperator('booksCount', 'Equal', ({ value }) => new ConditionTreeNot(
+  new ConditionTreeLeaf('booksCount', 'Equal', value),
 ));
 
 #### Parameters
@@ -338,7 +338,7 @@ The operator replacement will be done by the datasource.
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `name` | `string` | the name of the field to filter on |
-| `operator` | `Operator` | the operator to replace |
+| `operator` | ``"Equal"`` \| ``"NotEqual"`` \| ``"LessThan"`` \| ``"GreaterThan"`` \| ``"Like"`` \| ``"NotContains"`` \| ``"LongerThan"`` \| ``"ShorterThan"`` \| ``"IncludesAll"`` \| ``"Today"`` \| ``"Yesterday"`` \| ``"PreviousMonth"`` \| ``"PreviousQuarter"`` \| ``"PreviousWeek"`` \| ``"PreviousYear"`` \| ``"PreviousMonthToDate"`` \| ``"PreviousQuarterToDate"`` \| ``"PreviousWeekToDate"`` \| ``"PreviousXDaysToDate"`` \| ``"PreviousXDays"`` \| ``"PreviousYearToDate"`` \| ``"Present"`` \| ``"Blank"`` \| ``"Missing"`` \| ``"In"`` \| ``"NotIn"`` \| ``"StartsWith"`` \| ``"EndsWith"`` \| ``"Contains"`` \| ``"Before"`` \| ``"After"`` \| ``"AfterXHoursAgo"`` \| ``"BeforeXHoursAgo"`` \| ``"Future"`` \| ``"Past"`` | the operator to replace |
 | `replacer` | `OperatorReplacer` | the proposed implementation |
 
 #### Returns
@@ -347,7 +347,7 @@ The operator replacement will be done by the datasource.
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:246](https://github.com/ForestAdmin/agent-nodejs/blob/62556ff/packages/agent/src/builder/collection.ts#L246)
+[packages/agent/src/builder/collection.ts:246](https://github.com/ForestAdmin/agent-nodejs/blob/b35dfbc/packages/agent/src/builder/collection.ts#L246)
 
 ___
 
@@ -380,7 +380,7 @@ The field sorting will be done by the datasource.
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:189](https://github.com/ForestAdmin/agent-nodejs/blob/62556ff/packages/agent/src/builder/collection.ts#L189)
+[packages/agent/src/builder/collection.ts:189](https://github.com/ForestAdmin/agent-nodejs/blob/b35dfbc/packages/agent/src/builder/collection.ts#L189)
 
 ___
 
@@ -409,4 +409,4 @@ Replace the write behavior of a field.
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:266](https://github.com/ForestAdmin/agent-nodejs/blob/62556ff/packages/agent/src/builder/collection.ts#L266)
+[packages/agent/src/builder/collection.ts:266](https://github.com/ForestAdmin/agent-nodejs/blob/b35dfbc/packages/agent/src/builder/collection.ts#L266)

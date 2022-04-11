@@ -38,7 +38,7 @@
 
 #### Defined in
 
-[packages/datasource-sequelize/src/utils/type-converter.ts:21](https://github.com/ForestAdmin/agent-nodejs/blob/62556ff/packages/datasource-sequelize/src/utils/type-converter.ts#L21)
+[packages/datasource-sequelize/src/utils/type-converter.ts:24](https://github.com/ForestAdmin/agent-nodejs/blob/b35dfbc/packages/datasource-sequelize/src/utils/type-converter.ts#L24)
 
 ___
 
@@ -58,13 +58,13 @@ ___
 
 #### Defined in
 
-[packages/datasource-sequelize/src/utils/type-converter.ts:67](https://github.com/ForestAdmin/agent-nodejs/blob/62556ff/packages/datasource-sequelize/src/utils/type-converter.ts#L67)
+[packages/datasource-sequelize/src/utils/type-converter.ts:70](https://github.com/ForestAdmin/agent-nodejs/blob/b35dfbc/packages/datasource-sequelize/src/utils/type-converter.ts#L70)
 
 ___
 
 ### operatorsForDataType
 
-▸ `Static` **operatorsForDataType**(`dataType`): `Set`<`Operator`\>
+▸ `Static` **operatorsForDataType**(`dataType`): `Set`<``"Equal"`` \| ``"NotEqual"`` \| ``"LessThan"`` \| ``"GreaterThan"`` \| ``"Like"`` \| ``"NotContains"`` \| ``"LongerThan"`` \| ``"ShorterThan"`` \| ``"IncludesAll"`` \| ``"Today"`` \| ``"Yesterday"`` \| ``"PreviousMonth"`` \| ``"PreviousQuarter"`` \| ``"PreviousWeek"`` \| ``"PreviousYear"`` \| ``"PreviousMonthToDate"`` \| ``"PreviousQuarterToDate"`` \| ``"PreviousWeekToDate"`` \| ``"PreviousXDaysToDate"`` \| ``"PreviousXDays"`` \| ``"PreviousYearToDate"`` \| ``"Present"`` \| ``"Blank"`` \| ``"Missing"`` \| ``"In"`` \| ``"NotIn"`` \| ``"StartsWith"`` \| ``"EndsWith"`` \| ``"Contains"`` \| ``"Before"`` \| ``"After"`` \| ``"AfterXHoursAgo"`` \| ``"BeforeXHoursAgo"`` \| ``"Future"`` \| ``"Past"``\>
 
 #### Parameters
 
@@ -74,8 +74,8 @@ ___
 
 #### Returns
 
-`Set`<`Operator`\>
+`Set`<``"Equal"`` \| ``"NotEqual"`` \| ``"LessThan"`` \| ``"GreaterThan"`` \| ``"Like"`` \| ``"NotContains"`` \| ``"LongerThan"`` \| ``"ShorterThan"`` \| ``"IncludesAll"`` \| ``"Today"`` \| ``"Yesterday"`` \| ``"PreviousMonth"`` \| ``"PreviousQuarter"`` \| ``"PreviousWeek"`` \| ``"PreviousYear"`` \| ``"PreviousMonthToDate"`` \| ``"PreviousQuarterToDate"`` \| ``"PreviousWeekToDate"`` \| ``"PreviousXDaysToDate"`` \| ``"PreviousXDays"`` \| ``"PreviousYearToDate"`` \| ``"Present"`` \| ``"Blank"`` \| ``"Missing"`` \| ``"In"`` \| ``"NotIn"`` \| ``"StartsWith"`` \| ``"EndsWith"`` \| ``"Contains"`` \| ``"Before"`` \| ``"After"`` \| ``"AfterXHoursAgo"`` \| ``"BeforeXHoursAgo"`` \| ``"Future"`` \| ``"Past"``\>
 
 #### Defined in
 
-[packages/datasource-sequelize/src/utils/type-converter.ts:93](https://github.com/ForestAdmin/agent-nodejs/blob/62556ff/packages/datasource-sequelize/src/utils/type-converter.ts#L93)
+[packages/datasource-sequelize/src/utils/type-converter.ts:96](https://github.com/ForestAdmin/agent-nodejs/blob/b35dfbc/packages/datasource-sequelize/src/utils/type-converter.ts#L96)

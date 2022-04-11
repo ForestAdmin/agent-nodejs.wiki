@@ -30,7 +30,7 @@
 
 | Name | Type |
 | :------ | :------ |
-| `type` | [`PrimitiveTypes`](../wiki/@forestadmin.datasource-toolkit.PrimitiveTypes) \| `ValidationTypes` |
+| `type` | [`PrimitiveTypes`](../wiki/@forestadmin.datasource-toolkit#primitivetypes) \| `ValidationTypes` |
 | `columnSchema` | [`ColumnSchema`](../wiki/@forestadmin.datasource-toolkit#columnschema) |
 | `enumValue` | `unknown` |
 
@@ -40,7 +40,7 @@
 
 #### Defined in
 
-[packages/datasource-toolkit/src/validation/field.ts:77](https://github.com/ForestAdmin/agent-nodejs/blob/62556ff/packages/datasource-toolkit/src/validation/field.ts#L77)
+[packages/datasource-toolkit/src/validation/field.ts:77](https://github.com/ForestAdmin/agent-nodejs/blob/b35dfbc/packages/datasource-toolkit/src/validation/field.ts#L77)
 
 ___
 
@@ -62,7 +62,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/validation/field.ts:8](https://github.com/ForestAdmin/agent-nodejs/blob/62556ff/packages/datasource-toolkit/src/validation/field.ts#L8)
+[packages/datasource-toolkit/src/validation/field.ts:8](https://github.com/ForestAdmin/agent-nodejs/blob/b35dfbc/packages/datasource-toolkit/src/validation/field.ts#L8)
 
 ___
 
@@ -77,7 +77,7 @@ ___
 | `field` | `string` |
 | `schema` | [`ColumnSchema`](../wiki/@forestadmin.datasource-toolkit#columnschema) |
 | `value` | `unknown` |
-| `allowedTypes?` | readonly ([`PrimitiveTypes`](../wiki/@forestadmin.datasource-toolkit.PrimitiveTypes) \| `ValidationTypes`)[] |
+| `allowedTypes?` | readonly ([`PrimitiveTypes`](../wiki/@forestadmin.datasource-toolkit#primitivetypes) \| `ValidationTypes`)[] |
 
 #### Returns
 
@@ -85,4 +85,4 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/validation/field.ts:49](https://github.com/ForestAdmin/agent-nodejs/blob/62556ff/packages/datasource-toolkit/src/validation/field.ts#L49)
+[packages/datasource-toolkit/src/validation/field.ts:49](https://github.com/ForestAdmin/agent-nodejs/blob/b35dfbc/packages/datasource-toolkit/src/validation/field.ts#L49)

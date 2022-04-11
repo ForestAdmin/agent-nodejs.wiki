@@ -2,18 +2,6 @@
 
 ## Table of contents
 
-### Enumerations
-
-- [ActionFieldType](../wiki/@forestadmin.datasource-toolkit.ActionFieldType)
-- [ActionResultType](../wiki/@forestadmin.datasource-toolkit.ActionResultType)
-- [ActionScope](../wiki/@forestadmin.datasource-toolkit.ActionScope)
-- [AggregationOperation](../wiki/@forestadmin.datasource-toolkit.AggregationOperation)
-- [Aggregator](../wiki/@forestadmin.datasource-toolkit.Aggregator)
-- [DateOperation](../wiki/@forestadmin.datasource-toolkit.DateOperation)
-- [FieldTypes](../wiki/@forestadmin.datasource-toolkit.FieldTypes)
-- [Operator](../wiki/@forestadmin.datasource-toolkit.Operator)
-- [PrimitiveTypes](../wiki/@forestadmin.datasource-toolkit.PrimitiveTypes)
-
 ### Classes
 
 - [ActionCollectionDecorator](../wiki/@forestadmin.datasource-toolkit.ActionCollectionDecorator)
@@ -65,9 +53,13 @@
 ### Type aliases
 
 - [ActionDefinition](../wiki/@forestadmin.datasource-toolkit#actiondefinition)
+- [ActionFieldType](../wiki/@forestadmin.datasource-toolkit#actionfieldtype)
 - [ActionResult](../wiki/@forestadmin.datasource-toolkit#actionresult)
 - [ActionSchema](../wiki/@forestadmin.datasource-toolkit#actionschema)
+- [ActionScope](../wiki/@forestadmin.datasource-toolkit#actionscope)
 - [AggregateResult](../wiki/@forestadmin.datasource-toolkit#aggregateresult)
+- [AggregationOperation](../wiki/@forestadmin.datasource-toolkit#aggregationoperation)
+- [Aggregator](../wiki/@forestadmin.datasource-toolkit#aggregator)
 - [AsyncLeafReplacer](../wiki/@forestadmin.datasource-toolkit#asyncleafreplacer)
 - [BranchComponents](../wiki/@forestadmin.datasource-toolkit#branchcomponents)
 - [CollectionSchema](../wiki/@forestadmin.datasource-toolkit#collectionschema)
@@ -76,8 +68,10 @@
 - [CompositeId](../wiki/@forestadmin.datasource-toolkit#compositeid)
 - [ComputedContext](../wiki/@forestadmin.datasource-toolkit#computedcontext)
 - [DataSourceSchema](../wiki/@forestadmin.datasource-toolkit#datasourceschema)
+- [DateOperation](../wiki/@forestadmin.datasource-toolkit#dateoperation)
 - [ErrorResult](../wiki/@forestadmin.datasource-toolkit#errorresult)
 - [FieldSchema](../wiki/@forestadmin.datasource-toolkit#fieldschema)
+- [FieldTypes](../wiki/@forestadmin.datasource-toolkit#fieldtypes)
 - [File](../wiki/@forestadmin.datasource-toolkit#file)
 - [FileResult](../wiki/@forestadmin.datasource-toolkit#fileresult)
 - [FilterComponents](../wiki/@forestadmin.datasource-toolkit#filtercomponents)
@@ -90,9 +84,11 @@
 - [ManyToOneSchema](../wiki/@forestadmin.datasource-toolkit#manytooneschema)
 - [OneToManySchema](../wiki/@forestadmin.datasource-toolkit#onetomanyschema)
 - [OneToOneSchema](../wiki/@forestadmin.datasource-toolkit#onetooneschema)
+- [Operator](../wiki/@forestadmin.datasource-toolkit#operator)
 - [OperatorReplacer](../wiki/@forestadmin.datasource-toolkit#operatorreplacer)
 - [PaginatedFilterComponents](../wiki/@forestadmin.datasource-toolkit#paginatedfiltercomponents)
 - [PartialRelationSchema](../wiki/@forestadmin.datasource-toolkit#partialrelationschema)
+- [PrimitiveTypes](../wiki/@forestadmin.datasource-toolkit#primitivetypes)
 - [RecordData](../wiki/@forestadmin.datasource-toolkit#recorddata)
 - [RedirectResult](../wiki/@forestadmin.datasource-toolkit#redirectresult)
 - [RelationSchema](../wiki/@forestadmin.datasource-toolkit#relationschema)
@@ -110,7 +106,17 @@
 
 #### Defined in
 
-[packages/datasource-toolkit/src/decorators/actions/types/actions.ts:22](https://github.com/ForestAdmin/agent-nodejs/blob/62556ff/packages/datasource-toolkit/src/decorators/actions/types/actions.ts#L22)
+[packages/datasource-toolkit/src/decorators/actions/types/actions.ts:22](https://github.com/ForestAdmin/agent-nodejs/blob/b35dfbc/packages/datasource-toolkit/src/decorators/actions/types/actions.ts#L22)
+
+___
+
+### ActionFieldType
+
+Ƭ **ActionFieldType**: ``"Boolean"`` \| ``"Collection"`` \| ``"Date"`` \| ``"Dateonly"`` \| ``"Enum"`` \| ``"File"`` \| ``"Json"`` \| ``"Number"`` \| ``"String"`` \| ``"EnumList"`` \| ``"FileList"`` \| ``"NumberList"`` \| ``"StringList"``
+
+#### Defined in
+
+[packages/datasource-toolkit/src/interfaces/action.ts:24](https://github.com/ForestAdmin/agent-nodejs/blob/b35dfbc/packages/datasource-toolkit/src/interfaces/action.ts#L24)
 
 ___
 
@@ -120,7 +126,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/action.ts:80](https://github.com/ForestAdmin/agent-nodejs/blob/62556ff/packages/datasource-toolkit/src/interfaces/action.ts#L80)
+[packages/datasource-toolkit/src/interfaces/action.ts:71](https://github.com/ForestAdmin/agent-nodejs/blob/b35dfbc/packages/datasource-toolkit/src/interfaces/action.ts#L71)
 
 ___
 
@@ -133,12 +139,22 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `generateFile?` | `boolean` |
-| `scope` | [`ActionScope`](../wiki/@forestadmin.datasource-toolkit.ActionScope) |
+| `scope` | [`ActionScope`](../wiki/@forestadmin.datasource-toolkit#actionscope) |
 | `staticForm?` | `boolean` |
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/schema.ts:9](https://github.com/ForestAdmin/agent-nodejs/blob/62556ff/packages/datasource-toolkit/src/interfaces/schema.ts#L9)
+[packages/datasource-toolkit/src/interfaces/schema.ts:5](https://github.com/ForestAdmin/agent-nodejs/blob/b35dfbc/packages/datasource-toolkit/src/interfaces/schema.ts#L5)
+
+___
+
+### ActionScope
+
+Ƭ **ActionScope**: ``"Single"`` \| ``"Bulk"`` \| ``"Global"``
+
+#### Defined in
+
+[packages/datasource-toolkit/src/interfaces/schema.ts:3](https://github.com/ForestAdmin/agent-nodejs/blob/b35dfbc/packages/datasource-toolkit/src/interfaces/schema.ts#L3)
 
 ___
 
@@ -155,7 +171,27 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/aggregation.ts:23](https://github.com/ForestAdmin/agent-nodejs/blob/62556ff/packages/datasource-toolkit/src/interfaces/query/aggregation.ts#L23)
+[packages/datasource-toolkit/src/interfaces/query/aggregation.ts:11](https://github.com/ForestAdmin/agent-nodejs/blob/b35dfbc/packages/datasource-toolkit/src/interfaces/query/aggregation.ts#L11)
+
+___
+
+### AggregationOperation
+
+Ƭ **AggregationOperation**: ``"Count"`` \| ``"Sum"`` \| ``"Avg"`` \| ``"Max"`` \| ``"Min"``
+
+#### Defined in
+
+[packages/datasource-toolkit/src/interfaces/query/aggregation.ts:8](https://github.com/ForestAdmin/agent-nodejs/blob/b35dfbc/packages/datasource-toolkit/src/interfaces/query/aggregation.ts#L8)
+
+___
+
+### Aggregator
+
+Ƭ **Aggregator**: ``"And"`` \| ``"Or"``
+
+#### Defined in
+
+[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/branch.ts:7](https://github.com/ForestAdmin/agent-nodejs/blob/b35dfbc/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/branch.ts#L7)
 
 ___
 
@@ -165,7 +201,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts:74](https://github.com/ForestAdmin/agent-nodejs/blob/62556ff/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts#L74)
+[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts:15](https://github.com/ForestAdmin/agent-nodejs/blob/b35dfbc/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts#L15)
 
 ___
 
@@ -177,12 +213,12 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `aggregator` | [`Aggregator`](../wiki/@forestadmin.datasource-toolkit.Aggregator) |
+| `aggregator` | [`Aggregator`](../wiki/@forestadmin.datasource-toolkit#aggregator) |
 | `conditions` | ([`BranchComponents`](../wiki/@forestadmin.datasource-toolkit#branchcomponents) \| [`LeafComponents`](../wiki/@forestadmin.datasource-toolkit#leafcomponents))[] |
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/branch.ts:12](https://github.com/ForestAdmin/agent-nodejs/blob/62556ff/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/branch.ts#L12)
+[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/branch.ts:9](https://github.com/ForestAdmin/agent-nodejs/blob/b35dfbc/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/branch.ts#L9)
 
 ___
 
@@ -201,7 +237,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/schema.ts:15](https://github.com/ForestAdmin/agent-nodejs/blob/62556ff/packages/datasource-toolkit/src/interfaces/schema.ts#L15)
+[packages/datasource-toolkit/src/interfaces/schema.ts:11](https://github.com/ForestAdmin/agent-nodejs/blob/b35dfbc/packages/datasource-toolkit/src/interfaces/schema.ts#L11)
 
 ___
 
@@ -216,26 +252,26 @@ ___
 | `columnType` | [`ColumnType`](../wiki/@forestadmin.datasource-toolkit#columntype) |
 | `defaultValue?` | `unknown` |
 | `enumValues?` | `string`[] |
-| `filterOperators?` | `Set`<[`Operator`](../wiki/@forestadmin.datasource-toolkit.Operator)\> |
+| `filterOperators?` | `Set`<[`Operator`](../wiki/@forestadmin.datasource-toolkit#operator)\> |
 | `isPrimaryKey?` | `boolean` |
 | `isReadOnly?` | `boolean` |
 | `isSortable?` | `boolean` |
-| `type` | [`Column`](../wiki/@forestadmin.datasource-toolkit.FieldTypes#column) |
-| `validation?` | { `operator`: [`Operator`](../wiki/@forestadmin.datasource-toolkit.Operator) ; `value?`: `unknown`  }[] |
+| `type` | ``"Column"`` |
+| `validation?` | { `operator`: [`Operator`](../wiki/@forestadmin.datasource-toolkit#operator) ; `value?`: `unknown`  }[] |
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/schema.ts:29](https://github.com/ForestAdmin/agent-nodejs/blob/62556ff/packages/datasource-toolkit/src/interfaces/schema.ts#L29)
+[packages/datasource-toolkit/src/interfaces/schema.ts:25](https://github.com/ForestAdmin/agent-nodejs/blob/b35dfbc/packages/datasource-toolkit/src/interfaces/schema.ts#L25)
 
 ___
 
 ### ColumnType
 
-Ƭ **ColumnType**: [`PrimitiveTypes`](../wiki/@forestadmin.datasource-toolkit.PrimitiveTypes) \| { `[key: string]`: [`ColumnType`](../wiki/@forestadmin.datasource-toolkit#columntype);  } \| [[`ColumnType`](../wiki/@forestadmin.datasource-toolkit#columntype)]
+Ƭ **ColumnType**: [`PrimitiveTypes`](../wiki/@forestadmin.datasource-toolkit#primitivetypes) \| { `[key: string]`: [`ColumnType`](../wiki/@forestadmin.datasource-toolkit#columntype);  } \| [[`ColumnType`](../wiki/@forestadmin.datasource-toolkit#columntype)]
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/schema.ts:73](https://github.com/ForestAdmin/agent-nodejs/blob/62556ff/packages/datasource-toolkit/src/interfaces/schema.ts#L73)
+[packages/datasource-toolkit/src/interfaces/schema.ts:69](https://github.com/ForestAdmin/agent-nodejs/blob/b35dfbc/packages/datasource-toolkit/src/interfaces/schema.ts#L69)
 
 ___
 
@@ -245,7 +281,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/record.ts:1](https://github.com/ForestAdmin/agent-nodejs/blob/62556ff/packages/datasource-toolkit/src/interfaces/record.ts#L1)
+[packages/datasource-toolkit/src/interfaces/record.ts:1](https://github.com/ForestAdmin/agent-nodejs/blob/b35dfbc/packages/datasource-toolkit/src/interfaces/record.ts#L1)
 
 ___
 
@@ -261,7 +297,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/decorators/computed/types.ts:6](https://github.com/ForestAdmin/agent-nodejs/blob/62556ff/packages/datasource-toolkit/src/decorators/computed/types.ts#L6)
+[packages/datasource-toolkit/src/decorators/computed/types.ts:6](https://github.com/ForestAdmin/agent-nodejs/blob/b35dfbc/packages/datasource-toolkit/src/decorators/computed/types.ts#L6)
 
 ___
 
@@ -277,7 +313,17 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/schema.ts:22](https://github.com/ForestAdmin/agent-nodejs/blob/62556ff/packages/datasource-toolkit/src/interfaces/schema.ts#L22)
+[packages/datasource-toolkit/src/interfaces/schema.ts:18](https://github.com/ForestAdmin/agent-nodejs/blob/b35dfbc/packages/datasource-toolkit/src/interfaces/schema.ts#L18)
+
+___
+
+### DateOperation
+
+Ƭ **DateOperation**: ``"Year"`` \| ``"Month"`` \| ``"Week"`` \| ``"Day"``
+
+#### Defined in
+
+[packages/datasource-toolkit/src/interfaces/query/aggregation.ts:9](https://github.com/ForestAdmin/agent-nodejs/blob/b35dfbc/packages/datasource-toolkit/src/interfaces/query/aggregation.ts#L9)
 
 ___
 
@@ -290,11 +336,11 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `message` | `string` |
-| `type` | [`Error`](../wiki/@forestadmin.datasource-toolkit.ActionResultType#error) |
+| `type` | ``"Error"`` |
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/action.ts:55](https://github.com/ForestAdmin/agent-nodejs/blob/62556ff/packages/datasource-toolkit/src/interfaces/action.ts#L55)
+[packages/datasource-toolkit/src/interfaces/action.ts:46](https://github.com/ForestAdmin/agent-nodejs/blob/b35dfbc/packages/datasource-toolkit/src/interfaces/action.ts#L46)
 
 ___
 
@@ -304,7 +350,17 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/schema.ts:27](https://github.com/ForestAdmin/agent-nodejs/blob/62556ff/packages/datasource-toolkit/src/interfaces/schema.ts#L27)
+[packages/datasource-toolkit/src/interfaces/schema.ts:23](https://github.com/ForestAdmin/agent-nodejs/blob/b35dfbc/packages/datasource-toolkit/src/interfaces/schema.ts#L23)
+
+___
+
+### FieldTypes
+
+Ƭ **FieldTypes**: ``"Column"`` \| ``"ManyToOne"`` \| ``"OneToOne"`` \| ``"OneToMany"`` \| ``"ManyToMany"``
+
+#### Defined in
+
+[packages/datasource-toolkit/src/interfaces/schema.ts:83](https://github.com/ForestAdmin/agent-nodejs/blob/b35dfbc/packages/datasource-toolkit/src/interfaces/schema.ts#L83)
 
 ___
 
@@ -323,7 +379,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/action.ts:5](https://github.com/ForestAdmin/agent-nodejs/blob/62556ff/packages/datasource-toolkit/src/interfaces/action.ts#L5)
+[packages/datasource-toolkit/src/interfaces/action.ts:5](https://github.com/ForestAdmin/agent-nodejs/blob/b35dfbc/packages/datasource-toolkit/src/interfaces/action.ts#L5)
 
 ___
 
@@ -338,11 +394,11 @@ ___
 | `mimeType` | `string` |
 | `name` | `string` |
 | `stream` | `Readable` |
-| `type` | [`File`](../wiki/@forestadmin.datasource-toolkit.ActionResultType#file) |
+| `type` | ``"File"`` |
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/action.ts:68](https://github.com/ForestAdmin/agent-nodejs/blob/62556ff/packages/datasource-toolkit/src/interfaces/action.ts#L68)
+[packages/datasource-toolkit/src/interfaces/action.ts:59](https://github.com/ForestAdmin/agent-nodejs/blob/b35dfbc/packages/datasource-toolkit/src/interfaces/action.ts#L59)
 
 ___
 
@@ -362,7 +418,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts:3](https://github.com/ForestAdmin/agent-nodejs/blob/62556ff/packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts#L3)
+[packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts:3](https://github.com/ForestAdmin/agent-nodejs/blob/b35dfbc/packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts#L3)
 
 ___
 
@@ -372,7 +428,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/action.ts:3](https://github.com/ForestAdmin/agent-nodejs/blob/62556ff/packages/datasource-toolkit/src/interfaces/action.ts#L3)
+[packages/datasource-toolkit/src/interfaces/action.ts:3](https://github.com/ForestAdmin/agent-nodejs/blob/b35dfbc/packages/datasource-toolkit/src/interfaces/action.ts#L3)
 
 ___
 
@@ -382,7 +438,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts:76](https://github.com/ForestAdmin/agent-nodejs/blob/62556ff/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts#L76)
+[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts:17](https://github.com/ForestAdmin/agent-nodejs/blob/b35dfbc/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts#L17)
 
 ___
 
@@ -395,12 +451,12 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `field` | `string` |
-| `operator` | [`Operator`](../wiki/@forestadmin.datasource-toolkit.Operator) |
+| `operator` | [`Operator`](../wiki/@forestadmin.datasource-toolkit#operator) |
 | `value?` | `unknown` |
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts:77](https://github.com/ForestAdmin/agent-nodejs/blob/62556ff/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts#L77)
+[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts:18](https://github.com/ForestAdmin/agent-nodejs/blob/b35dfbc/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts#L18)
 
 ___
 
@@ -410,7 +466,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts:73](https://github.com/ForestAdmin/agent-nodejs/blob/62556ff/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts#L73)
+[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts:14](https://github.com/ForestAdmin/agent-nodejs/blob/b35dfbc/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts#L14)
 
 ___
 
@@ -420,7 +476,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts:75](https://github.com/ForestAdmin/agent-nodejs/blob/62556ff/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts#L75)
+[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts:16](https://github.com/ForestAdmin/agent-nodejs/blob/b35dfbc/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts#L16)
 
 ___
 
@@ -439,11 +495,11 @@ ___
 | `originKey` | `string` |
 | `originKeyTarget` | `string` |
 | `throughCollection` | `string` |
-| `type` | [`ManyToMany`](../wiki/@forestadmin.datasource-toolkit.FieldTypes#manytomany) |
+| `type` | ``"ManyToMany"`` |
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/schema.ts:62](https://github.com/ForestAdmin/agent-nodejs/blob/62556ff/packages/datasource-toolkit/src/interfaces/schema.ts#L62)
+[packages/datasource-toolkit/src/interfaces/schema.ts:58](https://github.com/ForestAdmin/agent-nodejs/blob/b35dfbc/packages/datasource-toolkit/src/interfaces/schema.ts#L58)
 
 ___
 
@@ -458,11 +514,11 @@ ___
 | `foreignCollection` | `string` |
 | `foreignKey` | `string` |
 | `foreignKeyTarget` | `string` |
-| `type` | [`ManyToOne`](../wiki/@forestadmin.datasource-toolkit.FieldTypes#manytoone) |
+| `type` | ``"ManyToOne"`` |
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/schema.ts:41](https://github.com/ForestAdmin/agent-nodejs/blob/62556ff/packages/datasource-toolkit/src/interfaces/schema.ts#L41)
+[packages/datasource-toolkit/src/interfaces/schema.ts:37](https://github.com/ForestAdmin/agent-nodejs/blob/b35dfbc/packages/datasource-toolkit/src/interfaces/schema.ts#L37)
 
 ___
 
@@ -477,11 +533,11 @@ ___
 | `foreignCollection` | `string` |
 | `originKey` | `string` |
 | `originKeyTarget` | `string` |
-| `type` | [`OneToMany`](../wiki/@forestadmin.datasource-toolkit.FieldTypes#onetomany) |
+| `type` | ``"OneToMany"`` |
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/schema.ts:48](https://github.com/ForestAdmin/agent-nodejs/blob/62556ff/packages/datasource-toolkit/src/interfaces/schema.ts#L48)
+[packages/datasource-toolkit/src/interfaces/schema.ts:44](https://github.com/ForestAdmin/agent-nodejs/blob/b35dfbc/packages/datasource-toolkit/src/interfaces/schema.ts#L44)
 
 ___
 
@@ -496,11 +552,21 @@ ___
 | `foreignCollection` | `string` |
 | `originKey` | `string` |
 | `originKeyTarget` | `string` |
-| `type` | [`OneToOne`](../wiki/@forestadmin.datasource-toolkit.FieldTypes#onetoone) |
+| `type` | ``"OneToOne"`` |
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/schema.ts:55](https://github.com/ForestAdmin/agent-nodejs/blob/62556ff/packages/datasource-toolkit/src/interfaces/schema.ts#L55)
+[packages/datasource-toolkit/src/interfaces/schema.ts:51](https://github.com/ForestAdmin/agent-nodejs/blob/b35dfbc/packages/datasource-toolkit/src/interfaces/schema.ts#L51)
+
+___
+
+### Operator
+
+Ƭ **Operator**: typeof `allOperators`[`number`]
+
+#### Defined in
+
+[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/operators.ts:61](https://github.com/ForestAdmin/agent-nodejs/blob/b35dfbc/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/operators.ts#L61)
 
 ___
 
@@ -510,7 +576,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/decorators/operators-emulate/types.ts:5](https://github.com/ForestAdmin/agent-nodejs/blob/62556ff/packages/datasource-toolkit/src/decorators/operators-emulate/types.ts#L5)
+[packages/datasource-toolkit/src/decorators/operators-emulate/types.ts:5](https://github.com/ForestAdmin/agent-nodejs/blob/b35dfbc/packages/datasource-toolkit/src/decorators/operators-emulate/types.ts#L5)
 
 ___
 
@@ -520,7 +586,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/filter/paginated.ts:5](https://github.com/ForestAdmin/agent-nodejs/blob/62556ff/packages/datasource-toolkit/src/interfaces/query/filter/paginated.ts#L5)
+[packages/datasource-toolkit/src/interfaces/query/filter/paginated.ts:5](https://github.com/ForestAdmin/agent-nodejs/blob/b35dfbc/packages/datasource-toolkit/src/interfaces/query/filter/paginated.ts#L5)
 
 ___
 
@@ -530,7 +596,17 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/decorators/relation/types.ts:10](https://github.com/ForestAdmin/agent-nodejs/blob/62556ff/packages/datasource-toolkit/src/decorators/relation/types.ts#L10)
+[packages/datasource-toolkit/src/decorators/relation/types.ts:10](https://github.com/ForestAdmin/agent-nodejs/blob/b35dfbc/packages/datasource-toolkit/src/decorators/relation/types.ts#L10)
+
+___
+
+### PrimitiveTypes
+
+Ƭ **PrimitiveTypes**: ``"Boolean"`` \| ``"Date"`` \| ``"Dateonly"`` \| ``"Enum"`` \| ``"Json"`` \| ``"Number"`` \| ``"Point"`` \| ``"String"`` \| ``"Timeonly"`` \| ``"Uuid"``
+
+#### Defined in
+
+[packages/datasource-toolkit/src/interfaces/schema.ts:71](https://github.com/ForestAdmin/agent-nodejs/blob/b35dfbc/packages/datasource-toolkit/src/interfaces/schema.ts#L71)
 
 ___
 
@@ -544,7 +620,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/record.ts:2](https://github.com/ForestAdmin/agent-nodejs/blob/62556ff/packages/datasource-toolkit/src/interfaces/record.ts#L2)
+[packages/datasource-toolkit/src/interfaces/record.ts:2](https://github.com/ForestAdmin/agent-nodejs/blob/b35dfbc/packages/datasource-toolkit/src/interfaces/record.ts#L2)
 
 ___
 
@@ -557,11 +633,11 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `path` | `string` |
-| `type` | [`Redirect`](../wiki/@forestadmin.datasource-toolkit.ActionResultType#redirect) |
+| `type` | ``"Redirect"`` |
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/action.ts:75](https://github.com/ForestAdmin/agent-nodejs/blob/62556ff/packages/datasource-toolkit/src/interfaces/action.ts#L75)
+[packages/datasource-toolkit/src/interfaces/action.ts:66](https://github.com/ForestAdmin/agent-nodejs/blob/b35dfbc/packages/datasource-toolkit/src/interfaces/action.ts#L66)
 
 ___
 
@@ -571,7 +647,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/schema.ts:26](https://github.com/ForestAdmin/agent-nodejs/blob/62556ff/packages/datasource-toolkit/src/interfaces/schema.ts#L26)
+[packages/datasource-toolkit/src/interfaces/schema.ts:22](https://github.com/ForestAdmin/agent-nodejs/blob/b35dfbc/packages/datasource-toolkit/src/interfaces/schema.ts#L22)
 
 ___
 
@@ -581,7 +657,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/decorators/segment/types.ts:10](https://github.com/ForestAdmin/agent-nodejs/blob/62556ff/packages/datasource-toolkit/src/decorators/segment/types.ts#L10)
+[packages/datasource-toolkit/src/decorators/segment/types.ts:10](https://github.com/ForestAdmin/agent-nodejs/blob/b35dfbc/packages/datasource-toolkit/src/decorators/segment/types.ts#L10)
 
 ___
 
@@ -598,7 +674,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/sort/index.ts:5](https://github.com/ForestAdmin/agent-nodejs/blob/62556ff/packages/datasource-toolkit/src/interfaces/query/sort/index.ts#L5)
+[packages/datasource-toolkit/src/interfaces/query/sort/index.ts:5](https://github.com/ForestAdmin/agent-nodejs/blob/b35dfbc/packages/datasource-toolkit/src/interfaces/query/sort/index.ts#L5)
 
 ___
 
@@ -613,11 +689,11 @@ ___
 | `format` | ``"html"`` \| ``"text"`` |
 | `invalidated` | `Set`<`string`\> |
 | `message` | `string` |
-| `type` | [`Success`](../wiki/@forestadmin.datasource-toolkit.ActionResultType#success) |
+| `type` | ``"Success"`` |
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/action.ts:48](https://github.com/ForestAdmin/agent-nodejs/blob/62556ff/packages/datasource-toolkit/src/interfaces/action.ts#L48)
+[packages/datasource-toolkit/src/interfaces/action.ts:39](https://github.com/ForestAdmin/agent-nodejs/blob/b35dfbc/packages/datasource-toolkit/src/interfaces/action.ts#L39)
 
 ___
 
@@ -632,12 +708,12 @@ ___
 | `body` | `unknown` |
 | `headers` | { `[key: string]`: `string`;  } |
 | `method` | ``"GET"`` \| ``"POST"`` |
-| `type` | [`Webhook`](../wiki/@forestadmin.datasource-toolkit.ActionResultType#webhook) |
+| `type` | ``"Webhook"`` |
 | `url` | `string` |
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/action.ts:60](https://github.com/ForestAdmin/agent-nodejs/blob/62556ff/packages/datasource-toolkit/src/interfaces/action.ts#L60)
+[packages/datasource-toolkit/src/interfaces/action.ts:51](https://github.com/ForestAdmin/agent-nodejs/blob/b35dfbc/packages/datasource-toolkit/src/interfaces/action.ts#L51)
 
 ___
 
@@ -647,4 +723,4 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/decorators/write/types.ts:12](https://github.com/ForestAdmin/agent-nodejs/blob/62556ff/packages/datasource-toolkit/src/decorators/write/types.ts#L12)
+[packages/datasource-toolkit/src/decorators/write/types.ts:12](https://github.com/ForestAdmin/agent-nodejs/blob/b35dfbc/packages/datasource-toolkit/src/decorators/write/types.ts#L12)

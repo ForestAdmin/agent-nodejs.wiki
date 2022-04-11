@@ -17,14 +17,14 @@
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/aggregation.ts:44](https://github.com/ForestAdmin/agent-nodejs/blob/62556ff/packages/datasource-toolkit/src/interfaces/query/aggregation.ts#L44)
+[packages/datasource-toolkit/src/interfaces/query/aggregation.ts:32](https://github.com/ForestAdmin/agent-nodejs/blob/b35dfbc/packages/datasource-toolkit/src/interfaces/query/aggregation.ts#L32)
 
 ___
 
 ### operation
 
-• `Optional` **operation**: [`DateOperation`](../wiki/@forestadmin.datasource-toolkit.DateOperation)
+• `Optional` **operation**: [`DateOperation`](../wiki/@forestadmin.datasource-toolkit#dateoperation)
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/aggregation.ts:45](https://github.com/ForestAdmin/agent-nodejs/blob/62556ff/packages/datasource-toolkit/src/interfaces/query/aggregation.ts#L45)
+[packages/datasource-toolkit/src/interfaces/query/aggregation.ts:33](https://github.com/ForestAdmin/agent-nodejs/blob/b35dfbc/packages/datasource-toolkit/src/interfaces/query/aggregation.ts#L33)
