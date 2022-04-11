@@ -39,7 +39,7 @@
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:24](https://github.com/ForestAdmin/agent-nodejs/blob/c2e4640/packages/agent/src/builder/collection.ts#L24)
+[packages/agent/src/builder/collection.ts:24](https://github.com/ForestAdmin/agent-nodejs/blob/8900cbd/packages/agent/src/builder/collection.ts#L24)
 
 ## Methods
 
@@ -70,7 +70,7 @@ Add a new action on the collection.
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:100](https://github.com/ForestAdmin/agent-nodejs/blob/c2e4640/packages/agent/src/builder/collection.ts#L100)
+[packages/agent/src/builder/collection.ts:100](https://github.com/ForestAdmin/agent-nodejs/blob/8900cbd/packages/agent/src/builder/collection.ts#L100)
 
 ___
 
@@ -100,7 +100,7 @@ Add a new field on the collection.
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:117](https://github.com/ForestAdmin/agent-nodejs/blob/c2e4640/packages/agent/src/builder/collection.ts#L117)
+[packages/agent/src/builder/collection.ts:117](https://github.com/ForestAdmin/agent-nodejs/blob/8900cbd/packages/agent/src/builder/collection.ts#L117)
 
 ___
 
@@ -130,7 +130,7 @@ Add a relation between two collections.
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:139](https://github.com/ForestAdmin/agent-nodejs/blob/c2e4640/packages/agent/src/builder/collection.ts#L139)
+[packages/agent/src/builder/collection.ts:139](https://github.com/ForestAdmin/agent-nodejs/blob/8900cbd/packages/agent/src/builder/collection.ts#L139)
 
 ___
 
@@ -159,7 +159,7 @@ Add a new segment on the collection.
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:156](https://github.com/ForestAdmin/agent-nodejs/blob/c2e4640/packages/agent/src/builder/collection.ts#L156)
+[packages/agent/src/builder/collection.ts:156](https://github.com/ForestAdmin/agent-nodejs/blob/8900cbd/packages/agent/src/builder/collection.ts#L156)
 
 ___
 
@@ -185,7 +185,7 @@ As for all the emulation method, the field filtering will be done in-memory.
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:204](https://github.com/ForestAdmin/agent-nodejs/blob/c2e4640/packages/agent/src/builder/collection.ts#L204)
+[packages/agent/src/builder/collection.ts:204](https://github.com/ForestAdmin/agent-nodejs/blob/8900cbd/packages/agent/src/builder/collection.ts#L204)
 
 ___
 
@@ -212,7 +212,7 @@ As for all the emulation method, the field filtering will be done in-memory.
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:225](https://github.com/ForestAdmin/agent-nodejs/blob/c2e4640/packages/agent/src/builder/collection.ts#L225)
+[packages/agent/src/builder/collection.ts:225](https://github.com/ForestAdmin/agent-nodejs/blob/8900cbd/packages/agent/src/builder/collection.ts#L225)
 
 ___
 
@@ -238,7 +238,7 @@ As for all the emulation method, the field sorting will be done in-memory.
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:169](https://github.com/ForestAdmin/agent-nodejs/blob/c2e4640/packages/agent/src/builder/collection.ts#L169)
+[packages/agent/src/builder/collection.ts:169](https://github.com/ForestAdmin/agent-nodejs/blob/8900cbd/packages/agent/src/builder/collection.ts#L169)
 
 ___
 
@@ -266,7 +266,7 @@ Import a field from a many to one or one to one relation.
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:37](https://github.com/ForestAdmin/agent-nodejs/blob/c2e4640/packages/agent/src/builder/collection.ts#L37)
+[packages/agent/src/builder/collection.ts:37](https://github.com/ForestAdmin/agent-nodejs/blob/8900cbd/packages/agent/src/builder/collection.ts#L37)
 
 ___
 
@@ -291,7 +291,7 @@ Remove field by setting its visibility to false.
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:81](https://github.com/ForestAdmin/agent-nodejs/blob/c2e4640/packages/agent/src/builder/collection.ts#L81)
+[packages/agent/src/builder/collection.ts:81](https://github.com/ForestAdmin/agent-nodejs/blob/8900cbd/packages/agent/src/builder/collection.ts#L81)
 
 ___
 
@@ -317,7 +317,7 @@ Allow to rename a field of a given collection.
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:69](https://github.com/ForestAdmin/agent-nodejs/blob/c2e4640/packages/agent/src/builder/collection.ts#L69)
+[packages/agent/src/builder/collection.ts:69](https://github.com/ForestAdmin/agent-nodejs/blob/8900cbd/packages/agent/src/builder/collection.ts#L69)
 
 ___
 
@@ -347,7 +347,7 @@ The operator replacement will be done by the datasource.
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:246](https://github.com/ForestAdmin/agent-nodejs/blob/c2e4640/packages/agent/src/builder/collection.ts#L246)
+[packages/agent/src/builder/collection.ts:246](https://github.com/ForestAdmin/agent-nodejs/blob/8900cbd/packages/agent/src/builder/collection.ts#L246)
 
 ___
 
@@ -380,7 +380,7 @@ The field sorting will be done by the datasource.
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:189](https://github.com/ForestAdmin/agent-nodejs/blob/c2e4640/packages/agent/src/builder/collection.ts#L189)
+[packages/agent/src/builder/collection.ts:189](https://github.com/ForestAdmin/agent-nodejs/blob/8900cbd/packages/agent/src/builder/collection.ts#L189)
 
 ___
 
@@ -409,4 +409,4 @@ Replace the write behavior of a field.
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:266](https://github.com/ForestAdmin/agent-nodejs/blob/c2e4640/packages/agent/src/builder/collection.ts#L266)
+[packages/agent/src/builder/collection.ts:266](https://github.com/ForestAdmin/agent-nodejs/blob/8900cbd/packages/agent/src/builder/collection.ts#L266)
