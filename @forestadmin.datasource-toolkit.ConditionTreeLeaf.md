@@ -60,7 +60,7 @@
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts:33](https://github.com/ForestAdmin/agent-nodejs/blob/54431cb/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts#L33)
+[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts:33](https://github.com/ForestAdmin/agent-nodejs/blob/1e20364/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts#L33)
 
 ## Properties
 
@@ -70,7 +70,7 @@
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts:21](https://github.com/ForestAdmin/agent-nodejs/blob/54431cb/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts#L21)
+[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts:21](https://github.com/ForestAdmin/agent-nodejs/blob/1e20364/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts#L21)
 
 ___
 
@@ -80,7 +80,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts:22](https://github.com/ForestAdmin/agent-nodejs/blob/54431cb/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts#L22)
+[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts:22](https://github.com/ForestAdmin/agent-nodejs/blob/1e20364/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts#L22)
 
 ___
 
@@ -90,7 +90,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts:23](https://github.com/ForestAdmin/agent-nodejs/blob/54431cb/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts#L23)
+[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts:23](https://github.com/ForestAdmin/agent-nodejs/blob/1e20364/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts#L23)
 
 ## Accessors
 
@@ -108,7 +108,7 @@ ConditionTree.projection
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts:25](https://github.com/ForestAdmin/agent-nodejs/blob/54431cb/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts#L25)
+[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts:25](https://github.com/ForestAdmin/agent-nodejs/blob/1e20364/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts#L25)
 
 ___
 
@@ -122,7 +122,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts:29](https://github.com/ForestAdmin/agent-nodejs/blob/54431cb/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts#L29)
+[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts:29](https://github.com/ForestAdmin/agent-nodejs/blob/1e20364/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts#L29)
 
 ## Methods
 
@@ -148,7 +148,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/base.ts:19](https://github.com/ForestAdmin/agent-nodejs/blob/54431cb/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/base.ts#L19)
+[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/base.ts:19](https://github.com/ForestAdmin/agent-nodejs/blob/1e20364/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/base.ts#L19)
 
 ___
 
@@ -172,7 +172,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts:44](https://github.com/ForestAdmin/agent-nodejs/blob/54431cb/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts#L44)
+[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts:44](https://github.com/ForestAdmin/agent-nodejs/blob/1e20364/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts#L44)
 
 ___
 
@@ -196,7 +196,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts:40](https://github.com/ForestAdmin/agent-nodejs/blob/54431cb/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts#L40)
+[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts:40](https://github.com/ForestAdmin/agent-nodejs/blob/1e20364/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts#L40)
 
 ___
 
@@ -214,7 +214,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts:52](https://github.com/ForestAdmin/agent-nodejs/blob/54431cb/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts#L52)
+[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts:52](https://github.com/ForestAdmin/agent-nodejs/blob/1e20364/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts#L52)
 
 ___
 
@@ -240,7 +240,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts:83](https://github.com/ForestAdmin/agent-nodejs/blob/54431cb/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts#L83)
+[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts:83](https://github.com/ForestAdmin/agent-nodejs/blob/1e20364/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts#L83)
 
 ___
 
@@ -264,7 +264,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/base.ts:23](https://github.com/ForestAdmin/agent-nodejs/blob/54431cb/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/base.ts#L23)
+[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/base.ts:23](https://github.com/ForestAdmin/agent-nodejs/blob/1e20364/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/base.ts#L23)
 
 ___
 
@@ -284,7 +284,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts:117](https://github.com/ForestAdmin/agent-nodejs/blob/54431cb/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts#L117)
+[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts:117](https://github.com/ForestAdmin/agent-nodejs/blob/1e20364/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts#L117)
 
 ___
 
@@ -308,7 +308,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/base.ts:46](https://github.com/ForestAdmin/agent-nodejs/blob/54431cb/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/base.ts#L46)
+[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/base.ts:46](https://github.com/ForestAdmin/agent-nodejs/blob/1e20364/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/base.ts#L46)
 
 ___
 
@@ -333,7 +333,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts:71](https://github.com/ForestAdmin/agent-nodejs/blob/54431cb/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts#L71)
+[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts:71](https://github.com/ForestAdmin/agent-nodejs/blob/1e20364/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts#L71)
 
 ___
 
@@ -358,7 +358,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts:77](https://github.com/ForestAdmin/agent-nodejs/blob/54431cb/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts#L77)
+[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts:77](https://github.com/ForestAdmin/agent-nodejs/blob/1e20364/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts#L77)
 
 ___
 
@@ -382,7 +382,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts:48](https://github.com/ForestAdmin/agent-nodejs/blob/54431cb/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts#L48)
+[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts:48](https://github.com/ForestAdmin/agent-nodejs/blob/1e20364/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts#L48)
 
 ___
 
@@ -400,4 +400,4 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts:121](https://github.com/ForestAdmin/agent-nodejs/blob/54431cb/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts#L121)
+[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts:121](https://github.com/ForestAdmin/agent-nodejs/blob/1e20364/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/leaf.ts#L121)
