@@ -26,6 +26,7 @@
 ### Methods
 
 - [addCollection](../wiki/@forestadmin.datasource-sequelize.SequelizeDataSource#addcollection)
+- [createCollections](../wiki/@forestadmin.datasource-sequelize.SequelizeDataSource#createcollections)
 - [getCollection](../wiki/@forestadmin.datasource-sequelize.SequelizeDataSource#getcollection)
 
 ## Constructors
@@ -46,7 +47,7 @@ BaseDataSource&lt;SequelizeCollection\&gt;.constructor
 
 #### Defined in
 
-[packages/datasource-sequelize/src/datasource.ts:10](https://github.com/ForestAdmin/agent-nodejs/blob/66a35da/packages/datasource-sequelize/src/datasource.ts#L10)
+[packages/datasource-sequelize/src/datasource.ts:10](https://github.com/ForestAdmin/agent-nodejs/blob/54431cb/packages/datasource-sequelize/src/datasource.ts#L10)
 
 ## Properties
 
@@ -74,7 +75,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-sequelize/src/datasource.ts:8](https://github.com/ForestAdmin/agent-nodejs/blob/66a35da/packages/datasource-sequelize/src/datasource.ts#L8)
+[packages/datasource-sequelize/src/datasource.ts:8](https://github.com/ForestAdmin/agent-nodejs/blob/54431cb/packages/datasource-sequelize/src/datasource.ts#L8)
 
 ## Accessors
 
@@ -117,6 +118,26 @@ BaseDataSource.addCollection
 #### Defined in
 
 packages/datasource-toolkit/dist/src/base-datasource.d.ts:8
+
+___
+
+### createCollections
+
+▸ `Protected` **createCollections**(`models`): `void`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `models` | `Object` |
+
+#### Returns
+
+`void`
+
+#### Defined in
+
+[packages/datasource-sequelize/src/datasource.ts:20](https://github.com/ForestAdmin/agent-nodejs/blob/54431cb/packages/datasource-sequelize/src/datasource.ts#L20)
 
 ___
 
