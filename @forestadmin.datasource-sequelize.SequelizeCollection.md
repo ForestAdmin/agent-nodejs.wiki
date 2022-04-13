@@ -56,7 +56,7 @@ BaseCollection.constructor
 
 #### Defined in
 
-[packages/datasource-sequelize/src/collection.ts:24](https://github.com/ForestAdmin/agent-nodejs/blob/ee770ba/packages/datasource-sequelize/src/collection.ts#L24)
+[packages/datasource-sequelize/src/collection.ts:24](https://github.com/ForestAdmin/agent-nodejs/blob/40d05a9/packages/datasource-sequelize/src/collection.ts#L24)
 
 ## Properties
 
@@ -80,7 +80,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-sequelize/src/collection.ts:20](https://github.com/ForestAdmin/agent-nodejs/blob/ee770ba/packages/datasource-sequelize/src/collection.ts#L20)
+[packages/datasource-sequelize/src/collection.ts:20](https://github.com/ForestAdmin/agent-nodejs/blob/40d05a9/packages/datasource-sequelize/src/collection.ts#L20)
 
 ___
 
@@ -232,7 +232,7 @@ BaseCollection.aggregate
 
 #### Defined in
 
-[packages/datasource-sequelize/src/collection.ts:81](https://github.com/ForestAdmin/agent-nodejs/blob/ee770ba/packages/datasource-sequelize/src/collection.ts#L81)
+[packages/datasource-sequelize/src/collection.ts:81](https://github.com/ForestAdmin/agent-nodejs/blob/40d05a9/packages/datasource-sequelize/src/collection.ts#L81)
 
 ___
 
@@ -256,7 +256,7 @@ BaseCollection.create
 
 #### Defined in
 
-[packages/datasource-sequelize/src/collection.ts:38](https://github.com/ForestAdmin/agent-nodejs/blob/ee770ba/packages/datasource-sequelize/src/collection.ts#L38)
+[packages/datasource-sequelize/src/collection.ts:38](https://github.com/ForestAdmin/agent-nodejs/blob/40d05a9/packages/datasource-sequelize/src/collection.ts#L38)
 
 ___
 
@@ -280,7 +280,7 @@ BaseCollection.delete
 
 #### Defined in
 
-[packages/datasource-sequelize/src/collection.ts:75](https://github.com/ForestAdmin/agent-nodejs/blob/ee770ba/packages/datasource-sequelize/src/collection.ts#L75)
+[packages/datasource-sequelize/src/collection.ts:75](https://github.com/ForestAdmin/agent-nodejs/blob/40d05a9/packages/datasource-sequelize/src/collection.ts#L75)
 
 ___
 
@@ -365,7 +365,7 @@ BaseCollection.list
 
 #### Defined in
 
-[packages/datasource-sequelize/src/collection.ts:44](https://github.com/ForestAdmin/agent-nodejs/blob/ee770ba/packages/datasource-sequelize/src/collection.ts#L44)
+[packages/datasource-sequelize/src/collection.ts:44](https://github.com/ForestAdmin/agent-nodejs/blob/40d05a9/packages/datasource-sequelize/src/collection.ts#L44)
 
 ___
 
@@ -390,4 +390,4 @@ BaseCollection.update
 
 #### Defined in
 
-[packages/datasource-sequelize/src/collection.ts:68](https://github.com/ForestAdmin/agent-nodejs/blob/ee770ba/packages/datasource-sequelize/src/collection.ts#L68)
+[packages/datasource-sequelize/src/collection.ts:68](https://github.com/ForestAdmin/agent-nodejs/blob/40d05a9/packages/datasource-sequelize/src/collection.ts#L68)
