@@ -4,7 +4,7 @@
 
 ## Hierarchy
 
-- `Array`<[`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause)\>
+- `Array`<[`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)\>
 
   ↳ **`Sort`**
 
@@ -82,7 +82,7 @@
 
 #### Inherited from
 
-Array<SortClause\>.constructor
+Array<PlainSortClause\>.constructor
 
 #### Defined in
 
@@ -94,11 +94,11 @@ node_modules/typescript/lib/lib.es5.d.ts:1455
 
 | Name | Type |
 | :------ | :------ |
-| `...items` | [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause)[] |
+| `...items` | [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)[] |
 
 #### Inherited from
 
-Array<SortClause\>.constructor
+Array<PlainSortClause\>.constructor
 
 #### Defined in
 
@@ -128,7 +128,7 @@ ___
 
 #### Inherited from
 
-Array.\_\_@species@57881
+Array.\_\_@species@57971
 
 #### Defined in
 
@@ -146,23 +146,23 @@ node_modules/typescript/lib/lib.es2015.symbol.wellknown.d.ts:314
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/sort/index.ts:8](https://github.com/ForestAdmin/agent-nodejs/blob/40d05a9/packages/datasource-toolkit/src/interfaces/query/sort/index.ts#L8)
+[packages/datasource-toolkit/src/interfaces/query/sort/index.ts:8](https://github.com/ForestAdmin/agent-nodejs/blob/1421c6d/packages/datasource-toolkit/src/interfaces/query/sort/index.ts#L8)
 
 ## Methods
 
 ### [iterator]
 
-▸ **[iterator]**(): `IterableIterator`<[`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause)\>
+▸ **[iterator]**(): `IterableIterator`<[`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)\>
 
 Iterator
 
 #### Returns
 
-`IterableIterator`<[`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause)\>
+`IterableIterator`<[`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)\>
 
 #### Inherited from
 
-Array.\_\_@iterator@57370
+Array.\_\_@iterator@57460
 
 #### Defined in
 
@@ -193,7 +193,7 @@ when they will be absent when used in a 'with' statement.
 
 #### Inherited from
 
-Array.\_\_@unscopables@57372
+Array.\_\_@unscopables@57462
 
 #### Defined in
 
@@ -217,13 +217,13 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/sort/index.ts:41](https://github.com/ForestAdmin/agent-nodejs/blob/40d05a9/packages/datasource-toolkit/src/interfaces/query/sort/index.ts#L41)
+[packages/datasource-toolkit/src/interfaces/query/sort/index.ts:43](https://github.com/ForestAdmin/agent-nodejs/blob/1421c6d/packages/datasource-toolkit/src/interfaces/query/sort/index.ts#L43)
 
 ___
 
 ### at
 
-▸ **at**(`index`): [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause)
+▸ **at**(`index`): [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)
 
 Takes an integer value and returns the item at that index,
 allowing for positive and negative integers.
@@ -237,7 +237,7 @@ Negative integers count back from the last item in the array.
 
 #### Returns
 
-[`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause)
+[`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)
 
 #### Inherited from
 
@@ -251,7 +251,7 @@ ___
 
 ### concat
 
-▸ **concat**(...`items`): [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause)[]
+▸ **concat**(...`items`): [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)[]
 
 Combines two or more arrays.
 This method returns a new array without modifying any existing arrays.
@@ -260,11 +260,11 @@ This method returns a new array without modifying any existing arrays.
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `...items` | `ConcatArray`<[`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause)\>[] | Additional arrays and/or items to add to the end of the array. |
+| `...items` | `ConcatArray`<[`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)\>[] | Additional arrays and/or items to add to the end of the array. |
 
 #### Returns
 
-[`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause)[]
+[`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)[]
 
 #### Inherited from
 
@@ -274,7 +274,7 @@ Array.concat
 
 node_modules/typescript/lib/lib.es5.d.ts:1297
 
-▸ **concat**(...`items`): [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause)[]
+▸ **concat**(...`items`): [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)[]
 
 Combines two or more arrays.
 This method returns a new array without modifying any existing arrays.
@@ -283,11 +283,11 @@ This method returns a new array without modifying any existing arrays.
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `...items` | ([`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause) \| `ConcatArray`<[`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause)\>)[] | Additional arrays and/or items to add to the end of the array. |
+| `...items` | ([`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause) \| `ConcatArray`<[`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)\>)[] | Additional arrays and/or items to add to the end of the array. |
 
 #### Returns
 
-[`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause)[]
+[`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)[]
 
 #### Inherited from
 
@@ -330,13 +330,13 @@ ___
 
 ### entries
 
-▸ **entries**(): `IterableIterator`<[`number`, [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause)]\>
+▸ **entries**(): `IterableIterator`<[`number`, [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)]\>
 
 Returns an iterable of key, value pairs for every entry in the array
 
 #### Returns
 
-`IterableIterator`<[`number`, [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause)]\>
+`IterableIterator`<[`number`, [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)]\>
 
 #### Inherited from
 
@@ -358,13 +358,13 @@ Determines whether all the members of an array satisfy the specified test.
 
 | Name | Type |
 | :------ | :------ |
-| `S` | extends [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause) |
+| `S` | extends [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause) |
 
 #### Parameters
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `predicate` | (`value`: [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause), `index`: `number`, `array`: [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause)[]) => value is S | A function that accepts up to three arguments. The every method calls the predicate function for each element in the array until the predicate returns a value which is coercible to the Boolean value false, or until the end of the array. |
+| `predicate` | (`value`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause), `index`: `number`, `array`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)[]) => value is S | A function that accepts up to three arguments. The every method calls the predicate function for each element in the array until the predicate returns a value which is coercible to the Boolean value false, or until the end of the array. |
 | `thisArg?` | `any` | An object to which the this keyword can refer in the predicate function. If thisArg is omitted, undefined is used as the this value. |
 
 #### Returns
@@ -387,7 +387,7 @@ Determines whether all the members of an array satisfy the specified test.
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `predicate` | (`value`: [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause), `index`: `number`, `array`: [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause)[]) => `unknown` | A function that accepts up to three arguments. The every method calls the predicate function for each element in the array until the predicate returns a value which is coercible to the Boolean value false, or until the end of the array. |
+| `predicate` | (`value`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause), `index`: `number`, `array`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)[]) => `unknown` | A function that accepts up to three arguments. The every method calls the predicate function for each element in the array until the predicate returns a value which is coercible to the Boolean value false, or until the end of the array. |
 | `thisArg?` | `any` | An object to which the this keyword can refer in the predicate function. If thisArg is omitted, undefined is used as the this value. |
 
 #### Returns
@@ -414,7 +414,7 @@ Changes all array elements from `start` to `end` index to a static `value` and r
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `value` | [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause) | value to fill array section with |
+| `value` | [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause) | value to fill array section with |
 | `start?` | `number` | index to start filling the array at. If start is negative, it is treated as length+start where length is the length of the array. |
 | `end?` | `number` | index to stop filling the array at. If end is negative, it is treated as length+end. |
 
@@ -442,13 +442,13 @@ Returns the elements of an array that meet the condition specified in a callback
 
 | Name | Type |
 | :------ | :------ |
-| `S` | extends [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause) |
+| `S` | extends [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause) |
 
 #### Parameters
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `predicate` | (`value`: [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause), `index`: `number`, `array`: [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause)[]) => value is S | A function that accepts up to three arguments. The filter method calls the predicate function one time for each element in the array. |
+| `predicate` | (`value`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause), `index`: `number`, `array`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)[]) => value is S | A function that accepts up to three arguments. The filter method calls the predicate function one time for each element in the array. |
 | `thisArg?` | `any` | An object to which the this keyword can refer in the predicate function. If thisArg is omitted, undefined is used as the this value. |
 
 #### Returns
@@ -463,7 +463,7 @@ Array.filter
 
 node_modules/typescript/lib/lib.es5.d.ts:1416
 
-▸ **filter**(`predicate`, `thisArg?`): [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause)[]
+▸ **filter**(`predicate`, `thisArg?`): [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)[]
 
 Returns the elements of an array that meet the condition specified in a callback function.
 
@@ -471,12 +471,12 @@ Returns the elements of an array that meet the condition specified in a callback
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `predicate` | (`value`: [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause), `index`: `number`, `array`: [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause)[]) => `unknown` | A function that accepts up to three arguments. The filter method calls the predicate function one time for each element in the array. |
+| `predicate` | (`value`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause), `index`: `number`, `array`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)[]) => `unknown` | A function that accepts up to three arguments. The filter method calls the predicate function one time for each element in the array. |
 | `thisArg?` | `any` | An object to which the this keyword can refer in the predicate function. If thisArg is omitted, undefined is used as the this value. |
 
 #### Returns
 
-[`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause)[]
+[`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)[]
 
 #### Inherited from
 
@@ -499,13 +499,13 @@ otherwise.
 
 | Name | Type |
 | :------ | :------ |
-| `S` | extends [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause) |
+| `S` | extends [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause) |
 
 #### Parameters
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `predicate` | (`value`: [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause), `index`: `number`, `obj`: [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause)[]) => value is S | find calls predicate once for each element of the array, in ascending order, until it finds one where predicate returns true. If such an element is found, find immediately returns that element value. Otherwise, find returns undefined. |
+| `predicate` | (`value`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause), `index`: `number`, `obj`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)[]) => value is S | find calls predicate once for each element of the array, in ascending order, until it finds one where predicate returns true. If such an element is found, find immediately returns that element value. Otherwise, find returns undefined. |
 | `thisArg?` | `any` | If provided, it will be used as the this value for each invocation of predicate. If it is not provided, undefined is used instead. |
 
 #### Returns
@@ -520,18 +520,18 @@ Array.find
 
 node_modules/typescript/lib/lib.es2015.core.d.ts:31
 
-▸ **find**(`predicate`, `thisArg?`): [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause)
+▸ **find**(`predicate`, `thisArg?`): [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `predicate` | (`value`: [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause), `index`: `number`, `obj`: [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause)[]) => `unknown` |
+| `predicate` | (`value`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause), `index`: `number`, `obj`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)[]) => `unknown` |
 | `thisArg?` | `any` |
 
 #### Returns
 
-[`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause)
+[`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)
 
 #### Inherited from
 
@@ -554,7 +554,7 @@ otherwise.
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `predicate` | (`value`: [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause), `index`: `number`, `obj`: [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause)[]) => `unknown` | find calls predicate once for each element of the array, in ascending order, until it finds one where predicate returns true. If such an element is found, findIndex immediately returns that element index. Otherwise, findIndex returns -1. |
+| `predicate` | (`value`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause), `index`: `number`, `obj`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)[]) => `unknown` | find calls predicate once for each element of the array, in ascending order, until it finds one where predicate returns true. If such an element is found, findIndex immediately returns that element index. Otherwise, findIndex returns -1. |
 | `thisArg?` | `any` | If provided, it will be used as the this value for each invocation of predicate. If it is not provided, undefined is used instead. |
 
 #### Returns
@@ -624,7 +624,7 @@ This is identical to a map followed by flat with depth 1.
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `callback` | (`value`: [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause), `index`: `number`, `array`: [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause)[]) => `U` \| readonly `U`[] | A function that accepts up to three arguments. The flatMap method calls the callback function one time for each element in the array. |
+| `callback` | (`value`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause), `index`: `number`, `array`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)[]) => `U` \| readonly `U`[] | A function that accepts up to three arguments. The flatMap method calls the callback function one time for each element in the array. |
 | `thisArg?` | `This` | An object to which the this keyword can refer in the callback function. If thisArg is omitted, undefined is used as the this value. |
 
 #### Returns
@@ -651,7 +651,7 @@ Performs the specified action for each element in an array.
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `callbackfn` | (`value`: [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause), `index`: `number`, `array`: [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause)[]) => `void` | A function that accepts up to three arguments. forEach calls the callbackfn function one time for each element in the array. |
+| `callbackfn` | (`value`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause), `index`: `number`, `array`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)[]) => `void` | A function that accepts up to three arguments. forEach calls the callbackfn function one time for each element in the array. |
 | `thisArg?` | `any` | An object to which the this keyword can refer in the callbackfn function. If thisArg is omitted, undefined is used as the this value. |
 
 #### Returns
@@ -678,7 +678,7 @@ Determines whether an array includes a certain element, returning true or false 
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `searchElement` | [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause) | The element to search for. |
+| `searchElement` | [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause) | The element to search for. |
 | `fromIndex?` | `number` | The position in this array at which to begin searching for searchElement. |
 
 #### Returns
@@ -705,7 +705,7 @@ Returns the index of the first occurrence of a value in an array, or -1 if it is
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `searchElement` | [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause) | The value to locate in the array. |
+| `searchElement` | [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause) | The value to locate in the array. |
 | `fromIndex?` | `number` | The array index at which to begin the search. If fromIndex is omitted, the search starts at index 0. |
 
 #### Returns
@@ -732,7 +732,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/sort/index.ts:24](https://github.com/ForestAdmin/agent-nodejs/blob/40d05a9/packages/datasource-toolkit/src/interfaces/query/sort/index.ts#L24)
+[packages/datasource-toolkit/src/interfaces/query/sort/index.ts:26](https://github.com/ForestAdmin/agent-nodejs/blob/1421c6d/packages/datasource-toolkit/src/interfaces/query/sort/index.ts#L26)
 
 ___
 
@@ -792,7 +792,7 @@ Returns the index of the last occurrence of a specified value in an array, or -1
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `searchElement` | [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause) | The value to locate in the array. |
+| `searchElement` | [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause) | The value to locate in the array. |
 | `fromIndex?` | `number` | The array index at which to begin searching backward. If fromIndex is omitted, the search starts at the last index in the array. |
 
 #### Returns
@@ -825,7 +825,7 @@ Calls a defined callback function on each element of an array, and returns an ar
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `callbackfn` | (`value`: [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause), `index`: `number`, `array`: [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause)[]) => `U` | A function that accepts up to three arguments. The map method calls the callbackfn function one time for each element in the array. |
+| `callbackfn` | (`value`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause), `index`: `number`, `array`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)[]) => `U` | A function that accepts up to three arguments. The map method calls the callbackfn function one time for each element in the array. |
 | `thisArg?` | `any` | An object to which the this keyword can refer in the callbackfn function. If thisArg is omitted, undefined is used as the this value. |
 
 #### Returns
@@ -858,20 +858,20 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/sort/index.ts:18](https://github.com/ForestAdmin/agent-nodejs/blob/40d05a9/packages/datasource-toolkit/src/interfaces/query/sort/index.ts#L18)
+[packages/datasource-toolkit/src/interfaces/query/sort/index.ts:20](https://github.com/ForestAdmin/agent-nodejs/blob/1421c6d/packages/datasource-toolkit/src/interfaces/query/sort/index.ts#L20)
 
 ___
 
 ### pop
 
-▸ **pop**(): [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause)
+▸ **pop**(): [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)
 
 Removes the last element from an array and returns it.
 If the array is empty, undefined is returned and the array is not modified.
 
 #### Returns
 
-[`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause)
+[`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)
 
 #### Inherited from
 
@@ -893,7 +893,7 @@ Appends new elements to the end of an array, and returns the new length of the a
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `...items` | [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause)[] | New elements to add to the array. |
+| `...items` | [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)[] | New elements to add to the array. |
 
 #### Returns
 
@@ -911,7 +911,7 @@ ___
 
 ### reduce
 
-▸ **reduce**(`callbackfn`): [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause)
+▸ **reduce**(`callbackfn`): [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)
 
 Calls the specified callback function for all the elements in an array. The return value of the callback function is the accumulated result, and is provided as an argument in the next call to the callback function.
 
@@ -919,11 +919,11 @@ Calls the specified callback function for all the elements in an array. The retu
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `callbackfn` | (`previousValue`: [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause), `currentValue`: [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause), `currentIndex`: `number`, `array`: [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause)[]) => [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause) | A function that accepts up to four arguments. The reduce method calls the callbackfn function one time for each element in the array. |
+| `callbackfn` | (`previousValue`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause), `currentValue`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause), `currentIndex`: `number`, `array`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)[]) => [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause) | A function that accepts up to four arguments. The reduce method calls the callbackfn function one time for each element in the array. |
 
 #### Returns
 
-[`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause)
+[`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)
 
 #### Inherited from
 
@@ -933,18 +933,18 @@ Array.reduce
 
 node_modules/typescript/lib/lib.es5.d.ts:1428
 
-▸ **reduce**(`callbackfn`, `initialValue`): [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause)
+▸ **reduce**(`callbackfn`, `initialValue`): [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `callbackfn` | (`previousValue`: [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause), `currentValue`: [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause), `currentIndex`: `number`, `array`: [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause)[]) => [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause) |
-| `initialValue` | [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause) |
+| `callbackfn` | (`previousValue`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause), `currentValue`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause), `currentIndex`: `number`, `array`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)[]) => [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause) |
+| `initialValue` | [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause) |
 
 #### Returns
 
-[`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause)
+[`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)
 
 #### Inherited from
 
@@ -968,7 +968,7 @@ Calls the specified callback function for all the elements in an array. The retu
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `callbackfn` | (`previousValue`: `U`, `currentValue`: [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause), `currentIndex`: `number`, `array`: [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause)[]) => `U` | A function that accepts up to four arguments. The reduce method calls the callbackfn function one time for each element in the array. |
+| `callbackfn` | (`previousValue`: `U`, `currentValue`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause), `currentIndex`: `number`, `array`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)[]) => `U` | A function that accepts up to four arguments. The reduce method calls the callbackfn function one time for each element in the array. |
 | `initialValue` | `U` | If initialValue is specified, it is used as the initial value to start the accumulation. The first call to the callbackfn function provides this value as an argument instead of an array value. |
 
 #### Returns
@@ -987,7 +987,7 @@ ___
 
 ### reduceRight
 
-▸ **reduceRight**(`callbackfn`): [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause)
+▸ **reduceRight**(`callbackfn`): [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)
 
 Calls the specified callback function for all the elements in an array, in descending order. The return value of the callback function is the accumulated result, and is provided as an argument in the next call to the callback function.
 
@@ -995,11 +995,11 @@ Calls the specified callback function for all the elements in an array, in desce
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `callbackfn` | (`previousValue`: [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause), `currentValue`: [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause), `currentIndex`: `number`, `array`: [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause)[]) => [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause) | A function that accepts up to four arguments. The reduceRight method calls the callbackfn function one time for each element in the array. |
+| `callbackfn` | (`previousValue`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause), `currentValue`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause), `currentIndex`: `number`, `array`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)[]) => [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause) | A function that accepts up to four arguments. The reduceRight method calls the callbackfn function one time for each element in the array. |
 
 #### Returns
 
-[`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause)
+[`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)
 
 #### Inherited from
 
@@ -1009,18 +1009,18 @@ Array.reduceRight
 
 node_modules/typescript/lib/lib.es5.d.ts:1441
 
-▸ **reduceRight**(`callbackfn`, `initialValue`): [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause)
+▸ **reduceRight**(`callbackfn`, `initialValue`): [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `callbackfn` | (`previousValue`: [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause), `currentValue`: [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause), `currentIndex`: `number`, `array`: [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause)[]) => [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause) |
-| `initialValue` | [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause) |
+| `callbackfn` | (`previousValue`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause), `currentValue`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause), `currentIndex`: `number`, `array`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)[]) => [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause) |
+| `initialValue` | [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause) |
 
 #### Returns
 
-[`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause)
+[`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)
 
 #### Inherited from
 
@@ -1044,7 +1044,7 @@ Calls the specified callback function for all the elements in an array, in desce
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `callbackfn` | (`previousValue`: `U`, `currentValue`: [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause), `currentIndex`: `number`, `array`: [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause)[]) => `U` | A function that accepts up to four arguments. The reduceRight method calls the callbackfn function one time for each element in the array. |
+| `callbackfn` | (`previousValue`: `U`, `currentValue`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause), `currentIndex`: `number`, `array`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)[]) => `U` | A function that accepts up to four arguments. The reduceRight method calls the callbackfn function one time for each element in the array. |
 | `initialValue` | `U` | If initialValue is specified, it is used as the initial value to start the accumulation. The first call to the callbackfn function provides this value as an argument instead of an array value. |
 
 #### Returns
@@ -1069,7 +1069,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `callback` | (`clause`: [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause)) => [`Sort`](../wiki/@forestadmin.datasource-toolkit.Sort) \| [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause) \| [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause)[] |
+| `callback` | (`clause`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)) => [`Sort`](../wiki/@forestadmin.datasource-toolkit.Sort) \| [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause) \| [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)[] |
 
 #### Returns
 
@@ -1077,20 +1077,20 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/sort/index.ts:12](https://github.com/ForestAdmin/agent-nodejs/blob/40d05a9/packages/datasource-toolkit/src/interfaces/query/sort/index.ts#L12)
+[packages/datasource-toolkit/src/interfaces/query/sort/index.ts:12](https://github.com/ForestAdmin/agent-nodejs/blob/1421c6d/packages/datasource-toolkit/src/interfaces/query/sort/index.ts#L12)
 
 ___
 
 ### reverse
 
-▸ **reverse**(): [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause)[]
+▸ **reverse**(): [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)[]
 
 Reverses the elements in an array in place.
 This method mutates the array and returns a reference to the same array.
 
 #### Returns
 
-[`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause)[]
+[`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)[]
 
 #### Inherited from
 
@@ -1104,14 +1104,14 @@ ___
 
 ### shift
 
-▸ **shift**(): [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause)
+▸ **shift**(): [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)
 
 Removes the first element from an array and returns it.
 If the array is empty, undefined is returned and the array is not modified.
 
 #### Returns
 
-[`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause)
+[`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)
 
 #### Inherited from
 
@@ -1125,7 +1125,7 @@ ___
 
 ### slice
 
-▸ **slice**(`start?`, `end?`): [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause)[]
+▸ **slice**(`start?`, `end?`): [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)[]
 
 Returns a copy of a section of an array.
 For both start and end, a negative index can be used to indicate an offset from the end of the array.
@@ -1140,7 +1140,7 @@ For example, -2 refers to the second to last element of the array.
 
 #### Returns
 
-[`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause)[]
+[`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)[]
 
 #### Inherited from
 
@@ -1162,7 +1162,7 @@ Determines whether the specified callback function returns true for any element 
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `predicate` | (`value`: [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause), `index`: `number`, `array`: [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause)[]) => `unknown` | A function that accepts up to three arguments. The some method calls the predicate function for each element in the array until the predicate returns a value which is coercible to the Boolean value true, or until the end of the array. |
+| `predicate` | (`value`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause), `index`: `number`, `array`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)[]) => `unknown` | A function that accepts up to three arguments. The some method calls the predicate function for each element in the array until the predicate returns a value which is coercible to the Boolean value true, or until the end of the array. |
 | `thisArg?` | `any` | An object to which the this keyword can refer in the predicate function. If thisArg is omitted, undefined is used as the this value. |
 
 #### Returns
@@ -1190,7 +1190,7 @@ This method mutates the array and returns a reference to the same array.
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `compareFn?` | (`a`: [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause), `b`: [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause)) => `number` | Function used to determine the order of the elements. It is expected to return a negative value if the first argument is less than the second argument, zero if they're equal, and a positive value otherwise. If omitted, the elements are sorted in ascending, ASCII character order. ```ts [11,2,22,1].sort((a, b) => a - b) ``` |
+| `compareFn?` | (`a`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause), `b`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)) => `number` | Function used to determine the order of the elements. It is expected to return a negative value if the first argument is less than the second argument, zero if they're equal, and a positive value otherwise. If omitted, the elements are sorted in ascending, ASCII character order. ```ts [11,2,22,1].sort((a, b) => a - b) ``` |
 
 #### Returns
 
@@ -1208,7 +1208,7 @@ ___
 
 ### splice
 
-▸ **splice**(`start`, `deleteCount?`): [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause)[]
+▸ **splice**(`start`, `deleteCount?`): [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)[]
 
 Removes elements from an array and, if necessary, inserts new elements in their place, returning the deleted elements.
 
@@ -1221,7 +1221,7 @@ Removes elements from an array and, if necessary, inserts new elements in their 
 
 #### Returns
 
-[`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause)[]
+[`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)[]
 
 An array containing the elements that were deleted.
 
@@ -1233,7 +1233,7 @@ Array.splice
 
 node_modules/typescript/lib/lib.es5.d.ts:1346
 
-▸ **splice**(`start`, `deleteCount`, ...`items`): [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause)[]
+▸ **splice**(`start`, `deleteCount`, ...`items`): [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)[]
 
 Removes elements from an array and, if necessary, inserts new elements in their place, returning the deleted elements.
 
@@ -1243,11 +1243,11 @@ Removes elements from an array and, if necessary, inserts new elements in their 
 | :------ | :------ | :------ |
 | `start` | `number` | The zero-based location in the array from which to start removing elements. |
 | `deleteCount` | `number` | The number of elements to remove. |
-| `...items` | [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause)[] | Elements to insert into the array in place of the deleted elements. |
+| `...items` | [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)[] | Elements to insert into the array in place of the deleted elements. |
 
 #### Returns
 
-[`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause)[]
+[`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)[]
 
 An array containing the elements that were deleted.
 
@@ -1311,7 +1311,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/sort/index.ts:28](https://github.com/ForestAdmin/agent-nodejs/blob/40d05a9/packages/datasource-toolkit/src/interfaces/query/sort/index.ts#L28)
+[packages/datasource-toolkit/src/interfaces/query/sort/index.ts:30](https://github.com/ForestAdmin/agent-nodejs/blob/1421c6d/packages/datasource-toolkit/src/interfaces/query/sort/index.ts#L30)
 
 ___
 
@@ -1325,7 +1325,7 @@ Inserts new elements at the start of an array, and returns the new length of the
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `...items` | [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause)[] | Elements to insert at the start of the array. |
+| `...items` | [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)[] | Elements to insert at the start of the array. |
 
 #### Returns
 
@@ -1343,13 +1343,13 @@ ___
 
 ### values
 
-▸ **values**(): `IterableIterator`<[`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause)\>
+▸ **values**(): `IterableIterator`<[`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)\>
 
 Returns an iterable of values in the array
 
 #### Returns
 
-`IterableIterator`<[`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause)\>
+`IterableIterator`<[`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)\>
 
 #### Inherited from
 

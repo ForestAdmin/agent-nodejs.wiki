@@ -45,7 +45,7 @@
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts:22](https://github.com/ForestAdmin/agent-nodejs/blob/40d05a9/packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts#L22)
+[packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts:30](https://github.com/ForestAdmin/agent-nodejs/blob/1421c6d/packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts#L30)
 
 ## Properties
 
@@ -55,7 +55,7 @@
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts:12](https://github.com/ForestAdmin/agent-nodejs/blob/40d05a9/packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts#L12)
+[packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts:20](https://github.com/ForestAdmin/agent-nodejs/blob/1421c6d/packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts#L20)
 
 ___
 
@@ -65,7 +65,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts:13](https://github.com/ForestAdmin/agent-nodejs/blob/40d05a9/packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts#L13)
+[packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts:21](https://github.com/ForestAdmin/agent-nodejs/blob/1421c6d/packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts#L21)
 
 ___
 
@@ -75,7 +75,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts:14](https://github.com/ForestAdmin/agent-nodejs/blob/40d05a9/packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts#L14)
+[packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts:22](https://github.com/ForestAdmin/agent-nodejs/blob/1421c6d/packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts#L22)
 
 ___
 
@@ -85,7 +85,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts:15](https://github.com/ForestAdmin/agent-nodejs/blob/40d05a9/packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts#L15)
+[packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts:23](https://github.com/ForestAdmin/agent-nodejs/blob/1421c6d/packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts#L23)
 
 ___
 
@@ -95,7 +95,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts:16](https://github.com/ForestAdmin/agent-nodejs/blob/40d05a9/packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts#L16)
+[packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts:24](https://github.com/ForestAdmin/agent-nodejs/blob/1421c6d/packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts#L24)
 
 ## Accessors
 
@@ -109,7 +109,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts:18](https://github.com/ForestAdmin/agent-nodejs/blob/40d05a9/packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts#L18)
+[packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts:26](https://github.com/ForestAdmin/agent-nodejs/blob/1421c6d/packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts#L26)
 
 ## Methods
 
@@ -129,7 +129,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts:34](https://github.com/ForestAdmin/agent-nodejs/blob/40d05a9/packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts#L34)
+[packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts:42](https://github.com/ForestAdmin/agent-nodejs/blob/1421c6d/packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts#L42)
 
 ___
 
@@ -149,4 +149,4 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts:30](https://github.com/ForestAdmin/agent-nodejs/blob/40d05a9/packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts#L30)
+[packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts:38](https://github.com/ForestAdmin/agent-nodejs/blob/1421c6d/packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts#L38)

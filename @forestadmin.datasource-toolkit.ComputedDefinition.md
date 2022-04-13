@@ -24,7 +24,7 @@
 
 #### Defined in
 
-[packages/datasource-toolkit/src/decorators/computed/types.ts:11](https://github.com/ForestAdmin/agent-nodejs/blob/40d05a9/packages/datasource-toolkit/src/decorators/computed/types.ts#L11)
+[packages/datasource-toolkit/src/decorators/computed/types.ts:6](https://github.com/ForestAdmin/agent-nodejs/blob/1421c6d/packages/datasource-toolkit/src/decorators/computed/types.ts#L6)
 
 ___
 
@@ -34,17 +34,17 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/decorators/computed/types.ts:14](https://github.com/ForestAdmin/agent-nodejs/blob/40d05a9/packages/datasource-toolkit/src/decorators/computed/types.ts#L14)
+[packages/datasource-toolkit/src/decorators/computed/types.ts:9](https://github.com/ForestAdmin/agent-nodejs/blob/1421c6d/packages/datasource-toolkit/src/decorators/computed/types.ts#L9)
 
 ___
 
 ### dependencies
 
-• `Readonly` **dependencies**: [`Projection`](../wiki/@forestadmin.datasource-toolkit.Projection)
+• `Readonly` **dependencies**: `string`[]
 
 #### Defined in
 
-[packages/datasource-toolkit/src/decorators/computed/types.ts:12](https://github.com/ForestAdmin/agent-nodejs/blob/40d05a9/packages/datasource-toolkit/src/decorators/computed/types.ts#L12)
+[packages/datasource-toolkit/src/decorators/computed/types.ts:7](https://github.com/ForestAdmin/agent-nodejs/blob/1421c6d/packages/datasource-toolkit/src/decorators/computed/types.ts#L7)
 
 ___
 
@@ -54,7 +54,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/decorators/computed/types.ts:15](https://github.com/ForestAdmin/agent-nodejs/blob/40d05a9/packages/datasource-toolkit/src/decorators/computed/types.ts#L15)
+[packages/datasource-toolkit/src/decorators/computed/types.ts:10](https://github.com/ForestAdmin/agent-nodejs/blob/1421c6d/packages/datasource-toolkit/src/decorators/computed/types.ts#L10)
 
 ___
 
@@ -64,7 +64,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/decorators/computed/types.ts:13](https://github.com/ForestAdmin/agent-nodejs/blob/40d05a9/packages/datasource-toolkit/src/decorators/computed/types.ts#L13)
+[packages/datasource-toolkit/src/decorators/computed/types.ts:8](https://github.com/ForestAdmin/agent-nodejs/blob/1421c6d/packages/datasource-toolkit/src/decorators/computed/types.ts#L8)
 
 ## Methods
 
@@ -77,7 +77,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `records` | [`RecordData`](../wiki/@forestadmin.datasource-toolkit#recorddata)[] |
-| `context` | [`ComputedContext`](../wiki/@forestadmin.datasource-toolkit#computedcontext) |
+| `context` | `default` |
 
 #### Returns
 
@@ -85,4 +85,4 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/decorators/computed/types.ts:17](https://github.com/ForestAdmin/agent-nodejs/blob/40d05a9/packages/datasource-toolkit/src/decorators/computed/types.ts#L17)
+[packages/datasource-toolkit/src/decorators/computed/types.ts:12](https://github.com/ForestAdmin/agent-nodejs/blob/1421c6d/packages/datasource-toolkit/src/decorators/computed/types.ts#L12)

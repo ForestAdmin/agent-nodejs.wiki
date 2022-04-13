@@ -32,7 +32,7 @@
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/page.ts:7](https://github.com/ForestAdmin/agent-nodejs/blob/40d05a9/packages/datasource-toolkit/src/interfaces/query/page.ts#L7)
+[packages/datasource-toolkit/src/interfaces/query/page.ts:9](https://github.com/ForestAdmin/agent-nodejs/blob/1421c6d/packages/datasource-toolkit/src/interfaces/query/page.ts#L9)
 
 ## Properties
 
@@ -42,7 +42,7 @@
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/page.ts:5](https://github.com/ForestAdmin/agent-nodejs/blob/40d05a9/packages/datasource-toolkit/src/interfaces/query/page.ts#L5)
+[packages/datasource-toolkit/src/interfaces/query/page.ts:7](https://github.com/ForestAdmin/agent-nodejs/blob/1421c6d/packages/datasource-toolkit/src/interfaces/query/page.ts#L7)
 
 ___
 
@@ -52,7 +52,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/page.ts:4](https://github.com/ForestAdmin/agent-nodejs/blob/40d05a9/packages/datasource-toolkit/src/interfaces/query/page.ts#L4)
+[packages/datasource-toolkit/src/interfaces/query/page.ts:6](https://github.com/ForestAdmin/agent-nodejs/blob/1421c6d/packages/datasource-toolkit/src/interfaces/query/page.ts#L6)
 
 ## Methods
 
@@ -72,4 +72,4 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/page.ts:12](https://github.com/ForestAdmin/agent-nodejs/blob/40d05a9/packages/datasource-toolkit/src/interfaces/query/page.ts#L12)
+[packages/datasource-toolkit/src/interfaces/query/page.ts:14](https://github.com/ForestAdmin/agent-nodejs/blob/1421c6d/packages/datasource-toolkit/src/interfaces/query/page.ts#L14)

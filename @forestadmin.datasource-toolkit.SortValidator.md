@@ -29,7 +29,7 @@
 | Name | Type |
 | :------ | :------ |
 | `collection` | [`Collection`](../wiki/@forestadmin.datasource-toolkit.Collection) |
-| `sort` | [`SortClause`](../wiki/@forestadmin.datasource-toolkit#sortclause)[] |
+| `sort` | [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)[] |
 
 #### Returns
 
@@ -37,4 +37,4 @@
 
 #### Defined in
 
-[packages/datasource-toolkit/src/validation/sort.ts:7](https://github.com/ForestAdmin/agent-nodejs/blob/40d05a9/packages/datasource-toolkit/src/validation/sort.ts#L7)
+[packages/datasource-toolkit/src/validation/sort.ts:7](https://github.com/ForestAdmin/agent-nodejs/blob/1421c6d/packages/datasource-toolkit/src/validation/sort.ts#L7)
