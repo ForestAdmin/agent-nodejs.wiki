@@ -42,7 +42,7 @@
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/aggregation.ts:48](https://github.com/ForestAdmin/agent-nodejs/blob/1421c6d/packages/datasource-toolkit/src/interfaces/query/aggregation.ts#L48)
+[packages/datasource-toolkit/src/interfaces/query/aggregation.ts:48](https://github.com/ForestAdmin/agent-nodejs/blob/cf9bfbf/packages/datasource-toolkit/src/interfaces/query/aggregation.ts#L48)
 
 ## Properties
 
@@ -56,7 +56,7 @@
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/aggregation.ts:37](https://github.com/ForestAdmin/agent-nodejs/blob/1421c6d/packages/datasource-toolkit/src/interfaces/query/aggregation.ts#L37)
+[packages/datasource-toolkit/src/interfaces/query/aggregation.ts:37](https://github.com/ForestAdmin/agent-nodejs/blob/cf9bfbf/packages/datasource-toolkit/src/interfaces/query/aggregation.ts#L37)
 
 ___
 
@@ -70,7 +70,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/aggregation.ts:39](https://github.com/ForestAdmin/agent-nodejs/blob/1421c6d/packages/datasource-toolkit/src/interfaces/query/aggregation.ts#L39)
+[packages/datasource-toolkit/src/interfaces/query/aggregation.ts:39](https://github.com/ForestAdmin/agent-nodejs/blob/cf9bfbf/packages/datasource-toolkit/src/interfaces/query/aggregation.ts#L39)
 
 ___
 
@@ -84,7 +84,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/aggregation.ts:38](https://github.com/ForestAdmin/agent-nodejs/blob/1421c6d/packages/datasource-toolkit/src/interfaces/query/aggregation.ts#L38)
+[packages/datasource-toolkit/src/interfaces/query/aggregation.ts:38](https://github.com/ForestAdmin/agent-nodejs/blob/cf9bfbf/packages/datasource-toolkit/src/interfaces/query/aggregation.ts#L38)
 
 ## Accessors
 
@@ -98,7 +98,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/aggregation.ts:41](https://github.com/ForestAdmin/agent-nodejs/blob/1421c6d/packages/datasource-toolkit/src/interfaces/query/aggregation.ts#L41)
+[packages/datasource-toolkit/src/interfaces/query/aggregation.ts:41](https://github.com/ForestAdmin/agent-nodejs/blob/cf9bfbf/packages/datasource-toolkit/src/interfaces/query/aggregation.ts#L41)
 
 ## Methods
 
@@ -119,7 +119,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/aggregation.ts:54](https://github.com/ForestAdmin/agent-nodejs/blob/1421c6d/packages/datasource-toolkit/src/interfaces/query/aggregation.ts#L54)
+[packages/datasource-toolkit/src/interfaces/query/aggregation.ts:54](https://github.com/ForestAdmin/agent-nodejs/blob/cf9bfbf/packages/datasource-toolkit/src/interfaces/query/aggregation.ts#L54)
 
 ___
 
@@ -139,7 +139,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/aggregation.ts:58](https://github.com/ForestAdmin/agent-nodejs/blob/1421c6d/packages/datasource-toolkit/src/interfaces/query/aggregation.ts#L58)
+[packages/datasource-toolkit/src/interfaces/query/aggregation.ts:58](https://github.com/ForestAdmin/agent-nodejs/blob/cf9bfbf/packages/datasource-toolkit/src/interfaces/query/aggregation.ts#L58)
 
 ___
 
@@ -159,4 +159,4 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/aggregation.ts:79](https://github.com/ForestAdmin/agent-nodejs/blob/1421c6d/packages/datasource-toolkit/src/interfaces/query/aggregation.ts#L79)
+[packages/datasource-toolkit/src/interfaces/query/aggregation.ts:79](https://github.com/ForestAdmin/agent-nodejs/blob/cf9bfbf/packages/datasource-toolkit/src/interfaces/query/aggregation.ts#L79)

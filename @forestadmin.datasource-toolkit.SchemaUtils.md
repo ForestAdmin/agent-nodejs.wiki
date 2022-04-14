@@ -12,7 +12,7 @@
 
 - [getPrimaryKeys](../wiki/@forestadmin.datasource-toolkit.SchemaUtils#getprimarykeys)
 - [getToManyRelation](../wiki/@forestadmin.datasource-toolkit.SchemaUtils#gettomanyrelation)
-- [isSolelyForeignKey](../wiki/@forestadmin.datasource-toolkit.SchemaUtils#issolelyforeignkey)
+- [isForeignKey](../wiki/@forestadmin.datasource-toolkit.SchemaUtils#isforeignkey)
 
 ## Constructors
 
@@ -38,7 +38,7 @@
 
 #### Defined in
 
-[packages/datasource-toolkit/src/utils/schema.ts:4](https://github.com/ForestAdmin/agent-nodejs/blob/1421c6d/packages/datasource-toolkit/src/utils/schema.ts#L4)
+[packages/datasource-toolkit/src/utils/schema.ts:4](https://github.com/ForestAdmin/agent-nodejs/blob/cf9bfbf/packages/datasource-toolkit/src/utils/schema.ts#L4)
 
 ___
 
@@ -59,13 +59,13 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/utils/schema.ts:24](https://github.com/ForestAdmin/agent-nodejs/blob/1421c6d/packages/datasource-toolkit/src/utils/schema.ts#L24)
+[packages/datasource-toolkit/src/utils/schema.ts:23](https://github.com/ForestAdmin/agent-nodejs/blob/cf9bfbf/packages/datasource-toolkit/src/utils/schema.ts#L23)
 
 ___
 
-### isSolelyForeignKey
+### isForeignKey
 
-▸ `Static` **isSolelyForeignKey**(`schema`, `name`): `boolean`
+▸ `Static` **isForeignKey**(`schema`, `name`): `boolean`
 
 #### Parameters
 
@@ -80,4 +80,4 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/utils/schema.ts:12](https://github.com/ForestAdmin/agent-nodejs/blob/1421c6d/packages/datasource-toolkit/src/utils/schema.ts#L12)
+[packages/datasource-toolkit/src/utils/schema.ts:12](https://github.com/ForestAdmin/agent-nodejs/blob/cf9bfbf/packages/datasource-toolkit/src/utils/schema.ts#L12)
