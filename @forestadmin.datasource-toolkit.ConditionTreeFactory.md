@@ -6,20 +6,20 @@
 
 ### Constructors
 
-- [constructor](../wiki/@forestadmin.datasource-toolkit.ConditionTreeFactory#constructor)
+- [constructor](../wiki/@forestadmin.datasource-toolkit.ConditionTreeFactory#constructor-1)
 
 ### Properties
 
-- [MatchAll](../wiki/@forestadmin.datasource-toolkit.ConditionTreeFactory#matchall)
-- [MatchNone](../wiki/@forestadmin.datasource-toolkit.ConditionTreeFactory#matchnone)
+- [MatchAll](../wiki/@forestadmin.datasource-toolkit.ConditionTreeFactory#matchall-1)
+- [MatchNone](../wiki/@forestadmin.datasource-toolkit.ConditionTreeFactory#matchnone-1)
 
 ### Methods
 
-- [fromPlainObject](../wiki/@forestadmin.datasource-toolkit.ConditionTreeFactory#fromplainobject)
-- [intersect](../wiki/@forestadmin.datasource-toolkit.ConditionTreeFactory#intersect)
-- [matchIds](../wiki/@forestadmin.datasource-toolkit.ConditionTreeFactory#matchids)
-- [matchRecords](../wiki/@forestadmin.datasource-toolkit.ConditionTreeFactory#matchrecords)
-- [union](../wiki/@forestadmin.datasource-toolkit.ConditionTreeFactory#union)
+- [fromPlainObject](../wiki/@forestadmin.datasource-toolkit.ConditionTreeFactory#fromplainobject-1)
+- [intersect](../wiki/@forestadmin.datasource-toolkit.ConditionTreeFactory#intersect-1)
+- [matchIds](../wiki/@forestadmin.datasource-toolkit.ConditionTreeFactory#matchids-1)
+- [matchRecords](../wiki/@forestadmin.datasource-toolkit.ConditionTreeFactory#matchrecords-1)
+- [union](../wiki/@forestadmin.datasource-toolkit.ConditionTreeFactory#union-1)
 
 ## Constructors
 
@@ -35,7 +35,7 @@
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/condition-tree/factory.ts:12](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/interfaces/query/condition-tree/factory.ts#L12)
+[packages/datasource-toolkit/src/interfaces/query/condition-tree/factory.ts:16](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/interfaces/query/condition-tree/factory.ts#L16)
 
 ___
 
@@ -45,7 +45,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/condition-tree/factory.ts:11](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/interfaces/query/condition-tree/factory.ts#L11)
+[packages/datasource-toolkit/src/interfaces/query/condition-tree/factory.ts:15](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/interfaces/query/condition-tree/factory.ts#L15)
 
 ## Methods
 
@@ -57,7 +57,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `json` | `PlainConditionTree` |
+| `json` | `GenericTree` |
 
 #### Returns
 
@@ -65,7 +65,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/condition-tree/factory.ts:52](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/interfaces/query/condition-tree/factory.ts#L52)
+[packages/datasource-toolkit/src/interfaces/query/condition-tree/factory.ts:56](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/interfaces/query/condition-tree/factory.ts#L56)
 
 ___
 
@@ -85,7 +85,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/condition-tree/factory.ts:42](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/interfaces/query/condition-tree/factory.ts#L42)
+[packages/datasource-toolkit/src/interfaces/query/condition-tree/factory.ts:46](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/interfaces/query/condition-tree/factory.ts#L46)
 
 ___
 
@@ -97,8 +97,8 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `schema` | [`CollectionSchema`](../wiki/@forestadmin.datasource-toolkit#collectionschema) |
-| `ids` | [`CompositeId`](../wiki/@forestadmin.datasource-toolkit#compositeid)[] |
+| `schema` | [`CollectionSchema`](../wiki/@forestadmin.datasource-toolkit#collectionschema-1) |
+| `ids` | [`CompositeId`](../wiki/@forestadmin.datasource-toolkit#compositeid-1)[] |
 
 #### Returns
 
@@ -106,7 +106,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/condition-tree/factory.ts:20](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/interfaces/query/condition-tree/factory.ts#L20)
+[packages/datasource-toolkit/src/interfaces/query/condition-tree/factory.ts:24](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/interfaces/query/condition-tree/factory.ts#L24)
 
 ___
 
@@ -118,8 +118,8 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `schema` | [`CollectionSchema`](../wiki/@forestadmin.datasource-toolkit#collectionschema) |
-| `records` | [`RecordData`](../wiki/@forestadmin.datasource-toolkit#recorddata)[] |
+| `schema` | [`CollectionSchema`](../wiki/@forestadmin.datasource-toolkit#collectionschema-1) |
+| `records` | [`RecordData`](../wiki/@forestadmin.datasource-toolkit#recorddata-1)[] |
 
 #### Returns
 
@@ -127,7 +127,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/condition-tree/factory.ts:14](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/interfaces/query/condition-tree/factory.ts#L14)
+[packages/datasource-toolkit/src/interfaces/query/condition-tree/factory.ts:18](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/interfaces/query/condition-tree/factory.ts#L18)
 
 ___
 
@@ -147,4 +147,4 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/condition-tree/factory.ts:38](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/interfaces/query/condition-tree/factory.ts#L38)
+[packages/datasource-toolkit/src/interfaces/query/condition-tree/factory.ts:42](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/interfaces/query/condition-tree/factory.ts#L42)

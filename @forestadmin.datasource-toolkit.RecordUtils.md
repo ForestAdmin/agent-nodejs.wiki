@@ -6,12 +6,12 @@
 
 ### Constructors
 
-- [constructor](../wiki/@forestadmin.datasource-toolkit.RecordUtils#constructor)
+- [constructor](../wiki/@forestadmin.datasource-toolkit.RecordUtils#constructor-1)
 
 ### Methods
 
-- [getFieldValue](../wiki/@forestadmin.datasource-toolkit.RecordUtils#getfieldvalue)
-- [getPrimaryKey](../wiki/@forestadmin.datasource-toolkit.RecordUtils#getprimarykey)
+- [getFieldValue](../wiki/@forestadmin.datasource-toolkit.RecordUtils#getfieldvalue-1)
+- [getPrimaryKey](../wiki/@forestadmin.datasource-toolkit.RecordUtils#getprimarykey-1)
 
 ## Constructors
 
@@ -31,7 +31,7 @@ Get value of field from record
 
 | Name | Type |
 | :------ | :------ |
-| `record` | [`RecordData`](../wiki/@forestadmin.datasource-toolkit#recorddata) |
+| `record` | [`RecordData`](../wiki/@forestadmin.datasource-toolkit#recorddata-1) |
 | `field` | `string` |
 
 #### Returns
@@ -40,25 +40,25 @@ Get value of field from record
 
 #### Defined in
 
-[packages/datasource-toolkit/src/utils/record.ts:17](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/utils/record.ts#L17)
+[packages/datasource-toolkit/src/utils/record.ts:17](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/utils/record.ts#L17)
 
 ___
 
 ### getPrimaryKey
 
-▸ `Static` **getPrimaryKey**(`schema`, `record`): [`CompositeId`](../wiki/@forestadmin.datasource-toolkit#compositeid)
+▸ `Static` **getPrimaryKey**(`schema`, `record`): [`CompositeId`](../wiki/@forestadmin.datasource-toolkit#compositeid-1)
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `schema` | [`CollectionSchema`](../wiki/@forestadmin.datasource-toolkit#collectionschema) |
-| `record` | [`RecordData`](../wiki/@forestadmin.datasource-toolkit#recorddata) |
+| `schema` | [`CollectionSchema`](../wiki/@forestadmin.datasource-toolkit#collectionschema-1) |
+| `record` | [`RecordData`](../wiki/@forestadmin.datasource-toolkit#recorddata-1) |
 
 #### Returns
 
-[`CompositeId`](../wiki/@forestadmin.datasource-toolkit#compositeid)
+[`CompositeId`](../wiki/@forestadmin.datasource-toolkit#compositeid-1)
 
 #### Defined in
 
-[packages/datasource-toolkit/src/utils/record.ts:6](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/utils/record.ts#L6)
+[packages/datasource-toolkit/src/utils/record.ts:6](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/utils/record.ts#L6)

@@ -6,11 +6,11 @@
 
 ### Constructors
 
-- [constructor](../wiki/@forestadmin.datasource-toolkit.ProjectionValidator#constructor)
+- [constructor](../wiki/@forestadmin.datasource-toolkit.ProjectionValidator#constructor-1)
 
 ### Methods
 
-- [validate](../wiki/@forestadmin.datasource-toolkit.ProjectionValidator#validate)
+- [validate](../wiki/@forestadmin.datasource-toolkit.ProjectionValidator#validate-1)
 
 ## Constructors
 
@@ -37,4 +37,4 @@
 
 #### Defined in
 
-[packages/datasource-toolkit/src/validation/projection.ts:5](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/validation/projection.ts#L5)
+[packages/datasource-toolkit/src/validation/projection.ts:5](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/validation/projection.ts#L5)

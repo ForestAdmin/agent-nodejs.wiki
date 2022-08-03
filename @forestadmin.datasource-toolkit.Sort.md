@@ -4,7 +4,7 @@
 
 ## Hierarchy
 
-- `Array`<[`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)\>
+- `Array`<{ `ascending`: `boolean` ; `field`: `string`  }\>
 
   ↳ **`Sort`**
 
@@ -12,61 +12,61 @@
 
 ### Constructors
 
-- [constructor](../wiki/@forestadmin.datasource-toolkit.Sort#constructor)
+- [constructor](../wiki/@forestadmin.datasource-toolkit.Sort#constructor-1)
 
 ### Properties
 
-- [length](../wiki/@forestadmin.datasource-toolkit.Sort#length)
-- [[species]](../wiki/@forestadmin.datasource-toolkit.Sort#%5Bspecies%5D)
+- [length](../wiki/@forestadmin.datasource-toolkit.Sort#length-1)
+- [[species]](../wiki/@forestadmin.datasource-toolkit.Sort#%5Bspecies%5D-1)
 
 ### Accessors
 
-- [projection](../wiki/@forestadmin.datasource-toolkit.Sort#projection)
+- [projection](../wiki/@forestadmin.datasource-toolkit.Sort#projection-1)
 
 ### Methods
 
-- [[iterator]](../wiki/@forestadmin.datasource-toolkit.Sort#%5Biterator%5D)
-- [[unscopables]](../wiki/@forestadmin.datasource-toolkit.Sort#%5Bunscopables%5D)
-- [apply](../wiki/@forestadmin.datasource-toolkit.Sort#apply)
-- [at](../wiki/@forestadmin.datasource-toolkit.Sort#at)
-- [concat](../wiki/@forestadmin.datasource-toolkit.Sort#concat)
-- [copyWithin](../wiki/@forestadmin.datasource-toolkit.Sort#copywithin)
-- [entries](../wiki/@forestadmin.datasource-toolkit.Sort#entries)
-- [every](../wiki/@forestadmin.datasource-toolkit.Sort#every)
-- [fill](../wiki/@forestadmin.datasource-toolkit.Sort#fill)
-- [filter](../wiki/@forestadmin.datasource-toolkit.Sort#filter)
-- [find](../wiki/@forestadmin.datasource-toolkit.Sort#find)
-- [findIndex](../wiki/@forestadmin.datasource-toolkit.Sort#findindex)
-- [flat](../wiki/@forestadmin.datasource-toolkit.Sort#flat)
-- [flatMap](../wiki/@forestadmin.datasource-toolkit.Sort#flatmap)
-- [forEach](../wiki/@forestadmin.datasource-toolkit.Sort#foreach)
-- [includes](../wiki/@forestadmin.datasource-toolkit.Sort#includes)
-- [indexOf](../wiki/@forestadmin.datasource-toolkit.Sort#indexof)
-- [inverse](../wiki/@forestadmin.datasource-toolkit.Sort#inverse)
-- [join](../wiki/@forestadmin.datasource-toolkit.Sort#join)
-- [keys](../wiki/@forestadmin.datasource-toolkit.Sort#keys)
-- [lastIndexOf](../wiki/@forestadmin.datasource-toolkit.Sort#lastindexof)
-- [map](../wiki/@forestadmin.datasource-toolkit.Sort#map)
-- [nest](../wiki/@forestadmin.datasource-toolkit.Sort#nest)
-- [pop](../wiki/@forestadmin.datasource-toolkit.Sort#pop)
-- [push](../wiki/@forestadmin.datasource-toolkit.Sort#push)
-- [reduce](../wiki/@forestadmin.datasource-toolkit.Sort#reduce)
-- [reduceRight](../wiki/@forestadmin.datasource-toolkit.Sort#reduceright)
-- [replaceClauses](../wiki/@forestadmin.datasource-toolkit.Sort#replaceclauses)
-- [reverse](../wiki/@forestadmin.datasource-toolkit.Sort#reverse)
-- [shift](../wiki/@forestadmin.datasource-toolkit.Sort#shift)
-- [slice](../wiki/@forestadmin.datasource-toolkit.Sort#slice)
-- [some](../wiki/@forestadmin.datasource-toolkit.Sort#some)
-- [sort](../wiki/@forestadmin.datasource-toolkit.Sort#sort)
-- [splice](../wiki/@forestadmin.datasource-toolkit.Sort#splice)
-- [toLocaleString](../wiki/@forestadmin.datasource-toolkit.Sort#tolocalestring)
-- [toString](../wiki/@forestadmin.datasource-toolkit.Sort#tostring)
-- [unnest](../wiki/@forestadmin.datasource-toolkit.Sort#unnest)
-- [unshift](../wiki/@forestadmin.datasource-toolkit.Sort#unshift)
-- [values](../wiki/@forestadmin.datasource-toolkit.Sort#values)
-- [from](../wiki/@forestadmin.datasource-toolkit.Sort#from)
-- [isArray](../wiki/@forestadmin.datasource-toolkit.Sort#isarray)
-- [of](../wiki/@forestadmin.datasource-toolkit.Sort#of)
+- [[iterator]](../wiki/@forestadmin.datasource-toolkit.Sort#%5Biterator%5D-1)
+- [[unscopables]](../wiki/@forestadmin.datasource-toolkit.Sort#%5Bunscopables%5D-1)
+- [apply](../wiki/@forestadmin.datasource-toolkit.Sort#apply-1)
+- [at](../wiki/@forestadmin.datasource-toolkit.Sort#at-1)
+- [concat](../wiki/@forestadmin.datasource-toolkit.Sort#concat-1)
+- [copyWithin](../wiki/@forestadmin.datasource-toolkit.Sort#copywithin-1)
+- [entries](../wiki/@forestadmin.datasource-toolkit.Sort#entries-1)
+- [every](../wiki/@forestadmin.datasource-toolkit.Sort#every-1)
+- [fill](../wiki/@forestadmin.datasource-toolkit.Sort#fill-1)
+- [filter](../wiki/@forestadmin.datasource-toolkit.Sort#filter-1)
+- [find](../wiki/@forestadmin.datasource-toolkit.Sort#find-1)
+- [findIndex](../wiki/@forestadmin.datasource-toolkit.Sort#findindex-1)
+- [flat](../wiki/@forestadmin.datasource-toolkit.Sort#flat-1)
+- [flatMap](../wiki/@forestadmin.datasource-toolkit.Sort#flatmap-1)
+- [forEach](../wiki/@forestadmin.datasource-toolkit.Sort#foreach-1)
+- [includes](../wiki/@forestadmin.datasource-toolkit.Sort#includes-1)
+- [indexOf](../wiki/@forestadmin.datasource-toolkit.Sort#indexof-1)
+- [inverse](../wiki/@forestadmin.datasource-toolkit.Sort#inverse-1)
+- [join](../wiki/@forestadmin.datasource-toolkit.Sort#join-1)
+- [keys](../wiki/@forestadmin.datasource-toolkit.Sort#keys-1)
+- [lastIndexOf](../wiki/@forestadmin.datasource-toolkit.Sort#lastindexof-1)
+- [map](../wiki/@forestadmin.datasource-toolkit.Sort#map-1)
+- [nest](../wiki/@forestadmin.datasource-toolkit.Sort#nest-1)
+- [pop](../wiki/@forestadmin.datasource-toolkit.Sort#pop-1)
+- [push](../wiki/@forestadmin.datasource-toolkit.Sort#push-1)
+- [reduce](../wiki/@forestadmin.datasource-toolkit.Sort#reduce-1)
+- [reduceRight](../wiki/@forestadmin.datasource-toolkit.Sort#reduceright-1)
+- [replaceClauses](../wiki/@forestadmin.datasource-toolkit.Sort#replaceclauses-1)
+- [reverse](../wiki/@forestadmin.datasource-toolkit.Sort#reverse-1)
+- [shift](../wiki/@forestadmin.datasource-toolkit.Sort#shift-1)
+- [slice](../wiki/@forestadmin.datasource-toolkit.Sort#slice-1)
+- [some](../wiki/@forestadmin.datasource-toolkit.Sort#some-1)
+- [sort](../wiki/@forestadmin.datasource-toolkit.Sort#sort-1)
+- [splice](../wiki/@forestadmin.datasource-toolkit.Sort#splice-1)
+- [toLocaleString](../wiki/@forestadmin.datasource-toolkit.Sort#tolocalestring-1)
+- [toString](../wiki/@forestadmin.datasource-toolkit.Sort#tostring-1)
+- [unnest](../wiki/@forestadmin.datasource-toolkit.Sort#unnest-1)
+- [unshift](../wiki/@forestadmin.datasource-toolkit.Sort#unshift-1)
+- [values](../wiki/@forestadmin.datasource-toolkit.Sort#values-1)
+- [from](../wiki/@forestadmin.datasource-toolkit.Sort#from-1)
+- [isArray](../wiki/@forestadmin.datasource-toolkit.Sort#isarray-1)
+- [of](../wiki/@forestadmin.datasource-toolkit.Sort#of-1)
 
 ## Constructors
 
@@ -82,7 +82,7 @@
 
 #### Inherited from
 
-Array<PlainSortClause\>.constructor
+Array<{ field: string; ascending: boolean }\>.constructor
 
 #### Defined in
 
@@ -94,11 +94,11 @@ node_modules/typescript/lib/lib.es5.d.ts:1455
 
 | Name | Type |
 | :------ | :------ |
-| `...items` | [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)[] |
+| `...items` | { `ascending`: `boolean` ; `field`: `string`  }[] |
 
 #### Inherited from
 
-Array<PlainSortClause\>.constructor
+Array<{ field: string; ascending: boolean }\>.constructor
 
 #### Defined in
 
@@ -128,7 +128,7 @@ ___
 
 #### Inherited from
 
-Array.\_\_@species@58000
+Array.\_\_@species@65208
 
 #### Defined in
 
@@ -146,23 +146,23 @@ node_modules/typescript/lib/lib.es2015.symbol.wellknown.d.ts:314
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/sort/index.ts:8](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/interfaces/query/sort/index.ts#L8)
+[packages/datasource-toolkit/src/interfaces/query/sort/index.ts:12](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/interfaces/query/sort/index.ts#L12)
 
 ## Methods
 
 ### [iterator]
 
-▸ **[iterator]**(): `IterableIterator`<[`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)\>
+▸ **[iterator]**(): `IterableIterator`<{ `ascending`: `boolean` ; `field`: `string`  }\>
 
 Iterator
 
 #### Returns
 
-`IterableIterator`<[`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)\>
+`IterableIterator`<{ `ascending`: `boolean` ; `field`: `string`  }\>
 
 #### Inherited from
 
-Array.\_\_@iterator@57489
+Array.\_\_@iterator@64697
 
 #### Defined in
 
@@ -193,7 +193,7 @@ when they will be absent when used in a 'with' statement.
 
 #### Inherited from
 
-Array.\_\_@unscopables@57491
+Array.\_\_@unscopables@64699
 
 #### Defined in
 
@@ -203,27 +203,27 @@ ___
 
 ### apply
 
-▸ **apply**(`records`): [`RecordData`](../wiki/@forestadmin.datasource-toolkit#recorddata)[]
+▸ **apply**(`records`): [`RecordData`](../wiki/@forestadmin.datasource-toolkit#recorddata-1)[]
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `records` | [`RecordData`](../wiki/@forestadmin.datasource-toolkit#recorddata)[] |
+| `records` | [`RecordData`](../wiki/@forestadmin.datasource-toolkit#recorddata-1)[] |
 
 #### Returns
 
-[`RecordData`](../wiki/@forestadmin.datasource-toolkit#recorddata)[]
+[`RecordData`](../wiki/@forestadmin.datasource-toolkit#recorddata-1)[]
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/sort/index.ts:43](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/interfaces/query/sort/index.ts#L43)
+[packages/datasource-toolkit/src/interfaces/query/sort/index.ts:47](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/interfaces/query/sort/index.ts#L47)
 
 ___
 
 ### at
 
-▸ **at**(`index`): [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)
+▸ **at**(`index`): `Object`
 
 Takes an integer value and returns the item at that index,
 allowing for positive and negative integers.
@@ -237,7 +237,12 @@ Negative integers count back from the last item in the array.
 
 #### Returns
 
-[`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)
+`Object`
+
+| Name | Type |
+| :------ | :------ |
+| `ascending` | `boolean` |
+| `field` | `string` |
 
 #### Inherited from
 
@@ -251,7 +256,7 @@ ___
 
 ### concat
 
-▸ **concat**(...`items`): [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)[]
+▸ **concat**(...`items`): { `ascending`: `boolean` ; `field`: `string`  }[]
 
 Combines two or more arrays.
 This method returns a new array without modifying any existing arrays.
@@ -260,11 +265,11 @@ This method returns a new array without modifying any existing arrays.
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `...items` | `ConcatArray`<[`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)\>[] | Additional arrays and/or items to add to the end of the array. |
+| `...items` | `ConcatArray`<{ `ascending`: `boolean` ; `field`: `string`  }\>[] | Additional arrays and/or items to add to the end of the array. |
 
 #### Returns
 
-[`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)[]
+{ `ascending`: `boolean` ; `field`: `string`  }[]
 
 #### Inherited from
 
@@ -274,7 +279,7 @@ Array.concat
 
 node_modules/typescript/lib/lib.es5.d.ts:1297
 
-▸ **concat**(...`items`): [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)[]
+▸ **concat**(...`items`): { `ascending`: `boolean` ; `field`: `string`  }[]
 
 Combines two or more arrays.
 This method returns a new array without modifying any existing arrays.
@@ -283,11 +288,11 @@ This method returns a new array without modifying any existing arrays.
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `...items` | ([`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause) \| `ConcatArray`<[`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)\>)[] | Additional arrays and/or items to add to the end of the array. |
+| `...items` | ({ `ascending`: `boolean` ; `field`: `string`  } \| `ConcatArray`<{ `ascending`: `boolean` ; `field`: `string`  }\>)[] | Additional arrays and/or items to add to the end of the array. |
 
 #### Returns
 
-[`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)[]
+{ `ascending`: `boolean` ; `field`: `string`  }[]
 
 #### Inherited from
 
@@ -330,13 +335,13 @@ ___
 
 ### entries
 
-▸ **entries**(): `IterableIterator`<[`number`, [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)]\>
+▸ **entries**(): `IterableIterator`<[`number`, { `ascending`: `boolean` ; `field`: `string`  }]\>
 
 Returns an iterable of key, value pairs for every entry in the array
 
 #### Returns
 
-`IterableIterator`<[`number`, [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)]\>
+`IterableIterator`<[`number`, { `ascending`: `boolean` ; `field`: `string`  }]\>
 
 #### Inherited from
 
@@ -358,13 +363,13 @@ Determines whether all the members of an array satisfy the specified test.
 
 | Name | Type |
 | :------ | :------ |
-| `S` | extends [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause) |
+| `S` | extends `Object` |
 
 #### Parameters
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `predicate` | (`value`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause), `index`: `number`, `array`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)[]) => value is S | A function that accepts up to three arguments. The every method calls the predicate function for each element in the array until the predicate returns a value which is coercible to the Boolean value false, or until the end of the array. |
+| `predicate` | (`value`: { `ascending`: `boolean` ; `field`: `string`  }, `index`: `number`, `array`: { `ascending`: `boolean` ; `field`: `string`  }[]) => value is S | A function that accepts up to three arguments. The every method calls the predicate function for each element in the array until the predicate returns a value which is coercible to the Boolean value false, or until the end of the array. |
 | `thisArg?` | `any` | An object to which the this keyword can refer in the predicate function. If thisArg is omitted, undefined is used as the this value. |
 
 #### Returns
@@ -387,7 +392,7 @@ Determines whether all the members of an array satisfy the specified test.
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `predicate` | (`value`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause), `index`: `number`, `array`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)[]) => `unknown` | A function that accepts up to three arguments. The every method calls the predicate function for each element in the array until the predicate returns a value which is coercible to the Boolean value false, or until the end of the array. |
+| `predicate` | (`value`: { `ascending`: `boolean` ; `field`: `string`  }, `index`: `number`, `array`: { `ascending`: `boolean` ; `field`: `string`  }[]) => `unknown` | A function that accepts up to three arguments. The every method calls the predicate function for each element in the array until the predicate returns a value which is coercible to the Boolean value false, or until the end of the array. |
 | `thisArg?` | `any` | An object to which the this keyword can refer in the predicate function. If thisArg is omitted, undefined is used as the this value. |
 
 #### Returns
@@ -414,7 +419,9 @@ Changes all array elements from `start` to `end` index to a static `value` and r
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `value` | [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause) | value to fill array section with |
+| `value` | `Object` | value to fill array section with |
+| `value.ascending` | `boolean` | - |
+| `value.field` | `string` | - |
 | `start?` | `number` | index to start filling the array at. If start is negative, it is treated as length+start where length is the length of the array. |
 | `end?` | `number` | index to stop filling the array at. If end is negative, it is treated as length+end. |
 
@@ -442,13 +449,13 @@ Returns the elements of an array that meet the condition specified in a callback
 
 | Name | Type |
 | :------ | :------ |
-| `S` | extends [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause) |
+| `S` | extends `Object` |
 
 #### Parameters
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `predicate` | (`value`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause), `index`: `number`, `array`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)[]) => value is S | A function that accepts up to three arguments. The filter method calls the predicate function one time for each element in the array. |
+| `predicate` | (`value`: { `ascending`: `boolean` ; `field`: `string`  }, `index`: `number`, `array`: { `ascending`: `boolean` ; `field`: `string`  }[]) => value is S | A function that accepts up to three arguments. The filter method calls the predicate function one time for each element in the array. |
 | `thisArg?` | `any` | An object to which the this keyword can refer in the predicate function. If thisArg is omitted, undefined is used as the this value. |
 
 #### Returns
@@ -463,7 +470,7 @@ Array.filter
 
 node_modules/typescript/lib/lib.es5.d.ts:1416
 
-▸ **filter**(`predicate`, `thisArg?`): [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)[]
+▸ **filter**(`predicate`, `thisArg?`): { `ascending`: `boolean` ; `field`: `string`  }[]
 
 Returns the elements of an array that meet the condition specified in a callback function.
 
@@ -471,12 +478,12 @@ Returns the elements of an array that meet the condition specified in a callback
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `predicate` | (`value`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause), `index`: `number`, `array`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)[]) => `unknown` | A function that accepts up to three arguments. The filter method calls the predicate function one time for each element in the array. |
+| `predicate` | (`value`: { `ascending`: `boolean` ; `field`: `string`  }, `index`: `number`, `array`: { `ascending`: `boolean` ; `field`: `string`  }[]) => `unknown` | A function that accepts up to three arguments. The filter method calls the predicate function one time for each element in the array. |
 | `thisArg?` | `any` | An object to which the this keyword can refer in the predicate function. If thisArg is omitted, undefined is used as the this value. |
 
 #### Returns
 
-[`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)[]
+{ `ascending`: `boolean` ; `field`: `string`  }[]
 
 #### Inherited from
 
@@ -499,13 +506,13 @@ otherwise.
 
 | Name | Type |
 | :------ | :------ |
-| `S` | extends [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause) |
+| `S` | extends `Object` |
 
 #### Parameters
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `predicate` | (`value`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause), `index`: `number`, `obj`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)[]) => value is S | find calls predicate once for each element of the array, in ascending order, until it finds one where predicate returns true. If such an element is found, find immediately returns that element value. Otherwise, find returns undefined. |
+| `predicate` | (`this`: `void`, `value`: { `ascending`: `boolean` ; `field`: `string`  }, `index`: `number`, `obj`: { `ascending`: `boolean` ; `field`: `string`  }[]) => value is S | find calls predicate once for each element of the array, in ascending order, until it finds one where predicate returns true. If such an element is found, find immediately returns that element value. Otherwise, find returns undefined. |
 | `thisArg?` | `any` | If provided, it will be used as the this value for each invocation of predicate. If it is not provided, undefined is used instead. |
 
 #### Returns
@@ -520,18 +527,23 @@ Array.find
 
 node_modules/typescript/lib/lib.es2015.core.d.ts:31
 
-▸ **find**(`predicate`, `thisArg?`): [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)
+▸ **find**(`predicate`, `thisArg?`): `Object`
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `predicate` | (`value`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause), `index`: `number`, `obj`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)[]) => `unknown` |
+| `predicate` | (`value`: { `ascending`: `boolean` ; `field`: `string`  }, `index`: `number`, `obj`: { `ascending`: `boolean` ; `field`: `string`  }[]) => `unknown` |
 | `thisArg?` | `any` |
 
 #### Returns
 
-[`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)
+`Object`
+
+| Name | Type |
+| :------ | :------ |
+| `ascending` | `boolean` |
+| `field` | `string` |
 
 #### Inherited from
 
@@ -554,7 +566,7 @@ otherwise.
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `predicate` | (`value`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause), `index`: `number`, `obj`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)[]) => `unknown` | find calls predicate once for each element of the array, in ascending order, until it finds one where predicate returns true. If such an element is found, findIndex immediately returns that element index. Otherwise, findIndex returns -1. |
+| `predicate` | (`value`: { `ascending`: `boolean` ; `field`: `string`  }, `index`: `number`, `obj`: { `ascending`: `boolean` ; `field`: `string`  }[]) => `unknown` | find calls predicate once for each element of the array, in ascending order, until it finds one where predicate returns true. If such an element is found, findIndex immediately returns that element index. Otherwise, findIndex returns -1. |
 | `thisArg?` | `any` | If provided, it will be used as the this value for each invocation of predicate. If it is not provided, undefined is used instead. |
 
 #### Returns
@@ -573,7 +585,7 @@ ___
 
 ### flat
 
-▸ **flat**<`A`, `D`\>(`depth?`): `FlatArray`<`A`, `D`\>[]
+▸ **flat**<`A`, `D`\>(`this`, `depth?`): `FlatArray`<`A`, `D`\>[]
 
 Returns a new array with all sub-array elements concatenated into it recursively up to the
 specified depth.
@@ -589,6 +601,7 @@ specified depth.
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
+| `this` | `A` | - |
 | `depth?` | `D` | The maximum recursion depth |
 
 #### Returns
@@ -624,7 +637,7 @@ This is identical to a map followed by flat with depth 1.
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `callback` | (`value`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause), `index`: `number`, `array`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)[]) => `U` \| readonly `U`[] | A function that accepts up to three arguments. The flatMap method calls the callback function one time for each element in the array. |
+| `callback` | (`this`: `This`, `value`: { `ascending`: `boolean` ; `field`: `string`  }, `index`: `number`, `array`: { `ascending`: `boolean` ; `field`: `string`  }[]) => `U` \| readonly `U`[] | A function that accepts up to three arguments. The flatMap method calls the callback function one time for each element in the array. |
 | `thisArg?` | `This` | An object to which the this keyword can refer in the callback function. If thisArg is omitted, undefined is used as the this value. |
 
 #### Returns
@@ -651,7 +664,7 @@ Performs the specified action for each element in an array.
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `callbackfn` | (`value`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause), `index`: `number`, `array`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)[]) => `void` | A function that accepts up to three arguments. forEach calls the callbackfn function one time for each element in the array. |
+| `callbackfn` | (`value`: { `ascending`: `boolean` ; `field`: `string`  }, `index`: `number`, `array`: { `ascending`: `boolean` ; `field`: `string`  }[]) => `void` | A function that accepts up to three arguments. forEach calls the callbackfn function one time for each element in the array. |
 | `thisArg?` | `any` | An object to which the this keyword can refer in the callbackfn function. If thisArg is omitted, undefined is used as the this value. |
 
 #### Returns
@@ -678,7 +691,9 @@ Determines whether an array includes a certain element, returning true or false 
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `searchElement` | [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause) | The element to search for. |
+| `searchElement` | `Object` | The element to search for. |
+| `searchElement.ascending` | `boolean` | - |
+| `searchElement.field` | `string` | - |
 | `fromIndex?` | `number` | The position in this array at which to begin searching for searchElement. |
 
 #### Returns
@@ -705,7 +720,9 @@ Returns the index of the first occurrence of a value in an array, or -1 if it is
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `searchElement` | [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause) | The value to locate in the array. |
+| `searchElement` | `Object` | The value to locate in the array. |
+| `searchElement.ascending` | `boolean` | - |
+| `searchElement.field` | `string` | - |
 | `fromIndex?` | `number` | The array index at which to begin the search. If fromIndex is omitted, the search starts at index 0. |
 
 #### Returns
@@ -732,7 +749,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/sort/index.ts:26](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/interfaces/query/sort/index.ts#L26)
+[packages/datasource-toolkit/src/interfaces/query/sort/index.ts:30](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/interfaces/query/sort/index.ts#L30)
 
 ___
 
@@ -792,7 +809,9 @@ Returns the index of the last occurrence of a specified value in an array, or -1
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `searchElement` | [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause) | The value to locate in the array. |
+| `searchElement` | `Object` | The value to locate in the array. |
+| `searchElement.ascending` | `boolean` | - |
+| `searchElement.field` | `string` | - |
 | `fromIndex?` | `number` | The array index at which to begin searching backward. If fromIndex is omitted, the search starts at the last index in the array. |
 
 #### Returns
@@ -825,7 +844,7 @@ Calls a defined callback function on each element of an array, and returns an ar
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `callbackfn` | (`value`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause), `index`: `number`, `array`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)[]) => `U` | A function that accepts up to three arguments. The map method calls the callbackfn function one time for each element in the array. |
+| `callbackfn` | (`value`: { `ascending`: `boolean` ; `field`: `string`  }, `index`: `number`, `array`: { `ascending`: `boolean` ; `field`: `string`  }[]) => `U` | A function that accepts up to three arguments. The map method calls the callbackfn function one time for each element in the array. |
 | `thisArg?` | `any` | An object to which the this keyword can refer in the callbackfn function. If thisArg is omitted, undefined is used as the this value. |
 
 #### Returns
@@ -858,20 +877,25 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/sort/index.ts:20](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/interfaces/query/sort/index.ts#L20)
+[packages/datasource-toolkit/src/interfaces/query/sort/index.ts:24](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/interfaces/query/sort/index.ts#L24)
 
 ___
 
 ### pop
 
-▸ **pop**(): [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)
+▸ **pop**(): `Object`
 
 Removes the last element from an array and returns it.
 If the array is empty, undefined is returned and the array is not modified.
 
 #### Returns
 
-[`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)
+`Object`
+
+| Name | Type |
+| :------ | :------ |
+| `ascending` | `boolean` |
+| `field` | `string` |
 
 #### Inherited from
 
@@ -893,7 +917,7 @@ Appends new elements to the end of an array, and returns the new length of the a
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `...items` | [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)[] | New elements to add to the array. |
+| `...items` | { `ascending`: `boolean` ; `field`: `string`  }[] | New elements to add to the array. |
 
 #### Returns
 
@@ -911,7 +935,7 @@ ___
 
 ### reduce
 
-▸ **reduce**(`callbackfn`): [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)
+▸ **reduce**(`callbackfn`): `Object`
 
 Calls the specified callback function for all the elements in an array. The return value of the callback function is the accumulated result, and is provided as an argument in the next call to the callback function.
 
@@ -919,11 +943,16 @@ Calls the specified callback function for all the elements in an array. The retu
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `callbackfn` | (`previousValue`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause), `currentValue`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause), `currentIndex`: `number`, `array`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)[]) => [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause) | A function that accepts up to four arguments. The reduce method calls the callbackfn function one time for each element in the array. |
+| `callbackfn` | (`previousValue`: { `ascending`: `boolean` ; `field`: `string`  }, `currentValue`: { `ascending`: `boolean` ; `field`: `string`  }, `currentIndex`: `number`, `array`: { `ascending`: `boolean` ; `field`: `string`  }[]) => { `ascending`: `boolean` ; `field`: `string`  } | A function that accepts up to four arguments. The reduce method calls the callbackfn function one time for each element in the array. |
 
 #### Returns
 
-[`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)
+`Object`
+
+| Name | Type |
+| :------ | :------ |
+| `ascending` | `boolean` |
+| `field` | `string` |
 
 #### Inherited from
 
@@ -933,18 +962,25 @@ Array.reduce
 
 node_modules/typescript/lib/lib.es5.d.ts:1428
 
-▸ **reduce**(`callbackfn`, `initialValue`): [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)
+▸ **reduce**(`callbackfn`, `initialValue`): `Object`
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `callbackfn` | (`previousValue`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause), `currentValue`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause), `currentIndex`: `number`, `array`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)[]) => [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause) |
-| `initialValue` | [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause) |
+| `callbackfn` | (`previousValue`: { `ascending`: `boolean` ; `field`: `string`  }, `currentValue`: { `ascending`: `boolean` ; `field`: `string`  }, `currentIndex`: `number`, `array`: { `ascending`: `boolean` ; `field`: `string`  }[]) => { `ascending`: `boolean` ; `field`: `string`  } |
+| `initialValue` | `Object` |
+| `initialValue.ascending` | `boolean` |
+| `initialValue.field` | `string` |
 
 #### Returns
 
-[`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)
+`Object`
+
+| Name | Type |
+| :------ | :------ |
+| `ascending` | `boolean` |
+| `field` | `string` |
 
 #### Inherited from
 
@@ -968,7 +1004,7 @@ Calls the specified callback function for all the elements in an array. The retu
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `callbackfn` | (`previousValue`: `U`, `currentValue`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause), `currentIndex`: `number`, `array`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)[]) => `U` | A function that accepts up to four arguments. The reduce method calls the callbackfn function one time for each element in the array. |
+| `callbackfn` | (`previousValue`: `U`, `currentValue`: { `ascending`: `boolean` ; `field`: `string`  }, `currentIndex`: `number`, `array`: { `ascending`: `boolean` ; `field`: `string`  }[]) => `U` | A function that accepts up to four arguments. The reduce method calls the callbackfn function one time for each element in the array. |
 | `initialValue` | `U` | If initialValue is specified, it is used as the initial value to start the accumulation. The first call to the callbackfn function provides this value as an argument instead of an array value. |
 
 #### Returns
@@ -987,7 +1023,7 @@ ___
 
 ### reduceRight
 
-▸ **reduceRight**(`callbackfn`): [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)
+▸ **reduceRight**(`callbackfn`): `Object`
 
 Calls the specified callback function for all the elements in an array, in descending order. The return value of the callback function is the accumulated result, and is provided as an argument in the next call to the callback function.
 
@@ -995,11 +1031,16 @@ Calls the specified callback function for all the elements in an array, in desce
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `callbackfn` | (`previousValue`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause), `currentValue`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause), `currentIndex`: `number`, `array`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)[]) => [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause) | A function that accepts up to four arguments. The reduceRight method calls the callbackfn function one time for each element in the array. |
+| `callbackfn` | (`previousValue`: { `ascending`: `boolean` ; `field`: `string`  }, `currentValue`: { `ascending`: `boolean` ; `field`: `string`  }, `currentIndex`: `number`, `array`: { `ascending`: `boolean` ; `field`: `string`  }[]) => { `ascending`: `boolean` ; `field`: `string`  } | A function that accepts up to four arguments. The reduceRight method calls the callbackfn function one time for each element in the array. |
 
 #### Returns
 
-[`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)
+`Object`
+
+| Name | Type |
+| :------ | :------ |
+| `ascending` | `boolean` |
+| `field` | `string` |
 
 #### Inherited from
 
@@ -1009,18 +1050,25 @@ Array.reduceRight
 
 node_modules/typescript/lib/lib.es5.d.ts:1441
 
-▸ **reduceRight**(`callbackfn`, `initialValue`): [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)
+▸ **reduceRight**(`callbackfn`, `initialValue`): `Object`
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `callbackfn` | (`previousValue`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause), `currentValue`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause), `currentIndex`: `number`, `array`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)[]) => [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause) |
-| `initialValue` | [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause) |
+| `callbackfn` | (`previousValue`: { `ascending`: `boolean` ; `field`: `string`  }, `currentValue`: { `ascending`: `boolean` ; `field`: `string`  }, `currentIndex`: `number`, `array`: { `ascending`: `boolean` ; `field`: `string`  }[]) => { `ascending`: `boolean` ; `field`: `string`  } |
+| `initialValue` | `Object` |
+| `initialValue.ascending` | `boolean` |
+| `initialValue.field` | `string` |
 
 #### Returns
 
-[`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)
+`Object`
+
+| Name | Type |
+| :------ | :------ |
+| `ascending` | `boolean` |
+| `field` | `string` |
 
 #### Inherited from
 
@@ -1044,7 +1092,7 @@ Calls the specified callback function for all the elements in an array, in desce
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `callbackfn` | (`previousValue`: `U`, `currentValue`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause), `currentIndex`: `number`, `array`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)[]) => `U` | A function that accepts up to four arguments. The reduceRight method calls the callbackfn function one time for each element in the array. |
+| `callbackfn` | (`previousValue`: `U`, `currentValue`: { `ascending`: `boolean` ; `field`: `string`  }, `currentIndex`: `number`, `array`: { `ascending`: `boolean` ; `field`: `string`  }[]) => `U` | A function that accepts up to four arguments. The reduceRight method calls the callbackfn function one time for each element in the array. |
 | `initialValue` | `U` | If initialValue is specified, it is used as the initial value to start the accumulation. The first call to the callbackfn function provides this value as an argument instead of an array value. |
 
 #### Returns
@@ -1069,7 +1117,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `callback` | (`clause`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)) => [`Sort`](../wiki/@forestadmin.datasource-toolkit.Sort) \| [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause) \| [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)[] |
+| `callback` | (`clause`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause-1)<[`TSchema`](../wiki/@forestadmin.datasource-toolkit#tschema-1), `string`\>) => [`Sort`](../wiki/@forestadmin.datasource-toolkit.Sort) \| [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause-1)<[`TSchema`](../wiki/@forestadmin.datasource-toolkit#tschema-1), `string`\> \| [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause-1)<[`TSchema`](../wiki/@forestadmin.datasource-toolkit#tschema-1), `string`\>[] |
 
 #### Returns
 
@@ -1077,20 +1125,20 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/sort/index.ts:12](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/interfaces/query/sort/index.ts#L12)
+[packages/datasource-toolkit/src/interfaces/query/sort/index.ts:16](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/interfaces/query/sort/index.ts#L16)
 
 ___
 
 ### reverse
 
-▸ **reverse**(): [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)[]
+▸ **reverse**(): { `ascending`: `boolean` ; `field`: `string`  }[]
 
 Reverses the elements in an array in place.
 This method mutates the array and returns a reference to the same array.
 
 #### Returns
 
-[`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)[]
+{ `ascending`: `boolean` ; `field`: `string`  }[]
 
 #### Inherited from
 
@@ -1104,14 +1152,19 @@ ___
 
 ### shift
 
-▸ **shift**(): [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)
+▸ **shift**(): `Object`
 
 Removes the first element from an array and returns it.
 If the array is empty, undefined is returned and the array is not modified.
 
 #### Returns
 
-[`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)
+`Object`
+
+| Name | Type |
+| :------ | :------ |
+| `ascending` | `boolean` |
+| `field` | `string` |
 
 #### Inherited from
 
@@ -1125,7 +1178,7 @@ ___
 
 ### slice
 
-▸ **slice**(`start?`, `end?`): [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)[]
+▸ **slice**(`start?`, `end?`): { `ascending`: `boolean` ; `field`: `string`  }[]
 
 Returns a copy of a section of an array.
 For both start and end, a negative index can be used to indicate an offset from the end of the array.
@@ -1140,7 +1193,7 @@ For example, -2 refers to the second to last element of the array.
 
 #### Returns
 
-[`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)[]
+{ `ascending`: `boolean` ; `field`: `string`  }[]
 
 #### Inherited from
 
@@ -1162,7 +1215,7 @@ Determines whether the specified callback function returns true for any element 
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `predicate` | (`value`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause), `index`: `number`, `array`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)[]) => `unknown` | A function that accepts up to three arguments. The some method calls the predicate function for each element in the array until the predicate returns a value which is coercible to the Boolean value true, or until the end of the array. |
+| `predicate` | (`value`: { `ascending`: `boolean` ; `field`: `string`  }, `index`: `number`, `array`: { `ascending`: `boolean` ; `field`: `string`  }[]) => `unknown` | A function that accepts up to three arguments. The some method calls the predicate function for each element in the array until the predicate returns a value which is coercible to the Boolean value true, or until the end of the array. |
 | `thisArg?` | `any` | An object to which the this keyword can refer in the predicate function. If thisArg is omitted, undefined is used as the this value. |
 
 #### Returns
@@ -1190,7 +1243,7 @@ This method mutates the array and returns a reference to the same array.
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `compareFn?` | (`a`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause), `b`: [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)) => `number` | Function used to determine the order of the elements. It is expected to return a negative value if the first argument is less than the second argument, zero if they're equal, and a positive value otherwise. If omitted, the elements are sorted in ascending, ASCII character order. ```ts [11,2,22,1].sort((a, b) => a - b) ``` |
+| `compareFn?` | (`a`: { `ascending`: `boolean` ; `field`: `string`  }, `b`: { `ascending`: `boolean` ; `field`: `string`  }) => `number` | Function used to determine the order of the elements. It is expected to return a negative value if the first argument is less than the second argument, zero if they're equal, and a positive value otherwise. If omitted, the elements are sorted in ascending, ASCII character order. ```ts [11,2,22,1].sort((a, b) => a - b) ``` |
 
 #### Returns
 
@@ -1208,7 +1261,7 @@ ___
 
 ### splice
 
-▸ **splice**(`start`, `deleteCount?`): [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)[]
+▸ **splice**(`start`, `deleteCount?`): { `ascending`: `boolean` ; `field`: `string`  }[]
 
 Removes elements from an array and, if necessary, inserts new elements in their place, returning the deleted elements.
 
@@ -1221,7 +1274,7 @@ Removes elements from an array and, if necessary, inserts new elements in their 
 
 #### Returns
 
-[`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)[]
+{ `ascending`: `boolean` ; `field`: `string`  }[]
 
 An array containing the elements that were deleted.
 
@@ -1233,7 +1286,7 @@ Array.splice
 
 node_modules/typescript/lib/lib.es5.d.ts:1346
 
-▸ **splice**(`start`, `deleteCount`, ...`items`): [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)[]
+▸ **splice**(`start`, `deleteCount`, ...`items`): { `ascending`: `boolean` ; `field`: `string`  }[]
 
 Removes elements from an array and, if necessary, inserts new elements in their place, returning the deleted elements.
 
@@ -1243,11 +1296,11 @@ Removes elements from an array and, if necessary, inserts new elements in their 
 | :------ | :------ | :------ |
 | `start` | `number` | The zero-based location in the array from which to start removing elements. |
 | `deleteCount` | `number` | The number of elements to remove. |
-| `...items` | [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)[] | Elements to insert into the array in place of the deleted elements. |
+| `...items` | { `ascending`: `boolean` ; `field`: `string`  }[] | Elements to insert into the array in place of the deleted elements. |
 
 #### Returns
 
-[`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)[]
+{ `ascending`: `boolean` ; `field`: `string`  }[]
 
 An array containing the elements that were deleted.
 
@@ -1311,7 +1364,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/sort/index.ts:30](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/interfaces/query/sort/index.ts#L30)
+[packages/datasource-toolkit/src/interfaces/query/sort/index.ts:34](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/interfaces/query/sort/index.ts#L34)
 
 ___
 
@@ -1325,7 +1378,7 @@ Inserts new elements at the start of an array, and returns the new length of the
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `...items` | [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)[] | Elements to insert at the start of the array. |
+| `...items` | { `ascending`: `boolean` ; `field`: `string`  }[] | Elements to insert at the start of the array. |
 
 #### Returns
 
@@ -1343,13 +1396,13 @@ ___
 
 ### values
 
-▸ **values**(): `IterableIterator`<[`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)\>
+▸ **values**(): `IterableIterator`<{ `ascending`: `boolean` ; `field`: `string`  }\>
 
 Returns an iterable of values in the array
 
 #### Returns
 
-`IterableIterator`<[`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)\>
+`IterableIterator`<{ `ascending`: `boolean` ; `field`: `string`  }\>
 
 #### Inherited from
 

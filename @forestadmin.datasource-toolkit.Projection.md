@@ -12,63 +12,63 @@
 
 ### Constructors
 
-- [constructor](../wiki/@forestadmin.datasource-toolkit.Projection#constructor)
+- [constructor](../wiki/@forestadmin.datasource-toolkit.Projection#constructor-1)
 
 ### Properties
 
-- [length](../wiki/@forestadmin.datasource-toolkit.Projection#length)
-- [[species]](../wiki/@forestadmin.datasource-toolkit.Projection#%5Bspecies%5D)
+- [length](../wiki/@forestadmin.datasource-toolkit.Projection#length-1)
+- [[species]](../wiki/@forestadmin.datasource-toolkit.Projection#%5Bspecies%5D-1)
 
 ### Accessors
 
-- [columns](../wiki/@forestadmin.datasource-toolkit.Projection#columns)
-- [relations](../wiki/@forestadmin.datasource-toolkit.Projection#relations)
+- [columns](../wiki/@forestadmin.datasource-toolkit.Projection#columns-1)
+- [relations](../wiki/@forestadmin.datasource-toolkit.Projection#relations-1)
 
 ### Methods
 
-- [[iterator]](../wiki/@forestadmin.datasource-toolkit.Projection#%5Biterator%5D)
-- [[unscopables]](../wiki/@forestadmin.datasource-toolkit.Projection#%5Bunscopables%5D)
-- [apply](../wiki/@forestadmin.datasource-toolkit.Projection#apply)
-- [at](../wiki/@forestadmin.datasource-toolkit.Projection#at)
-- [concat](../wiki/@forestadmin.datasource-toolkit.Projection#concat)
-- [copyWithin](../wiki/@forestadmin.datasource-toolkit.Projection#copywithin)
-- [entries](../wiki/@forestadmin.datasource-toolkit.Projection#entries)
-- [every](../wiki/@forestadmin.datasource-toolkit.Projection#every)
-- [fill](../wiki/@forestadmin.datasource-toolkit.Projection#fill)
-- [filter](../wiki/@forestadmin.datasource-toolkit.Projection#filter)
-- [find](../wiki/@forestadmin.datasource-toolkit.Projection#find)
-- [findIndex](../wiki/@forestadmin.datasource-toolkit.Projection#findindex)
-- [flat](../wiki/@forestadmin.datasource-toolkit.Projection#flat)
-- [flatMap](../wiki/@forestadmin.datasource-toolkit.Projection#flatmap)
-- [forEach](../wiki/@forestadmin.datasource-toolkit.Projection#foreach)
-- [includes](../wiki/@forestadmin.datasource-toolkit.Projection#includes)
-- [indexOf](../wiki/@forestadmin.datasource-toolkit.Projection#indexof)
-- [join](../wiki/@forestadmin.datasource-toolkit.Projection#join)
-- [keys](../wiki/@forestadmin.datasource-toolkit.Projection#keys)
-- [lastIndexOf](../wiki/@forestadmin.datasource-toolkit.Projection#lastindexof)
-- [map](../wiki/@forestadmin.datasource-toolkit.Projection#map)
-- [nest](../wiki/@forestadmin.datasource-toolkit.Projection#nest)
-- [pop](../wiki/@forestadmin.datasource-toolkit.Projection#pop)
-- [push](../wiki/@forestadmin.datasource-toolkit.Projection#push)
-- [reduce](../wiki/@forestadmin.datasource-toolkit.Projection#reduce)
-- [reduceRight](../wiki/@forestadmin.datasource-toolkit.Projection#reduceright)
-- [replace](../wiki/@forestadmin.datasource-toolkit.Projection#replace)
-- [reverse](../wiki/@forestadmin.datasource-toolkit.Projection#reverse)
-- [shift](../wiki/@forestadmin.datasource-toolkit.Projection#shift)
-- [slice](../wiki/@forestadmin.datasource-toolkit.Projection#slice)
-- [some](../wiki/@forestadmin.datasource-toolkit.Projection#some)
-- [sort](../wiki/@forestadmin.datasource-toolkit.Projection#sort)
-- [splice](../wiki/@forestadmin.datasource-toolkit.Projection#splice)
-- [toLocaleString](../wiki/@forestadmin.datasource-toolkit.Projection#tolocalestring)
-- [toString](../wiki/@forestadmin.datasource-toolkit.Projection#tostring)
-- [union](../wiki/@forestadmin.datasource-toolkit.Projection#union)
-- [unnest](../wiki/@forestadmin.datasource-toolkit.Projection#unnest)
-- [unshift](../wiki/@forestadmin.datasource-toolkit.Projection#unshift)
-- [values](../wiki/@forestadmin.datasource-toolkit.Projection#values)
-- [withPks](../wiki/@forestadmin.datasource-toolkit.Projection#withpks)
-- [from](../wiki/@forestadmin.datasource-toolkit.Projection#from)
-- [isArray](../wiki/@forestadmin.datasource-toolkit.Projection#isarray)
-- [of](../wiki/@forestadmin.datasource-toolkit.Projection#of)
+- [[iterator]](../wiki/@forestadmin.datasource-toolkit.Projection#%5Biterator%5D-1)
+- [[unscopables]](../wiki/@forestadmin.datasource-toolkit.Projection#%5Bunscopables%5D-1)
+- [apply](../wiki/@forestadmin.datasource-toolkit.Projection#apply-1)
+- [at](../wiki/@forestadmin.datasource-toolkit.Projection#at-1)
+- [concat](../wiki/@forestadmin.datasource-toolkit.Projection#concat-1)
+- [copyWithin](../wiki/@forestadmin.datasource-toolkit.Projection#copywithin-1)
+- [entries](../wiki/@forestadmin.datasource-toolkit.Projection#entries-1)
+- [every](../wiki/@forestadmin.datasource-toolkit.Projection#every-1)
+- [fill](../wiki/@forestadmin.datasource-toolkit.Projection#fill-1)
+- [filter](../wiki/@forestadmin.datasource-toolkit.Projection#filter-1)
+- [find](../wiki/@forestadmin.datasource-toolkit.Projection#find-1)
+- [findIndex](../wiki/@forestadmin.datasource-toolkit.Projection#findindex-1)
+- [flat](../wiki/@forestadmin.datasource-toolkit.Projection#flat-1)
+- [flatMap](../wiki/@forestadmin.datasource-toolkit.Projection#flatmap-1)
+- [forEach](../wiki/@forestadmin.datasource-toolkit.Projection#foreach-1)
+- [includes](../wiki/@forestadmin.datasource-toolkit.Projection#includes-1)
+- [indexOf](../wiki/@forestadmin.datasource-toolkit.Projection#indexof-1)
+- [join](../wiki/@forestadmin.datasource-toolkit.Projection#join-1)
+- [keys](../wiki/@forestadmin.datasource-toolkit.Projection#keys-1)
+- [lastIndexOf](../wiki/@forestadmin.datasource-toolkit.Projection#lastindexof-1)
+- [map](../wiki/@forestadmin.datasource-toolkit.Projection#map-1)
+- [nest](../wiki/@forestadmin.datasource-toolkit.Projection#nest-1)
+- [pop](../wiki/@forestadmin.datasource-toolkit.Projection#pop-1)
+- [push](../wiki/@forestadmin.datasource-toolkit.Projection#push-1)
+- [reduce](../wiki/@forestadmin.datasource-toolkit.Projection#reduce-1)
+- [reduceRight](../wiki/@forestadmin.datasource-toolkit.Projection#reduceright-1)
+- [replace](../wiki/@forestadmin.datasource-toolkit.Projection#replace-1)
+- [reverse](../wiki/@forestadmin.datasource-toolkit.Projection#reverse-1)
+- [shift](../wiki/@forestadmin.datasource-toolkit.Projection#shift-1)
+- [slice](../wiki/@forestadmin.datasource-toolkit.Projection#slice-1)
+- [some](../wiki/@forestadmin.datasource-toolkit.Projection#some-1)
+- [sort](../wiki/@forestadmin.datasource-toolkit.Projection#sort-1)
+- [splice](../wiki/@forestadmin.datasource-toolkit.Projection#splice-1)
+- [toLocaleString](../wiki/@forestadmin.datasource-toolkit.Projection#tolocalestring-1)
+- [toString](../wiki/@forestadmin.datasource-toolkit.Projection#tostring-1)
+- [union](../wiki/@forestadmin.datasource-toolkit.Projection#union-1)
+- [unnest](../wiki/@forestadmin.datasource-toolkit.Projection#unnest-1)
+- [unshift](../wiki/@forestadmin.datasource-toolkit.Projection#unshift-1)
+- [values](../wiki/@forestadmin.datasource-toolkit.Projection#values-1)
+- [withPks](../wiki/@forestadmin.datasource-toolkit.Projection#withpks-1)
+- [from](../wiki/@forestadmin.datasource-toolkit.Projection#from-1)
+- [isArray](../wiki/@forestadmin.datasource-toolkit.Projection#isarray-1)
+- [of](../wiki/@forestadmin.datasource-toolkit.Projection#of-1)
 
 ## Constructors
 
@@ -130,7 +130,7 @@ ___
 
 #### Inherited from
 
-Array.\_\_@species@58000
+Array.\_\_@species@65208
 
 #### Defined in
 
@@ -148,7 +148,7 @@ node_modules/typescript/lib/lib.es2015.symbol.wellknown.d.ts:314
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/projection/index.ts:7](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/interfaces/query/projection/index.ts#L7)
+[packages/datasource-toolkit/src/interfaces/query/projection/index.ts:7](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/interfaces/query/projection/index.ts#L7)
 
 ___
 
@@ -162,7 +162,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/projection/index.ts:11](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/interfaces/query/projection/index.ts#L11)
+[packages/datasource-toolkit/src/interfaces/query/projection/index.ts:11](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/interfaces/query/projection/index.ts#L11)
 
 ## Methods
 
@@ -178,7 +178,7 @@ Iterator
 
 #### Inherited from
 
-Array.\_\_@iterator@57489
+Array.\_\_@iterator@64697
 
 #### Defined in
 
@@ -209,7 +209,7 @@ when they will be absent when used in a 'with' statement.
 
 #### Inherited from
 
-Array.\_\_@unscopables@57491
+Array.\_\_@unscopables@64699
 
 #### Defined in
 
@@ -219,21 +219,21 @@ ___
 
 ### apply
 
-▸ **apply**(`records`): [`RecordData`](../wiki/@forestadmin.datasource-toolkit#recorddata)[]
+▸ **apply**(`records`): [`RecordData`](../wiki/@forestadmin.datasource-toolkit#recorddata-1)[]
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `records` | [`RecordData`](../wiki/@forestadmin.datasource-toolkit#recorddata)[] |
+| `records` | [`RecordData`](../wiki/@forestadmin.datasource-toolkit#recorddata-1)[] |
 
 #### Returns
 
-[`RecordData`](../wiki/@forestadmin.datasource-toolkit#recorddata)[]
+[`RecordData`](../wiki/@forestadmin.datasource-toolkit#recorddata-1)[]
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/projection/index.ts:41](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/interfaces/query/projection/index.ts#L41)
+[packages/datasource-toolkit/src/interfaces/query/projection/index.ts:41](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/interfaces/query/projection/index.ts#L41)
 
 ___
 
@@ -521,7 +521,7 @@ otherwise.
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `predicate` | (`value`: `string`, `index`: `number`, `obj`: `string`[]) => value is S | find calls predicate once for each element of the array, in ascending order, until it finds one where predicate returns true. If such an element is found, find immediately returns that element value. Otherwise, find returns undefined. |
+| `predicate` | (`this`: `void`, `value`: `string`, `index`: `number`, `obj`: `string`[]) => value is S | find calls predicate once for each element of the array, in ascending order, until it finds one where predicate returns true. If such an element is found, find immediately returns that element value. Otherwise, find returns undefined. |
 | `thisArg?` | `any` | If provided, it will be used as the this value for each invocation of predicate. If it is not provided, undefined is used instead. |
 
 #### Returns
@@ -589,7 +589,7 @@ ___
 
 ### flat
 
-▸ **flat**<`A`, `D`\>(`depth?`): `FlatArray`<`A`, `D`\>[]
+▸ **flat**<`A`, `D`\>(`this`, `depth?`): `FlatArray`<`A`, `D`\>[]
 
 Returns a new array with all sub-array elements concatenated into it recursively up to the
 specified depth.
@@ -605,6 +605,7 @@ specified depth.
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
+| `this` | `A` | - |
 | `depth?` | `D` | The maximum recursion depth |
 
 #### Returns
@@ -640,7 +641,7 @@ This is identical to a map followed by flat with depth 1.
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `callback` | (`value`: `string`, `index`: `number`, `array`: `string`[]) => `U` \| readonly `U`[] | A function that accepts up to three arguments. The flatMap method calls the callback function one time for each element in the array. |
+| `callback` | (`this`: `This`, `value`: `string`, `index`: `number`, `array`: `string`[]) => `U` \| readonly `U`[] | A function that accepts up to three arguments. The flatMap method calls the callback function one time for each element in the array. |
 | `thisArg?` | `This` | An object to which the this keyword can refer in the callback function. If thisArg is omitted, undefined is used as the this value. |
 
 #### Returns
@@ -860,7 +861,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/projection/index.ts:65](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/interfaces/query/projection/index.ts#L65)
+[packages/datasource-toolkit/src/interfaces/query/projection/index.ts:65](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/interfaces/query/projection/index.ts#L65)
 
 ___
 
@@ -1080,7 +1081,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/projection/index.ts:24](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/interfaces/query/projection/index.ts#L24)
+[packages/datasource-toolkit/src/interfaces/query/projection/index.ts:24](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/interfaces/query/projection/index.ts#L24)
 
 ___
 
@@ -1320,7 +1321,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/projection/index.ts:32](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/interfaces/query/projection/index.ts#L32)
+[packages/datasource-toolkit/src/interfaces/query/projection/index.ts:32](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/interfaces/query/projection/index.ts#L32)
 
 ___
 
@@ -1334,7 +1335,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/projection/index.ts:69](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/interfaces/query/projection/index.ts#L69)
+[packages/datasource-toolkit/src/interfaces/query/projection/index.ts:69](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/interfaces/query/projection/index.ts#L69)
 
 ___
 
@@ -1400,7 +1401,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/projection/index.ts:45](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/interfaces/query/projection/index.ts#L45)
+[packages/datasource-toolkit/src/interfaces/query/projection/index.ts:45](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/interfaces/query/projection/index.ts#L45)
 
 ___
 

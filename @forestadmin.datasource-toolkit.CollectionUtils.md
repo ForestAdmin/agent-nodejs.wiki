@@ -6,15 +6,17 @@
 
 ### Constructors
 
-- [constructor](../wiki/@forestadmin.datasource-toolkit.CollectionUtils#constructor)
+- [constructor](../wiki/@forestadmin.datasource-toolkit.CollectionUtils#constructor-1)
 
 ### Methods
 
-- [aggregateRelation](../wiki/@forestadmin.datasource-toolkit.CollectionUtils#aggregaterelation)
-- [getFieldSchema](../wiki/@forestadmin.datasource-toolkit.CollectionUtils#getfieldschema)
-- [getInverseRelation](../wiki/@forestadmin.datasource-toolkit.CollectionUtils#getinverserelation)
-- [getValue](../wiki/@forestadmin.datasource-toolkit.CollectionUtils#getvalue)
-- [listRelation](../wiki/@forestadmin.datasource-toolkit.CollectionUtils#listrelation)
+- [aggregateRelation](../wiki/@forestadmin.datasource-toolkit.CollectionUtils#aggregaterelation-1)
+- [getFieldSchema](../wiki/@forestadmin.datasource-toolkit.CollectionUtils#getfieldschema-1)
+- [getInverseRelation](../wiki/@forestadmin.datasource-toolkit.CollectionUtils#getinverserelation-1)
+- [getThroughOrigin](../wiki/@forestadmin.datasource-toolkit.CollectionUtils#getthroughorigin-1)
+- [getThroughTarget](../wiki/@forestadmin.datasource-toolkit.CollectionUtils#getthroughtarget-1)
+- [getValue](../wiki/@forestadmin.datasource-toolkit.CollectionUtils#getvalue-1)
+- [listRelation](../wiki/@forestadmin.datasource-toolkit.CollectionUtils#listrelation-1)
 
 ## Constructors
 
@@ -26,32 +28,33 @@
 
 ### aggregateRelation
 
-▸ `Static` **aggregateRelation**(`collection`, `id`, `relationName`, `foreignFilter`, `aggregation`, `limit?`): `Promise`<[`AggregateResult`](../wiki/@forestadmin.datasource-toolkit#aggregateresult)[]\>
+▸ `Static` **aggregateRelation**(`collection`, `id`, `relationName`, `caller`, `foreignFilter`, `aggregation`, `limit?`): `Promise`<[`AggregateResult`](../wiki/@forestadmin.datasource-toolkit#aggregateresult-1)<[`TSchema`](../wiki/@forestadmin.datasource-toolkit#tschema-1), `string`\>[]\>
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
 | `collection` | [`Collection`](../wiki/@forestadmin.datasource-toolkit.Collection) |
-| `id` | [`CompositeId`](../wiki/@forestadmin.datasource-toolkit#compositeid) |
+| `id` | [`CompositeId`](../wiki/@forestadmin.datasource-toolkit#compositeid-1) |
 | `relationName` | `string` |
+| `caller` | [`Caller`](../wiki/@forestadmin.datasource-toolkit#caller-1) |
 | `foreignFilter` | [`Filter`](../wiki/@forestadmin.datasource-toolkit.Filter) |
 | `aggregation` | [`Aggregation`](../wiki/@forestadmin.datasource-toolkit.Aggregation) |
 | `limit?` | `number` |
 
 #### Returns
 
-`Promise`<[`AggregateResult`](../wiki/@forestadmin.datasource-toolkit#aggregateresult)[]\>
+`Promise`<[`AggregateResult`](../wiki/@forestadmin.datasource-toolkit#aggregateresult-1)<[`TSchema`](../wiki/@forestadmin.datasource-toolkit#tschema-1), `string`\>[]\>
 
 #### Defined in
 
-[packages/datasource-toolkit/src/utils/collection.ts:102](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/utils/collection.ts#L102)
+[packages/datasource-toolkit/src/utils/collection.ts:154](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/utils/collection.ts#L154)
 
 ___
 
 ### getFieldSchema
 
-▸ `Static` **getFieldSchema**(`collection`, `path`): [`FieldSchema`](../wiki/@forestadmin.datasource-toolkit#fieldschema)
+▸ `Static` **getFieldSchema**(`collection`, `path`): [`FieldSchema`](../wiki/@forestadmin.datasource-toolkit#fieldschema-1)
 
 #### Parameters
 
@@ -62,11 +65,11 @@ ___
 
 #### Returns
 
-[`FieldSchema`](../wiki/@forestadmin.datasource-toolkit#fieldschema)
+[`FieldSchema`](../wiki/@forestadmin.datasource-toolkit#fieldschema-1)
 
 #### Defined in
 
-[packages/datasource-toolkit/src/utils/collection.ts:13](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/utils/collection.ts#L13)
+[packages/datasource-toolkit/src/utils/collection.ts:14](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/utils/collection.ts#L14)
 
 ___
 
@@ -87,20 +90,63 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/utils/collection.ts:42](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/utils/collection.ts#L42)
+[packages/datasource-toolkit/src/utils/collection.ts:43](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/utils/collection.ts#L43)
 
 ___
 
-### getValue
+### getThroughOrigin
 
-▸ `Static` **getValue**(`collection`, `id`, `field`): `Promise`<`unknown`\>
+▸ `Static` **getThroughOrigin**(`collection`, `relationName`): `string`
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
 | `collection` | [`Collection`](../wiki/@forestadmin.datasource-toolkit.Collection) |
-| `id` | [`CompositeId`](../wiki/@forestadmin.datasource-toolkit#compositeid) |
+| `relationName` | `string` |
+
+#### Returns
+
+`string`
+
+#### Defined in
+
+[packages/datasource-toolkit/src/utils/collection.ts:75](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/utils/collection.ts#L75)
+
+___
+
+### getThroughTarget
+
+▸ `Static` **getThroughTarget**(`collection`, `relationName`): `string`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `collection` | [`Collection`](../wiki/@forestadmin.datasource-toolkit.Collection) |
+| `relationName` | `string` |
+
+#### Returns
+
+`string`
+
+#### Defined in
+
+[packages/datasource-toolkit/src/utils/collection.ts:94](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/utils/collection.ts#L94)
+
+___
+
+### getValue
+
+▸ `Static` **getValue**(`collection`, `caller`, `id`, `field`): `Promise`<`unknown`\>
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `collection` | [`Collection`](../wiki/@forestadmin.datasource-toolkit.Collection) |
+| `caller` | [`Caller`](../wiki/@forestadmin.datasource-toolkit#caller-1) |
+| `id` | [`CompositeId`](../wiki/@forestadmin.datasource-toolkit#compositeid-1) |
 | `field` | `string` |
 
 #### Returns
@@ -109,28 +155,29 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/utils/collection.ts:139](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/utils/collection.ts#L139)
+[packages/datasource-toolkit/src/utils/collection.ts:204](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/utils/collection.ts#L204)
 
 ___
 
 ### listRelation
 
-▸ `Static` **listRelation**(`collection`, `id`, `relationName`, `foreignFilter`, `projection`): `Promise`<[`RecordData`](../wiki/@forestadmin.datasource-toolkit#recorddata)[]\>
+▸ `Static` **listRelation**(`collection`, `id`, `relationName`, `caller`, `foreignFilter`, `projection`): `Promise`<[`RecordData`](../wiki/@forestadmin.datasource-toolkit#recorddata-1)[]\>
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
 | `collection` | [`Collection`](../wiki/@forestadmin.datasource-toolkit.Collection) |
-| `id` | [`CompositeId`](../wiki/@forestadmin.datasource-toolkit#compositeid) |
+| `id` | [`CompositeId`](../wiki/@forestadmin.datasource-toolkit#compositeid-1) |
 | `relationName` | `string` |
+| `caller` | [`Caller`](../wiki/@forestadmin.datasource-toolkit#caller-1) |
 | `foreignFilter` | [`PaginatedFilter`](../wiki/@forestadmin.datasource-toolkit.PaginatedFilter) |
 | `projection` | [`Projection`](../wiki/@forestadmin.datasource-toolkit.Projection) |
 
 #### Returns
 
-`Promise`<[`RecordData`](../wiki/@forestadmin.datasource-toolkit#recorddata)[]\>
+`Promise`<[`RecordData`](../wiki/@forestadmin.datasource-toolkit#recorddata-1)[]\>
 
 #### Defined in
 
-[packages/datasource-toolkit/src/utils/collection.ts:74](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/utils/collection.ts#L74)
+[packages/datasource-toolkit/src/utils/collection.ts:113](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/utils/collection.ts#L113)

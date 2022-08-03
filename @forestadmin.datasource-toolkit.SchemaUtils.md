@@ -6,13 +6,13 @@
 
 ### Constructors
 
-- [constructor](../wiki/@forestadmin.datasource-toolkit.SchemaUtils#constructor)
+- [constructor](../wiki/@forestadmin.datasource-toolkit.SchemaUtils#constructor-1)
 
 ### Methods
 
-- [getPrimaryKeys](../wiki/@forestadmin.datasource-toolkit.SchemaUtils#getprimarykeys)
-- [getToManyRelation](../wiki/@forestadmin.datasource-toolkit.SchemaUtils#gettomanyrelation)
-- [isForeignKey](../wiki/@forestadmin.datasource-toolkit.SchemaUtils#isforeignkey)
+- [getPrimaryKeys](../wiki/@forestadmin.datasource-toolkit.SchemaUtils#getprimarykeys-1)
+- [getToManyRelation](../wiki/@forestadmin.datasource-toolkit.SchemaUtils#gettomanyrelation-1)
+- [isForeignKey](../wiki/@forestadmin.datasource-toolkit.SchemaUtils#isforeignkey-1)
 
 ## Constructors
 
@@ -30,7 +30,7 @@
 
 | Name | Type |
 | :------ | :------ |
-| `schema` | [`CollectionSchema`](../wiki/@forestadmin.datasource-toolkit#collectionschema) |
+| `schema` | [`CollectionSchema`](../wiki/@forestadmin.datasource-toolkit#collectionschema-1) |
 
 #### Returns
 
@@ -38,28 +38,28 @@
 
 #### Defined in
 
-[packages/datasource-toolkit/src/utils/schema.ts:4](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/utils/schema.ts#L4)
+[packages/datasource-toolkit/src/utils/schema.ts:4](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/utils/schema.ts#L4)
 
 ___
 
 ### getToManyRelation
 
-▸ `Static` **getToManyRelation**(`schema`, `relationName`): [`OneToManySchema`](../wiki/@forestadmin.datasource-toolkit#onetomanyschema) \| [`ManyToManySchema`](../wiki/@forestadmin.datasource-toolkit#manytomanyschema)
+▸ `Static` **getToManyRelation**(`schema`, `relationName`): [`OneToManySchema`](../wiki/@forestadmin.datasource-toolkit#onetomanyschema-1) \| [`ManyToManySchema`](../wiki/@forestadmin.datasource-toolkit#manytomanyschema-1)
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `schema` | [`CollectionSchema`](../wiki/@forestadmin.datasource-toolkit#collectionschema) |
+| `schema` | [`CollectionSchema`](../wiki/@forestadmin.datasource-toolkit#collectionschema-1) |
 | `relationName` | `string` |
 
 #### Returns
 
-[`OneToManySchema`](../wiki/@forestadmin.datasource-toolkit#onetomanyschema) \| [`ManyToManySchema`](../wiki/@forestadmin.datasource-toolkit#manytomanyschema)
+[`OneToManySchema`](../wiki/@forestadmin.datasource-toolkit#onetomanyschema-1) \| [`ManyToManySchema`](../wiki/@forestadmin.datasource-toolkit#manytomanyschema-1)
 
 #### Defined in
 
-[packages/datasource-toolkit/src/utils/schema.ts:23](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/utils/schema.ts#L23)
+[packages/datasource-toolkit/src/utils/schema.ts:23](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/utils/schema.ts#L23)
 
 ___
 
@@ -71,7 +71,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `schema` | [`CollectionSchema`](../wiki/@forestadmin.datasource-toolkit#collectionschema) |
+| `schema` | [`CollectionSchema`](../wiki/@forestadmin.datasource-toolkit#collectionschema-1) |
 | `name` | `string` |
 
 #### Returns
@@ -80,4 +80,4 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/utils/schema.ts:12](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/utils/schema.ts#L12)
+[packages/datasource-toolkit/src/utils/schema.ts:12](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/utils/schema.ts#L12)

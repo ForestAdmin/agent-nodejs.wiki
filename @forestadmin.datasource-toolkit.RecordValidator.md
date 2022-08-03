@@ -6,11 +6,11 @@
 
 ### Constructors
 
-- [constructor](../wiki/@forestadmin.datasource-toolkit.RecordValidator#constructor)
+- [constructor](../wiki/@forestadmin.datasource-toolkit.RecordValidator#constructor-1)
 
 ### Methods
 
-- [validate](../wiki/@forestadmin.datasource-toolkit.RecordValidator#validate)
+- [validate](../wiki/@forestadmin.datasource-toolkit.RecordValidator#validate-1)
 
 ## Constructors
 
@@ -29,7 +29,7 @@
 | Name | Type |
 | :------ | :------ |
 | `collection` | [`Collection`](../wiki/@forestadmin.datasource-toolkit.Collection) |
-| `recordData` | [`RecordData`](../wiki/@forestadmin.datasource-toolkit#recorddata) |
+| `recordData` | [`RecordData`](../wiki/@forestadmin.datasource-toolkit#recorddata-1) |
 
 #### Returns
 
@@ -37,4 +37,4 @@
 
 #### Defined in
 
-[packages/datasource-toolkit/src/validation/record.ts:7](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/validation/record.ts#L7)
+[packages/datasource-toolkit/src/validation/record.ts:7](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/validation/record.ts#L7)

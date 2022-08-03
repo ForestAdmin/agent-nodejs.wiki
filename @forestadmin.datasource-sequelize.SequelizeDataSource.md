@@ -12,34 +12,37 @@
 
 ### Constructors
 
-- [constructor](../wiki/@forestadmin.datasource-sequelize.SequelizeDataSource#constructor)
+- [constructor](../wiki/@forestadmin.datasource-sequelize.SequelizeDataSource#constructor-1)
 
 ### Properties
 
-- [\_collections](../wiki/@forestadmin.datasource-sequelize.SequelizeDataSource#_collections)
-- [sequelize](../wiki/@forestadmin.datasource-sequelize.SequelizeDataSource#sequelize)
+- [\_collections](../wiki/@forestadmin.datasource-sequelize.SequelizeDataSource#_collections-1)
+- [sequelize](../wiki/@forestadmin.datasource-sequelize.SequelizeDataSource#sequelize-1)
 
 ### Accessors
 
-- [collections](../wiki/@forestadmin.datasource-sequelize.SequelizeDataSource#collections)
+- [collections](../wiki/@forestadmin.datasource-sequelize.SequelizeDataSource#collections-1)
+- [schema](../wiki/@forestadmin.datasource-sequelize.SequelizeDataSource#schema-1)
 
 ### Methods
 
-- [addCollection](../wiki/@forestadmin.datasource-sequelize.SequelizeDataSource#addcollection)
-- [createCollections](../wiki/@forestadmin.datasource-sequelize.SequelizeDataSource#createcollections)
-- [getCollection](../wiki/@forestadmin.datasource-sequelize.SequelizeDataSource#getcollection)
+- [addCollection](../wiki/@forestadmin.datasource-sequelize.SequelizeDataSource#addcollection-1)
+- [createCollections](../wiki/@forestadmin.datasource-sequelize.SequelizeDataSource#createcollections-1)
+- [getCollection](../wiki/@forestadmin.datasource-sequelize.SequelizeDataSource#getcollection-1)
+- [renderChart](../wiki/@forestadmin.datasource-sequelize.SequelizeDataSource#renderchart-1)
 
 ## Constructors
 
 ### constructor
 
-• **new SequelizeDataSource**(`sequelize`)
+• **new SequelizeDataSource**(`sequelize`, `logger?`)
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
 | `sequelize` | `Sequelize` |
+| `logger?` | `Logger` |
 
 #### Overrides
 
@@ -47,7 +50,7 @@ BaseDataSource&lt;SequelizeCollection\&gt;.constructor
 
 #### Defined in
 
-[packages/datasource-sequelize/src/datasource.ts:10](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-sequelize/src/datasource.ts#L10)
+[packages/datasource-sequelize/src/datasource.ts:15](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-sequelize/src/datasource.ts#L15)
 
 ## Properties
 
@@ -65,7 +68,7 @@ BaseDataSource.\_collections
 
 #### Defined in
 
-packages/datasource-toolkit/dist/src/base-datasource.d.ts:3
+packages/datasource-toolkit/dist/src/base-datasource.d.ts:6
 
 ___
 
@@ -73,9 +76,14 @@ ___
 
 • `Protected` **sequelize**: `Sequelize` = `null`
 
+We can't directly use the Sequelize version we install in the package.json
+as the customer's version may be different.
+To ensure compatibility, we need to only import types from Sequelize,
+   and use the customer sequelize version to deal with the data manipulation.
+
 #### Defined in
 
-[packages/datasource-sequelize/src/datasource.ts:8](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-sequelize/src/datasource.ts#L8)
+[packages/datasource-sequelize/src/datasource.ts:13](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-sequelize/src/datasource.ts#L13)
 
 ## Accessors
 
@@ -93,7 +101,25 @@ BaseDataSource.collections
 
 #### Defined in
 
-packages/datasource-toolkit/dist/src/base-datasource.d.ts:6
+packages/datasource-toolkit/dist/src/base-datasource.d.ts:9
+
+___
+
+### schema
+
+• `get` **schema**(): `DataSourceSchema`
+
+#### Returns
+
+`DataSourceSchema`
+
+#### Inherited from
+
+BaseDataSource.schema
+
+#### Defined in
+
+packages/datasource-toolkit/dist/src/base-datasource.d.ts:10
 
 ## Methods
 
@@ -117,19 +143,20 @@ BaseDataSource.addCollection
 
 #### Defined in
 
-packages/datasource-toolkit/dist/src/base-datasource.d.ts:8
+packages/datasource-toolkit/dist/src/base-datasource.d.ts:12
 
 ___
 
 ### createCollections
 
-▸ `Protected` **createCollections**(`models`): `void`
+▸ `Protected` **createCollections**(`models`, `logger?`): `void`
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
 | `models` | `Object` |
+| `logger?` | `Logger` |
 
 #### Returns
 
@@ -137,7 +164,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-sequelize/src/datasource.ts:20](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-sequelize/src/datasource.ts#L20)
+[packages/datasource-sequelize/src/datasource.ts:25](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-sequelize/src/datasource.ts#L25)
 
 ___
 
@@ -161,4 +188,29 @@ BaseDataSource.getCollection
 
 #### Defined in
 
-packages/datasource-toolkit/dist/src/base-datasource.d.ts:7
+packages/datasource-toolkit/dist/src/base-datasource.d.ts:11
+
+___
+
+### renderChart
+
+▸ **renderChart**(`caller`, `name`): `Promise`<`unknown`\>
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `caller` | `Caller` |
+| `name` | `string` |
+
+#### Returns
+
+`Promise`<`unknown`\>
+
+#### Inherited from
+
+BaseDataSource.renderChart
+
+#### Defined in
+
+packages/datasource-toolkit/dist/src/base-datasource.d.ts:13

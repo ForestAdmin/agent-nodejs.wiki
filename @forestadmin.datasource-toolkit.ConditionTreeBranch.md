@@ -12,30 +12,30 @@
 
 ### Constructors
 
-- [constructor](../wiki/@forestadmin.datasource-toolkit.ConditionTreeBranch#constructor)
+- [constructor](../wiki/@forestadmin.datasource-toolkit.ConditionTreeBranch#constructor-1)
 
 ### Properties
 
-- [aggregator](../wiki/@forestadmin.datasource-toolkit.ConditionTreeBranch#aggregator)
-- [conditions](../wiki/@forestadmin.datasource-toolkit.ConditionTreeBranch#conditions)
+- [aggregator](../wiki/@forestadmin.datasource-toolkit.ConditionTreeBranch#aggregator-1)
+- [conditions](../wiki/@forestadmin.datasource-toolkit.ConditionTreeBranch#conditions-1)
 
 ### Accessors
 
-- [projection](../wiki/@forestadmin.datasource-toolkit.ConditionTreeBranch#projection)
+- [projection](../wiki/@forestadmin.datasource-toolkit.ConditionTreeBranch#projection-1)
 
 ### Methods
 
-- [apply](../wiki/@forestadmin.datasource-toolkit.ConditionTreeBranch#apply)
-- [everyLeaf](../wiki/@forestadmin.datasource-toolkit.ConditionTreeBranch#everyleaf)
-- [forEachLeaf](../wiki/@forestadmin.datasource-toolkit.ConditionTreeBranch#foreachleaf)
-- [inverse](../wiki/@forestadmin.datasource-toolkit.ConditionTreeBranch#inverse)
-- [match](../wiki/@forestadmin.datasource-toolkit.ConditionTreeBranch#match)
-- [nest](../wiki/@forestadmin.datasource-toolkit.ConditionTreeBranch#nest)
-- [replaceFields](../wiki/@forestadmin.datasource-toolkit.ConditionTreeBranch#replacefields)
-- [replaceLeafs](../wiki/@forestadmin.datasource-toolkit.ConditionTreeBranch#replaceleafs)
-- [replaceLeafsAsync](../wiki/@forestadmin.datasource-toolkit.ConditionTreeBranch#replaceleafsasync)
-- [someLeaf](../wiki/@forestadmin.datasource-toolkit.ConditionTreeBranch#someleaf)
-- [unnest](../wiki/@forestadmin.datasource-toolkit.ConditionTreeBranch#unnest)
+- [apply](../wiki/@forestadmin.datasource-toolkit.ConditionTreeBranch#apply-1)
+- [everyLeaf](../wiki/@forestadmin.datasource-toolkit.ConditionTreeBranch#everyleaf-1)
+- [forEachLeaf](../wiki/@forestadmin.datasource-toolkit.ConditionTreeBranch#foreachleaf-1)
+- [inverse](../wiki/@forestadmin.datasource-toolkit.ConditionTreeBranch#inverse-1)
+- [match](../wiki/@forestadmin.datasource-toolkit.ConditionTreeBranch#match-1)
+- [nest](../wiki/@forestadmin.datasource-toolkit.ConditionTreeBranch#nest-1)
+- [replaceFields](../wiki/@forestadmin.datasource-toolkit.ConditionTreeBranch#replacefields-1)
+- [replaceLeafs](../wiki/@forestadmin.datasource-toolkit.ConditionTreeBranch#replaceleafs-1)
+- [replaceLeafsAsync](../wiki/@forestadmin.datasource-toolkit.ConditionTreeBranch#replaceleafsasync-1)
+- [someLeaf](../wiki/@forestadmin.datasource-toolkit.ConditionTreeBranch#someleaf-1)
+- [unnest](../wiki/@forestadmin.datasource-toolkit.ConditionTreeBranch#unnest-1)
 
 ## Constructors
 
@@ -47,26 +47,26 @@
 
 | Name | Type |
 | :------ | :------ |
-| `aggregator` | [`Aggregator`](../wiki/@forestadmin.datasource-toolkit#aggregator) |
+| `aggregator` | [`Aggregator`](../wiki/@forestadmin.datasource-toolkit#aggregator-2) |
 | `conditions` | [`ConditionTree`](../wiki/@forestadmin.datasource-toolkit.ConditionTree)[] |
 
 #### Overrides
 
-[ConditionTree](../wiki/@forestadmin.datasource-toolkit.ConditionTree).[constructor](../wiki/@forestadmin.datasource-toolkit.ConditionTree#constructor)
+[ConditionTree](../wiki/@forestadmin.datasource-toolkit.ConditionTree).[constructor](../wiki/@forestadmin.datasource-toolkit.ConditionTree#constructor-1)
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/branch.ts:31](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/branch.ts#L31)
+[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/branch.ts:35](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/branch.ts#L35)
 
 ## Properties
 
 ### aggregator
 
-• **aggregator**: [`Aggregator`](../wiki/@forestadmin.datasource-toolkit#aggregator)
+• **aggregator**: [`Aggregator`](../wiki/@forestadmin.datasource-toolkit#aggregator-2)
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/branch.ts:21](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/branch.ts#L21)
+[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/branch.ts:25](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/branch.ts#L25)
 
 ___
 
@@ -76,7 +76,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/branch.ts:22](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/branch.ts#L22)
+[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/branch.ts:26](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/branch.ts#L26)
 
 ## Accessors
 
@@ -94,33 +94,33 @@ ConditionTree.projection
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/branch.ts:24](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/branch.ts#L24)
+[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/branch.ts:28](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/branch.ts#L28)
 
 ## Methods
 
 ### apply
 
-▸ **apply**(`records`, `collection`, `timezone`): [`RecordData`](../wiki/@forestadmin.datasource-toolkit#recorddata)[]
+▸ **apply**(`records`, `collection`, `timezone`): [`RecordData`](../wiki/@forestadmin.datasource-toolkit#recorddata-1)[]
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `records` | [`RecordData`](../wiki/@forestadmin.datasource-toolkit#recorddata)[] |
+| `records` | [`RecordData`](../wiki/@forestadmin.datasource-toolkit#recorddata-1)[] |
 | `collection` | [`Collection`](../wiki/@forestadmin.datasource-toolkit.Collection) |
 | `timezone` | `string` |
 
 #### Returns
 
-[`RecordData`](../wiki/@forestadmin.datasource-toolkit#recorddata)[]
+[`RecordData`](../wiki/@forestadmin.datasource-toolkit#recorddata-1)[]
 
 #### Inherited from
 
-[ConditionTree](../wiki/@forestadmin.datasource-toolkit.ConditionTree).[apply](../wiki/@forestadmin.datasource-toolkit.ConditionTree#apply)
+[ConditionTree](../wiki/@forestadmin.datasource-toolkit.ConditionTree).[apply](../wiki/@forestadmin.datasource-toolkit.ConditionTree#apply-1)
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/base.ts:28](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/base.ts#L28)
+[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/base.ts:32](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/base.ts#L32)
 
 ___
 
@@ -132,7 +132,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `handler` | [`LeafTester`](../wiki/@forestadmin.datasource-toolkit#leaftester) |
+| `handler` | [`LeafTester`](../wiki/@forestadmin.datasource-toolkit#leaftester-1) |
 
 #### Returns
 
@@ -140,11 +140,11 @@ ___
 
 #### Overrides
 
-[ConditionTree](../wiki/@forestadmin.datasource-toolkit.ConditionTree).[everyLeaf](../wiki/@forestadmin.datasource-toolkit.ConditionTree#everyleaf)
+[ConditionTree](../wiki/@forestadmin.datasource-toolkit.ConditionTree).[everyLeaf](../wiki/@forestadmin.datasource-toolkit.ConditionTree#everyleaf-1)
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/branch.ts:41](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/branch.ts#L41)
+[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/branch.ts:45](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/branch.ts#L45)
 
 ___
 
@@ -156,7 +156,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `handler` | [`LeafCallback`](../wiki/@forestadmin.datasource-toolkit#leafcallback) |
+| `handler` | [`LeafCallback`](../wiki/@forestadmin.datasource-toolkit#leafcallback-1) |
 
 #### Returns
 
@@ -164,11 +164,11 @@ ___
 
 #### Overrides
 
-[ConditionTree](../wiki/@forestadmin.datasource-toolkit.ConditionTree).[forEachLeaf](../wiki/@forestadmin.datasource-toolkit.ConditionTree#foreachleaf)
+[ConditionTree](../wiki/@forestadmin.datasource-toolkit.ConditionTree).[forEachLeaf](../wiki/@forestadmin.datasource-toolkit.ConditionTree#foreachleaf-1)
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/branch.ts:37](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/branch.ts#L37)
+[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/branch.ts:41](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/branch.ts#L41)
 
 ___
 
@@ -182,11 +182,11 @@ ___
 
 #### Overrides
 
-[ConditionTree](../wiki/@forestadmin.datasource-toolkit.ConditionTree).[inverse](../wiki/@forestadmin.datasource-toolkit.ConditionTree#inverse)
+[ConditionTree](../wiki/@forestadmin.datasource-toolkit.ConditionTree).[inverse](../wiki/@forestadmin.datasource-toolkit.ConditionTree#inverse-1)
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/branch.ts:49](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/branch.ts#L49)
+[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/branch.ts:53](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/branch.ts#L53)
 
 ___
 
@@ -198,7 +198,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `record` | [`RecordData`](../wiki/@forestadmin.datasource-toolkit#recorddata) |
+| `record` | [`RecordData`](../wiki/@forestadmin.datasource-toolkit#recorddata-1) |
 | `collection` | [`Collection`](../wiki/@forestadmin.datasource-toolkit.Collection) |
 | `timezone` | `string` |
 
@@ -208,11 +208,11 @@ ___
 
 #### Overrides
 
-[ConditionTree](../wiki/@forestadmin.datasource-toolkit.ConditionTree).[match](../wiki/@forestadmin.datasource-toolkit.ConditionTree#match)
+[ConditionTree](../wiki/@forestadmin.datasource-toolkit.ConditionTree).[match](../wiki/@forestadmin.datasource-toolkit.ConditionTree#match-1)
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/branch.ts:72](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/branch.ts#L72)
+[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/branch.ts:76](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/branch.ts#L76)
 
 ___
 
@@ -232,11 +232,11 @@ ___
 
 #### Inherited from
 
-[ConditionTree](../wiki/@forestadmin.datasource-toolkit.ConditionTree).[nest](../wiki/@forestadmin.datasource-toolkit.ConditionTree#nest)
+[ConditionTree](../wiki/@forestadmin.datasource-toolkit.ConditionTree).[nest](../wiki/@forestadmin.datasource-toolkit.ConditionTree#nest-1)
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/base.ts:32](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/base.ts#L32)
+[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/base.ts:36](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/base.ts#L36)
 
 ___
 
@@ -256,11 +256,11 @@ ___
 
 #### Inherited from
 
-[ConditionTree](../wiki/@forestadmin.datasource-toolkit.ConditionTree).[replaceFields](../wiki/@forestadmin.datasource-toolkit.ConditionTree#replacefields)
+[ConditionTree](../wiki/@forestadmin.datasource-toolkit.ConditionTree).[replaceFields](../wiki/@forestadmin.datasource-toolkit.ConditionTree#replacefields-1)
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/base.ts:55](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/base.ts#L55)
+[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/base.ts:59](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/base.ts#L59)
 
 ___
 
@@ -272,7 +272,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `handler` | [`LeafReplacer`](../wiki/@forestadmin.datasource-toolkit#leafreplacer) |
+| `handler` | [`LeafReplacer`](../wiki/@forestadmin.datasource-toolkit#leafreplacer-1) |
 | `bind?` | `unknown` |
 
 #### Returns
@@ -281,11 +281,11 @@ ___
 
 #### Overrides
 
-[ConditionTree](../wiki/@forestadmin.datasource-toolkit.ConditionTree).[replaceLeafs](../wiki/@forestadmin.datasource-toolkit.ConditionTree#replaceleafs)
+[ConditionTree](../wiki/@forestadmin.datasource-toolkit.ConditionTree).[replaceLeafs](../wiki/@forestadmin.datasource-toolkit.ConditionTree#replaceleafs-1)
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/branch.ts:58](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/branch.ts#L58)
+[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/branch.ts:62](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/branch.ts#L62)
 
 ___
 
@@ -297,7 +297,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `handler` | [`AsyncLeafReplacer`](../wiki/@forestadmin.datasource-toolkit#asyncleafreplacer) |
+| `handler` | [`AsyncLeafReplacer`](../wiki/@forestadmin.datasource-toolkit#asyncleafreplacer-1) |
 | `bind?` | `unknown` |
 
 #### Returns
@@ -306,11 +306,11 @@ ___
 
 #### Overrides
 
-[ConditionTree](../wiki/@forestadmin.datasource-toolkit.ConditionTree).[replaceLeafsAsync](../wiki/@forestadmin.datasource-toolkit.ConditionTree#replaceleafsasync)
+[ConditionTree](../wiki/@forestadmin.datasource-toolkit.ConditionTree).[replaceLeafsAsync](../wiki/@forestadmin.datasource-toolkit.ConditionTree#replaceleafsasync-1)
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/branch.ts:65](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/branch.ts#L65)
+[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/branch.ts:69](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/branch.ts#L69)
 
 ___
 
@@ -322,7 +322,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `handler` | [`LeafTester`](../wiki/@forestadmin.datasource-toolkit#leaftester) |
+| `handler` | [`LeafTester`](../wiki/@forestadmin.datasource-toolkit#leaftester-1) |
 
 #### Returns
 
@@ -330,11 +330,11 @@ ___
 
 #### Overrides
 
-[ConditionTree](../wiki/@forestadmin.datasource-toolkit.ConditionTree).[someLeaf](../wiki/@forestadmin.datasource-toolkit.ConditionTree#someleaf)
+[ConditionTree](../wiki/@forestadmin.datasource-toolkit.ConditionTree).[someLeaf](../wiki/@forestadmin.datasource-toolkit.ConditionTree#someleaf-1)
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/branch.ts:45](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/branch.ts#L45)
+[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/branch.ts:49](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/branch.ts#L49)
 
 ___
 
@@ -348,8 +348,8 @@ ___
 
 #### Inherited from
 
-[ConditionTree](../wiki/@forestadmin.datasource-toolkit.ConditionTree).[unnest](../wiki/@forestadmin.datasource-toolkit.ConditionTree#unnest)
+[ConditionTree](../wiki/@forestadmin.datasource-toolkit.ConditionTree).[unnest](../wiki/@forestadmin.datasource-toolkit.ConditionTree#unnest-1)
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/base.ts:38](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/base.ts#L38)
+[packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/base.ts:42](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/interfaces/query/condition-tree/nodes/base.ts#L42)

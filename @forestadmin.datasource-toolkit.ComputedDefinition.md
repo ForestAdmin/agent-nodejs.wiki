@@ -1,30 +1,36 @@
-# Interface: ComputedDefinition
+# Interface: ComputedDefinition<S, N\>
 
 [@forestadmin/datasource-toolkit](../wiki/@forestadmin.datasource-toolkit).ComputedDefinition
+
+## Type parameters
+
+| Name | Type |
+| :------ | :------ |
+| `S` | extends [`TSchema`](../wiki/@forestadmin.datasource-toolkit#tschema-1) = [`TSchema`](../wiki/@forestadmin.datasource-toolkit#tschema-1) |
+| `N` | extends [`TCollectionName`](../wiki/@forestadmin.datasource-toolkit#tcollectionname-1)<`S`\> = [`TCollectionName`](../wiki/@forestadmin.datasource-toolkit#tcollectionname-1)<`S`\> |
 
 ## Table of contents
 
 ### Properties
 
-- [columnType](../wiki/@forestadmin.datasource-toolkit.ComputedDefinition#columntype)
-- [defaultValue](../wiki/@forestadmin.datasource-toolkit.ComputedDefinition#defaultvalue)
-- [dependencies](../wiki/@forestadmin.datasource-toolkit.ComputedDefinition#dependencies)
-- [enumValues](../wiki/@forestadmin.datasource-toolkit.ComputedDefinition#enumvalues)
-- [isRequired](../wiki/@forestadmin.datasource-toolkit.ComputedDefinition#isrequired)
+- [columnType](../wiki/@forestadmin.datasource-toolkit.ComputedDefinition#columntype-1)
+- [defaultValue](../wiki/@forestadmin.datasource-toolkit.ComputedDefinition#defaultvalue-1)
+- [dependencies](../wiki/@forestadmin.datasource-toolkit.ComputedDefinition#dependencies-1)
+- [enumValues](../wiki/@forestadmin.datasource-toolkit.ComputedDefinition#enumvalues-1)
 
 ### Methods
 
-- [getValues](../wiki/@forestadmin.datasource-toolkit.ComputedDefinition#getvalues)
+- [getValues](../wiki/@forestadmin.datasource-toolkit.ComputedDefinition#getvalues-1)
 
 ## Properties
 
 ### columnType
 
-• `Readonly` **columnType**: [`ColumnType`](../wiki/@forestadmin.datasource-toolkit#columntype)
+• `Readonly` **columnType**: [`ColumnType`](../wiki/@forestadmin.datasource-toolkit#columntype-3)
 
 #### Defined in
 
-[packages/datasource-toolkit/src/decorators/computed/types.ts:6](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/decorators/computed/types.ts#L6)
+[packages/datasource-toolkit/src/decorators/computed/types.ts:9](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/decorators/computed/types.ts#L9)
 
 ___
 
@@ -34,17 +40,17 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/decorators/computed/types.ts:9](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/decorators/computed/types.ts#L9)
+[packages/datasource-toolkit/src/decorators/computed/types.ts:11](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/decorators/computed/types.ts#L11)
 
 ___
 
 ### dependencies
 
-• `Readonly` **dependencies**: `string`[]
+• `Readonly` **dependencies**: [`TFieldName`](../wiki/@forestadmin.datasource-toolkit#tfieldname-1)<`S`, `N`\>[]
 
 #### Defined in
 
-[packages/datasource-toolkit/src/decorators/computed/types.ts:7](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/decorators/computed/types.ts#L7)
+[packages/datasource-toolkit/src/decorators/computed/types.ts:10](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/decorators/computed/types.ts#L10)
 
 ___
 
@@ -54,17 +60,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/decorators/computed/types.ts:10](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/decorators/computed/types.ts#L10)
-
-___
-
-### isRequired
-
-• `Optional` `Readonly` **isRequired**: `boolean`
-
-#### Defined in
-
-[packages/datasource-toolkit/src/decorators/computed/types.ts:8](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/decorators/computed/types.ts#L8)
+[packages/datasource-toolkit/src/decorators/computed/types.ts:12](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/decorators/computed/types.ts#L12)
 
 ## Methods
 
@@ -76,8 +72,8 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `records` | [`RecordData`](../wiki/@forestadmin.datasource-toolkit#recorddata)[] |
-| `context` | `default` |
+| `records` | [`TRow`](../wiki/@forestadmin.datasource-toolkit#trow-1)<`S`, `N`\>[] |
+| `context` | [`CollectionCustomizationContext`](../wiki/@forestadmin.datasource-toolkit.CollectionCustomizationContext)<`S`, `N`\> |
 
 #### Returns
 
@@ -85,4 +81,4 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/decorators/computed/types.ts:12](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/decorators/computed/types.ts#L12)
+[packages/datasource-toolkit/src/decorators/computed/types.ts:14](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/decorators/computed/types.ts#L14)

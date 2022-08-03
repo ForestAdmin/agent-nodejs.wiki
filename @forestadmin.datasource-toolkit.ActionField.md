@@ -6,15 +6,15 @@
 
 ### Properties
 
-- [collectionName](../wiki/@forestadmin.datasource-toolkit.ActionField#collectionname)
-- [description](../wiki/@forestadmin.datasource-toolkit.ActionField#description)
-- [enumValues](../wiki/@forestadmin.datasource-toolkit.ActionField#enumvalues)
-- [isReadOnly](../wiki/@forestadmin.datasource-toolkit.ActionField#isreadonly)
-- [isRequired](../wiki/@forestadmin.datasource-toolkit.ActionField#isrequired)
-- [label](../wiki/@forestadmin.datasource-toolkit.ActionField#label)
-- [type](../wiki/@forestadmin.datasource-toolkit.ActionField#type)
-- [value](../wiki/@forestadmin.datasource-toolkit.ActionField#value)
-- [watchChanges](../wiki/@forestadmin.datasource-toolkit.ActionField#watchchanges)
+- [collectionName](../wiki/@forestadmin.datasource-toolkit.ActionField#collectionname-1)
+- [description](../wiki/@forestadmin.datasource-toolkit.ActionField#description-1)
+- [enumValues](../wiki/@forestadmin.datasource-toolkit.ActionField#enumvalues-1)
+- [isReadOnly](../wiki/@forestadmin.datasource-toolkit.ActionField#isreadonly-1)
+- [isRequired](../wiki/@forestadmin.datasource-toolkit.ActionField#isrequired-1)
+- [label](../wiki/@forestadmin.datasource-toolkit.ActionField#label-1)
+- [type](../wiki/@forestadmin.datasource-toolkit.ActionField#type-1)
+- [value](../wiki/@forestadmin.datasource-toolkit.ActionField#value-1)
+- [watchChanges](../wiki/@forestadmin.datasource-toolkit.ActionField#watchchanges-1)
 
 ## Properties
 
@@ -24,7 +24,7 @@
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/action.ts:21](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/interfaces/action.ts#L21)
+[packages/datasource-toolkit/src/interfaces/action.ts:21](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/interfaces/action.ts#L21)
 
 ___
 
@@ -34,7 +34,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/action.ts:15](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/interfaces/action.ts#L15)
+[packages/datasource-toolkit/src/interfaces/action.ts:15](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/interfaces/action.ts#L15)
 
 ___
 
@@ -44,7 +44,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/action.ts:20](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/interfaces/action.ts#L20)
+[packages/datasource-toolkit/src/interfaces/action.ts:20](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/interfaces/action.ts#L20)
 
 ___
 
@@ -54,7 +54,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/action.ts:17](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/interfaces/action.ts#L17)
+[packages/datasource-toolkit/src/interfaces/action.ts:17](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/interfaces/action.ts#L17)
 
 ___
 
@@ -64,7 +64,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/action.ts:16](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/interfaces/action.ts#L16)
+[packages/datasource-toolkit/src/interfaces/action.ts:16](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/interfaces/action.ts#L16)
 
 ___
 
@@ -74,17 +74,17 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/action.ts:14](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/interfaces/action.ts#L14)
+[packages/datasource-toolkit/src/interfaces/action.ts:14](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/interfaces/action.ts#L14)
 
 ___
 
 ### type
 
-• **type**: [`ActionFieldType`](../wiki/@forestadmin.datasource-toolkit#actionfieldtype)
+• **type**: [`ActionFieldType`](../wiki/@forestadmin.datasource-toolkit#actionfieldtype-1)
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/action.ts:13](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/interfaces/action.ts#L13)
+[packages/datasource-toolkit/src/interfaces/action.ts:13](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/interfaces/action.ts#L13)
 
 ___
 
@@ -94,7 +94,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/action.ts:18](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/interfaces/action.ts#L18)
+[packages/datasource-toolkit/src/interfaces/action.ts:18](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/interfaces/action.ts#L18)
 
 ___
 
@@ -104,4 +104,4 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/action.ts:19](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/interfaces/action.ts#L19)
+[packages/datasource-toolkit/src/interfaces/action.ts:19](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/interfaces/action.ts#L19)

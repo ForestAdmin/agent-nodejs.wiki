@@ -6,11 +6,11 @@
 
 ### Constructors
 
-- [constructor](../wiki/@forestadmin.datasource-toolkit.SortValidator#constructor)
+- [constructor](../wiki/@forestadmin.datasource-toolkit.SortValidator#constructor-1)
 
 ### Methods
 
-- [validate](../wiki/@forestadmin.datasource-toolkit.SortValidator#validate)
+- [validate](../wiki/@forestadmin.datasource-toolkit.SortValidator#validate-1)
 
 ## Constructors
 
@@ -29,7 +29,7 @@
 | Name | Type |
 | :------ | :------ |
 | `collection` | [`Collection`](../wiki/@forestadmin.datasource-toolkit.Collection) |
-| `sort` | [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause)[] |
+| `sort` | [`PlainSortClause`](../wiki/@forestadmin.datasource-toolkit#plainsortclause-1)<[`TSchema`](../wiki/@forestadmin.datasource-toolkit#tschema-1), `string`\>[] |
 
 #### Returns
 
@@ -37,4 +37,4 @@
 
 #### Defined in
 
-[packages/datasource-toolkit/src/validation/sort.ts:7](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/validation/sort.ts#L7)
+[packages/datasource-toolkit/src/validation/sort.ts:7](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/validation/sort.ts#L7)

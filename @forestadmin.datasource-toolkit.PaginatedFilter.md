@@ -12,26 +12,25 @@
 
 ### Constructors
 
-- [constructor](../wiki/@forestadmin.datasource-toolkit.PaginatedFilter#constructor)
+- [constructor](../wiki/@forestadmin.datasource-toolkit.PaginatedFilter#constructor-1)
 
 ### Properties
 
-- [conditionTree](../wiki/@forestadmin.datasource-toolkit.PaginatedFilter#conditiontree)
-- [page](../wiki/@forestadmin.datasource-toolkit.PaginatedFilter#page)
-- [search](../wiki/@forestadmin.datasource-toolkit.PaginatedFilter#search)
-- [searchExtended](../wiki/@forestadmin.datasource-toolkit.PaginatedFilter#searchextended)
-- [segment](../wiki/@forestadmin.datasource-toolkit.PaginatedFilter#segment)
-- [sort](../wiki/@forestadmin.datasource-toolkit.PaginatedFilter#sort)
-- [timezone](../wiki/@forestadmin.datasource-toolkit.PaginatedFilter#timezone)
+- [conditionTree](../wiki/@forestadmin.datasource-toolkit.PaginatedFilter#conditiontree-1)
+- [page](../wiki/@forestadmin.datasource-toolkit.PaginatedFilter#page-1)
+- [search](../wiki/@forestadmin.datasource-toolkit.PaginatedFilter#search-1)
+- [searchExtended](../wiki/@forestadmin.datasource-toolkit.PaginatedFilter#searchextended-1)
+- [segment](../wiki/@forestadmin.datasource-toolkit.PaginatedFilter#segment-1)
+- [sort](../wiki/@forestadmin.datasource-toolkit.PaginatedFilter#sort-1)
 
 ### Accessors
 
-- [isNestable](../wiki/@forestadmin.datasource-toolkit.PaginatedFilter#isnestable)
+- [isNestable](../wiki/@forestadmin.datasource-toolkit.PaginatedFilter#isnestable-1)
 
 ### Methods
 
-- [nest](../wiki/@forestadmin.datasource-toolkit.PaginatedFilter#nest)
-- [override](../wiki/@forestadmin.datasource-toolkit.PaginatedFilter#override)
+- [nest](../wiki/@forestadmin.datasource-toolkit.PaginatedFilter#nest-1)
+- [override](../wiki/@forestadmin.datasource-toolkit.PaginatedFilter#override-1)
 
 ## Constructors
 
@@ -43,15 +42,15 @@
 
 | Name | Type |
 | :------ | :------ |
-| `parts` | [`PaginatedFilterComponents`](../wiki/@forestadmin.datasource-toolkit#paginatedfiltercomponents) |
+| `parts` | [`PaginatedFilterComponents`](../wiki/@forestadmin.datasource-toolkit#paginatedfiltercomponents-1) |
 
 #### Overrides
 
-[Filter](../wiki/@forestadmin.datasource-toolkit.Filter).[constructor](../wiki/@forestadmin.datasource-toolkit.Filter#constructor)
+[Filter](../wiki/@forestadmin.datasource-toolkit.Filter).[constructor](../wiki/@forestadmin.datasource-toolkit.Filter#constructor-1)
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/filter/paginated.ts:19](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/interfaces/query/filter/paginated.ts#L19)
+[packages/datasource-toolkit/src/interfaces/query/filter/paginated.ts:23](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/interfaces/query/filter/paginated.ts#L23)
 
 ## Properties
 
@@ -61,11 +60,11 @@
 
 #### Inherited from
 
-[Filter](../wiki/@forestadmin.datasource-toolkit.Filter).[conditionTree](../wiki/@forestadmin.datasource-toolkit.Filter#conditiontree)
+[Filter](../wiki/@forestadmin.datasource-toolkit.Filter).[conditionTree](../wiki/@forestadmin.datasource-toolkit.Filter#conditiontree-1)
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts:20](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts#L20)
+[packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts:22](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts#L22)
 
 ___
 
@@ -75,7 +74,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/filter/paginated.ts:17](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/interfaces/query/filter/paginated.ts#L17)
+[packages/datasource-toolkit/src/interfaces/query/filter/paginated.ts:21](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/interfaces/query/filter/paginated.ts#L21)
 
 ___
 
@@ -85,11 +84,11 @@ ___
 
 #### Inherited from
 
-[Filter](../wiki/@forestadmin.datasource-toolkit.Filter).[search](../wiki/@forestadmin.datasource-toolkit.Filter#search)
+[Filter](../wiki/@forestadmin.datasource-toolkit.Filter).[search](../wiki/@forestadmin.datasource-toolkit.Filter#search-1)
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts:21](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts#L21)
+[packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts:23](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts#L23)
 
 ___
 
@@ -99,11 +98,11 @@ ___
 
 #### Inherited from
 
-[Filter](../wiki/@forestadmin.datasource-toolkit.Filter).[searchExtended](../wiki/@forestadmin.datasource-toolkit.Filter#searchextended)
+[Filter](../wiki/@forestadmin.datasource-toolkit.Filter).[searchExtended](../wiki/@forestadmin.datasource-toolkit.Filter#searchextended-1)
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts:22](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts#L22)
+[packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts:24](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts#L24)
 
 ___
 
@@ -113,11 +112,11 @@ ___
 
 #### Inherited from
 
-[Filter](../wiki/@forestadmin.datasource-toolkit.Filter).[segment](../wiki/@forestadmin.datasource-toolkit.Filter#segment)
+[Filter](../wiki/@forestadmin.datasource-toolkit.Filter).[segment](../wiki/@forestadmin.datasource-toolkit.Filter#segment-1)
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts:23](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts#L23)
+[packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts:25](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts#L25)
 
 ___
 
@@ -127,21 +126,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/filter/paginated.ts:16](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/interfaces/query/filter/paginated.ts#L16)
-
-___
-
-### timezone
-
-• `Optional` **timezone**: `string`
-
-#### Inherited from
-
-[Filter](../wiki/@forestadmin.datasource-toolkit.Filter).[timezone](../wiki/@forestadmin.datasource-toolkit.Filter#timezone)
-
-#### Defined in
-
-[packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts:24](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts#L24)
+[packages/datasource-toolkit/src/interfaces/query/filter/paginated.ts:20](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/interfaces/query/filter/paginated.ts#L20)
 
 ## Accessors
 
@@ -159,7 +144,7 @@ Filter.isNestable
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts:26](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts#L26)
+[packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts:27](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/interfaces/query/filter/unpaginated.ts#L27)
 
 ## Methods
 
@@ -179,11 +164,11 @@ Filter.isNestable
 
 #### Overrides
 
-[Filter](../wiki/@forestadmin.datasource-toolkit.Filter).[nest](../wiki/@forestadmin.datasource-toolkit.Filter#nest)
+[Filter](../wiki/@forestadmin.datasource-toolkit.Filter).[nest](../wiki/@forestadmin.datasource-toolkit.Filter#nest-1)
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/filter/paginated.ts:29](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/interfaces/query/filter/paginated.ts#L29)
+[packages/datasource-toolkit/src/interfaces/query/filter/paginated.ts:33](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/interfaces/query/filter/paginated.ts#L33)
 
 ___
 
@@ -195,7 +180,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `fields` | [`PaginatedFilterComponents`](../wiki/@forestadmin.datasource-toolkit#paginatedfiltercomponents) |
+| `fields` | [`PaginatedFilterComponents`](../wiki/@forestadmin.datasource-toolkit#paginatedfiltercomponents-1) |
 
 #### Returns
 
@@ -203,8 +188,8 @@ ___
 
 #### Overrides
 
-[Filter](../wiki/@forestadmin.datasource-toolkit.Filter).[override](../wiki/@forestadmin.datasource-toolkit.Filter#override)
+[Filter](../wiki/@forestadmin.datasource-toolkit.Filter).[override](../wiki/@forestadmin.datasource-toolkit.Filter#override-1)
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/filter/paginated.ts:25](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/interfaces/query/filter/paginated.ts#L25)
+[packages/datasource-toolkit/src/interfaces/query/filter/paginated.ts:29](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/interfaces/query/filter/paginated.ts#L29)

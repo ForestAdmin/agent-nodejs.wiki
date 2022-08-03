@@ -2,19 +2,18 @@
 
 ## Table of contents
 
-### Enumerations
-
-- [LoggerLevel](../wiki/@forestadmin.agent.LoggerLevel)
-
 ### Classes
 
+- [Agent](../wiki/@forestadmin.agent.Agent)
 - [Collection](../wiki/@forestadmin.agent.Collection)
-- [default](../wiki/@forestadmin.agent.default)
 
 ### Type aliases
 
-- [AgentOptions](../wiki/@forestadmin.agent#agentoptions)
-- [Logger](../wiki/@forestadmin.agent#logger)
+- [AgentOptions](../wiki/@forestadmin.agent#agentoptions-1)
+
+### Functions
+
+- [createAgent](../wiki/@forestadmin.agent#createagent-1)
 
 ## Type aliases
 
@@ -34,38 +33,40 @@ Options to configure behavior of an agent's forestadmin driver
 | `envSecret` | `string` |
 | `forestServerUrl?` | `string` |
 | `isProduction` | `boolean` |
-| `logger?` | [`Logger`](../wiki/@forestadmin.agent#logger) |
+| `logger?` | `Logger` |
+| `loggerLevel?` | `LoggerLevel` |
 | `permissionsCacheDurationInSeconds?` | `number` |
 | `prefix?` | `string` |
 | `schemaPath?` | `string` |
+| `typingsMaxDepth?` | `number` |
+| `typingsPath?` | `string` |
 
 #### Defined in
 
-[packages/agent/src/types.ts:12](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/agent/src/types.ts#L12)
+[packages/agent/src/types.ts:4](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/agent/src/types.ts#L4)
 
-___
+## Functions
 
-### Logger
+### createAgent
 
-Ƭ **Logger**: (`level`: [`LoggerLevel`](../wiki/@forestadmin.agent.LoggerLevel), `message`: `unknown`) => `void`
+▸ **createAgent**<`S`\>(`options`): [`Agent`](../wiki/@forestadmin.agent.Agent)<`S`\>
 
-#### Type declaration
-
-▸ (`level`, `message`): `void`
-
-Logger
-
-##### Parameters
+#### Type parameters
 
 | Name | Type |
 | :------ | :------ |
-| `level` | [`LoggerLevel`](../wiki/@forestadmin.agent.LoggerLevel) |
-| `message` | `unknown` |
+| `S` | extends `TSchema` = `TSchema` |
 
-##### Returns
+#### Parameters
 
-`void`
+| Name | Type |
+| :------ | :------ |
+| `options` | [`AgentOptions`](../wiki/@forestadmin.agent#agentoptions-1) |
+
+#### Returns
+
+[`Agent`](../wiki/@forestadmin.agent.Agent)<`S`\>
 
 #### Defined in
 
-[packages/agent/src/types.ts:9](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/agent/src/types.ts#L9)
+[packages/agent/src/index.ts:10](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/agent/src/index.ts#L10)

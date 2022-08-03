@@ -6,16 +6,16 @@
 
 ### Constructors
 
-- [constructor](../wiki/@forestadmin.datasource-toolkit.Page#constructor)
+- [constructor](../wiki/@forestadmin.datasource-toolkit.Page#constructor-1)
 
 ### Properties
 
-- [limit](../wiki/@forestadmin.datasource-toolkit.Page#limit)
-- [skip](../wiki/@forestadmin.datasource-toolkit.Page#skip)
+- [limit](../wiki/@forestadmin.datasource-toolkit.Page#limit-1)
+- [skip](../wiki/@forestadmin.datasource-toolkit.Page#skip-1)
 
 ### Methods
 
-- [apply](../wiki/@forestadmin.datasource-toolkit.Page#apply)
+- [apply](../wiki/@forestadmin.datasource-toolkit.Page#apply-1)
 
 ## Constructors
 
@@ -32,7 +32,7 @@
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/page.ts:9](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/interfaces/query/page.ts#L9)
+[packages/datasource-toolkit/src/interfaces/query/page.ts:9](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/interfaces/query/page.ts#L9)
 
 ## Properties
 
@@ -42,7 +42,7 @@
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/page.ts:7](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/interfaces/query/page.ts#L7)
+[packages/datasource-toolkit/src/interfaces/query/page.ts:7](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/interfaces/query/page.ts#L7)
 
 ___
 
@@ -52,24 +52,24 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/page.ts:6](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/interfaces/query/page.ts#L6)
+[packages/datasource-toolkit/src/interfaces/query/page.ts:6](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/interfaces/query/page.ts#L6)
 
 ## Methods
 
 ### apply
 
-▸ **apply**(`records`): [`RecordData`](../wiki/@forestadmin.datasource-toolkit#recorddata)[]
+▸ **apply**(`records`): [`RecordData`](../wiki/@forestadmin.datasource-toolkit#recorddata-1)[]
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `records` | [`RecordData`](../wiki/@forestadmin.datasource-toolkit#recorddata)[] |
+| `records` | [`RecordData`](../wiki/@forestadmin.datasource-toolkit#recorddata-1)[] |
 
 #### Returns
 
-[`RecordData`](../wiki/@forestadmin.datasource-toolkit#recorddata)[]
+[`RecordData`](../wiki/@forestadmin.datasource-toolkit#recorddata-1)[]
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/page.ts:14](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/interfaces/query/page.ts#L14)
+[packages/datasource-toolkit/src/interfaces/query/page.ts:14](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/interfaces/query/page.ts#L14)

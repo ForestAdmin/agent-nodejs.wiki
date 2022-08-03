@@ -14,32 +14,32 @@ Decorator injects computed fields
 
 ### Constructors
 
-- [constructor](../wiki/@forestadmin.datasource-toolkit.ComputedCollectionDecorator#constructor)
+- [constructor](../wiki/@forestadmin.datasource-toolkit.ComputedCollectionDecorator#constructor-1)
 
 ### Properties
 
-- [childCollection](../wiki/@forestadmin.datasource-toolkit.ComputedCollectionDecorator#childcollection)
-- [computeds](../wiki/@forestadmin.datasource-toolkit.ComputedCollectionDecorator#computeds)
-- [dataSource](../wiki/@forestadmin.datasource-toolkit.ComputedCollectionDecorator#datasource)
+- [childCollection](../wiki/@forestadmin.datasource-toolkit.ComputedCollectionDecorator#childcollection-1)
+- [computeds](../wiki/@forestadmin.datasource-toolkit.ComputedCollectionDecorator#computeds-1)
+- [dataSource](../wiki/@forestadmin.datasource-toolkit.ComputedCollectionDecorator#datasource-1)
 
 ### Accessors
 
-- [name](../wiki/@forestadmin.datasource-toolkit.ComputedCollectionDecorator#name)
-- [schema](../wiki/@forestadmin.datasource-toolkit.ComputedCollectionDecorator#schema)
+- [name](../wiki/@forestadmin.datasource-toolkit.ComputedCollectionDecorator#name-1)
+- [schema](../wiki/@forestadmin.datasource-toolkit.ComputedCollectionDecorator#schema-1)
 
 ### Methods
 
-- [aggregate](../wiki/@forestadmin.datasource-toolkit.ComputedCollectionDecorator#aggregate)
-- [create](../wiki/@forestadmin.datasource-toolkit.ComputedCollectionDecorator#create)
-- [delete](../wiki/@forestadmin.datasource-toolkit.ComputedCollectionDecorator#delete)
-- [execute](../wiki/@forestadmin.datasource-toolkit.ComputedCollectionDecorator#execute)
-- [getForm](../wiki/@forestadmin.datasource-toolkit.ComputedCollectionDecorator#getform)
-- [list](../wiki/@forestadmin.datasource-toolkit.ComputedCollectionDecorator#list)
-- [markSchemaAsDirty](../wiki/@forestadmin.datasource-toolkit.ComputedCollectionDecorator#markschemaasdirty)
-- [refineFilter](../wiki/@forestadmin.datasource-toolkit.ComputedCollectionDecorator#refinefilter)
-- [refineSchema](../wiki/@forestadmin.datasource-toolkit.ComputedCollectionDecorator#refineschema)
-- [registerComputed](../wiki/@forestadmin.datasource-toolkit.ComputedCollectionDecorator#registercomputed)
-- [update](../wiki/@forestadmin.datasource-toolkit.ComputedCollectionDecorator#update)
+- [aggregate](../wiki/@forestadmin.datasource-toolkit.ComputedCollectionDecorator#aggregate-1)
+- [create](../wiki/@forestadmin.datasource-toolkit.ComputedCollectionDecorator#create-1)
+- [delete](../wiki/@forestadmin.datasource-toolkit.ComputedCollectionDecorator#delete-1)
+- [execute](../wiki/@forestadmin.datasource-toolkit.ComputedCollectionDecorator#execute-1)
+- [getForm](../wiki/@forestadmin.datasource-toolkit.ComputedCollectionDecorator#getform-1)
+- [list](../wiki/@forestadmin.datasource-toolkit.ComputedCollectionDecorator#list-1)
+- [markSchemaAsDirty](../wiki/@forestadmin.datasource-toolkit.ComputedCollectionDecorator#markschemaasdirty-1)
+- [refineFilter](../wiki/@forestadmin.datasource-toolkit.ComputedCollectionDecorator#refinefilter-1)
+- [refineSchema](../wiki/@forestadmin.datasource-toolkit.ComputedCollectionDecorator#refineschema-1)
+- [registerComputed](../wiki/@forestadmin.datasource-toolkit.ComputedCollectionDecorator#registercomputed-1)
+- [update](../wiki/@forestadmin.datasource-toolkit.ComputedCollectionDecorator#update-1)
 
 ## Constructors
 
@@ -60,7 +60,7 @@ CollectionDecorator.constructor
 
 #### Defined in
 
-[packages/datasource-toolkit/src/decorators/collection-decorator.ts:32](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/decorators/collection-decorator.ts#L32)
+[packages/datasource-toolkit/src/decorators/collection-decorator.ts:33](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/decorators/collection-decorator.ts#L33)
 
 ## Properties
 
@@ -74,17 +74,17 @@ CollectionDecorator.childCollection
 
 #### Defined in
 
-[packages/datasource-toolkit/src/decorators/collection-decorator.ts:12](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/decorators/collection-decorator.ts#L12)
+[packages/datasource-toolkit/src/decorators/collection-decorator.ts:13](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/decorators/collection-decorator.ts#L13)
 
 ___
 
 ### computeds
 
-• `Protected` **computeds**: `Record`<`string`, [`ComputedDefinition`](../wiki/@forestadmin.datasource-toolkit.ComputedDefinition)\> = `{}`
+• `Protected` **computeds**: `Record`<`string`, [`ComputedDefinition`](../wiki/@forestadmin.datasource-toolkit.ComputedDefinition)<[`TSchema`](../wiki/@forestadmin.datasource-toolkit#tschema-1), `string`\>\> = `{}`
 
 #### Defined in
 
-[packages/datasource-toolkit/src/decorators/computed/collection.ts:18](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/decorators/computed/collection.ts#L18)
+[packages/datasource-toolkit/src/decorators/computed/collection.ts:19](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/decorators/computed/collection.ts#L19)
 
 ___
 
@@ -98,7 +98,7 @@ CollectionDecorator.dataSource
 
 #### Defined in
 
-[packages/datasource-toolkit/src/decorators/computed/collection.ts:17](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/decorators/computed/collection.ts#L17)
+[packages/datasource-toolkit/src/decorators/computed/collection.ts:18](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/decorators/computed/collection.ts#L18)
 
 ## Accessors
 
@@ -116,17 +116,17 @@ CollectionDecorator.name
 
 #### Defined in
 
-[packages/datasource-toolkit/src/decorators/collection-decorator.ts:28](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/decorators/collection-decorator.ts#L28)
+[packages/datasource-toolkit/src/decorators/collection-decorator.ts:29](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/decorators/collection-decorator.ts#L29)
 
 ___
 
 ### schema
 
-• `get` **schema**(): [`CollectionSchema`](../wiki/@forestadmin.datasource-toolkit#collectionschema)
+• `get` **schema**(): [`CollectionSchema`](../wiki/@forestadmin.datasource-toolkit#collectionschema-1)
 
 #### Returns
 
-[`CollectionSchema`](../wiki/@forestadmin.datasource-toolkit#collectionschema)
+[`CollectionSchema`](../wiki/@forestadmin.datasource-toolkit#collectionschema-1)
 
 #### Inherited from
 
@@ -134,25 +134,26 @@ CollectionDecorator.schema
 
 #### Defined in
 
-[packages/datasource-toolkit/src/decorators/collection-decorator.ts:17](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/decorators/collection-decorator.ts#L17)
+[packages/datasource-toolkit/src/decorators/collection-decorator.ts:18](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/decorators/collection-decorator.ts#L18)
 
 ## Methods
 
 ### aggregate
 
-▸ **aggregate**(`filter`, `aggregation`, `limit?`): `Promise`<[`AggregateResult`](../wiki/@forestadmin.datasource-toolkit#aggregateresult)[]\>
+▸ **aggregate**(`caller`, `filter`, `aggregation`, `limit?`): `Promise`<[`AggregateResult`](../wiki/@forestadmin.datasource-toolkit#aggregateresult-1)<[`TSchema`](../wiki/@forestadmin.datasource-toolkit#tschema-1), `string`\>[]\>
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
+| `caller` | [`Caller`](../wiki/@forestadmin.datasource-toolkit#caller-1) |
 | `filter` | [`Filter`](../wiki/@forestadmin.datasource-toolkit.Filter) |
 | `aggregation` | [`Aggregation`](../wiki/@forestadmin.datasource-toolkit.Aggregation) |
 | `limit?` | `number` |
 
 #### Returns
 
-`Promise`<[`AggregateResult`](../wiki/@forestadmin.datasource-toolkit#aggregateresult)[]\>
+`Promise`<[`AggregateResult`](../wiki/@forestadmin.datasource-toolkit#aggregateresult-1)<[`TSchema`](../wiki/@forestadmin.datasource-toolkit#tschema-1), `string`\>[]\>
 
 #### Overrides
 
@@ -160,23 +161,24 @@ CollectionDecorator.aggregate
 
 #### Defined in
 
-[packages/datasource-toolkit/src/decorators/computed/collection.ts:49](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/decorators/computed/collection.ts#L49)
+[packages/datasource-toolkit/src/decorators/computed/collection.ts:58](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/decorators/computed/collection.ts#L58)
 
 ___
 
 ### create
 
-▸ **create**(`data`): `Promise`<[`RecordData`](../wiki/@forestadmin.datasource-toolkit#recorddata)[]\>
+▸ **create**(`caller`, `data`): `Promise`<[`RecordData`](../wiki/@forestadmin.datasource-toolkit#recorddata-1)[]\>
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `data` | [`RecordData`](../wiki/@forestadmin.datasource-toolkit#recorddata)[] |
+| `caller` | [`Caller`](../wiki/@forestadmin.datasource-toolkit#caller-1) |
+| `data` | [`RecordData`](../wiki/@forestadmin.datasource-toolkit#recorddata-1)[] |
 
 #### Returns
 
-`Promise`<[`RecordData`](../wiki/@forestadmin.datasource-toolkit#recorddata)[]\>
+`Promise`<[`RecordData`](../wiki/@forestadmin.datasource-toolkit#recorddata-1)[]\>
 
 #### Inherited from
 
@@ -184,18 +186,19 @@ CollectionDecorator.create
 
 #### Defined in
 
-[packages/datasource-toolkit/src/decorators/collection-decorator.ts:49](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/decorators/collection-decorator.ts#L49)
+[packages/datasource-toolkit/src/decorators/collection-decorator.ts:60](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/decorators/collection-decorator.ts#L60)
 
 ___
 
 ### delete
 
-▸ **delete**(`filter`): `Promise`<`void`\>
+▸ **delete**(`caller`, `filter`): `Promise`<`void`\>
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
+| `caller` | [`Caller`](../wiki/@forestadmin.datasource-toolkit#caller-1) |
 | `filter` | [`Filter`](../wiki/@forestadmin.datasource-toolkit.Filter) |
 
 #### Returns
@@ -208,25 +211,26 @@ CollectionDecorator.delete
 
 #### Defined in
 
-[packages/datasource-toolkit/src/decorators/collection-decorator.ts:65](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/decorators/collection-decorator.ts#L65)
+[packages/datasource-toolkit/src/decorators/collection-decorator.ts:80](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/decorators/collection-decorator.ts#L80)
 
 ___
 
 ### execute
 
-▸ **execute**(`name`, `data`, `filter?`): `Promise`<[`ActionResult`](../wiki/@forestadmin.datasource-toolkit#actionresult)\>
+▸ **execute**(`caller`, `name`, `data`, `filter?`): `Promise`<[`ActionResult`](../wiki/@forestadmin.datasource-toolkit#actionresult-1)\>
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
+| `caller` | [`Caller`](../wiki/@forestadmin.datasource-toolkit#caller-1) |
 | `name` | `string` |
-| `data` | [`RecordData`](../wiki/@forestadmin.datasource-toolkit#recorddata) |
+| `data` | [`RecordData`](../wiki/@forestadmin.datasource-toolkit#recorddata-1) |
 | `filter?` | [`Filter`](../wiki/@forestadmin.datasource-toolkit.Filter) |
 
 #### Returns
 
-`Promise`<[`ActionResult`](../wiki/@forestadmin.datasource-toolkit#actionresult)\>
+`Promise`<[`ActionResult`](../wiki/@forestadmin.datasource-toolkit#actionresult-1)\>
 
 #### Inherited from
 
@@ -234,20 +238,21 @@ CollectionDecorator.execute
 
 #### Defined in
 
-[packages/datasource-toolkit/src/decorators/collection-decorator.ts:37](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/decorators/collection-decorator.ts#L37)
+[packages/datasource-toolkit/src/decorators/collection-decorator.ts:38](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/decorators/collection-decorator.ts#L38)
 
 ___
 
 ### getForm
 
-▸ **getForm**(`name`, `data?`, `filter?`): `Promise`<[`ActionField`](../wiki/@forestadmin.datasource-toolkit.ActionField)[]\>
+▸ **getForm**(`caller`, `name`, `data?`, `filter?`): `Promise`<[`ActionField`](../wiki/@forestadmin.datasource-toolkit.ActionField)[]\>
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
+| `caller` | [`Caller`](../wiki/@forestadmin.datasource-toolkit#caller-1) |
 | `name` | `string` |
-| `data?` | [`RecordData`](../wiki/@forestadmin.datasource-toolkit#recorddata) |
+| `data?` | [`RecordData`](../wiki/@forestadmin.datasource-toolkit#recorddata-1) |
 | `filter?` | [`Filter`](../wiki/@forestadmin.datasource-toolkit.Filter) |
 
 #### Returns
@@ -260,24 +265,25 @@ CollectionDecorator.getForm
 
 #### Defined in
 
-[packages/datasource-toolkit/src/decorators/collection-decorator.ts:43](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/decorators/collection-decorator.ts#L43)
+[packages/datasource-toolkit/src/decorators/collection-decorator.ts:49](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/decorators/collection-decorator.ts#L49)
 
 ___
 
 ### list
 
-▸ **list**(`filter`, `projection`): `Promise`<[`RecordData`](../wiki/@forestadmin.datasource-toolkit#recorddata)[]\>
+▸ **list**(`caller`, `filter`, `projection`): `Promise`<[`RecordData`](../wiki/@forestadmin.datasource-toolkit#recorddata-1)[]\>
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
+| `caller` | [`Caller`](../wiki/@forestadmin.datasource-toolkit#caller-1) |
 | `filter` | [`PaginatedFilter`](../wiki/@forestadmin.datasource-toolkit.PaginatedFilter) |
 | `projection` | [`Projection`](../wiki/@forestadmin.datasource-toolkit.Projection) |
 
 #### Returns
 
-`Promise`<[`RecordData`](../wiki/@forestadmin.datasource-toolkit#recorddata)[]\>
+`Promise`<[`RecordData`](../wiki/@forestadmin.datasource-toolkit#recorddata-1)[]\>
 
 #### Overrides
 
@@ -285,7 +291,7 @@ CollectionDecorator.list
 
 #### Defined in
 
-[packages/datasource-toolkit/src/decorators/computed/collection.ts:41](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/decorators/computed/collection.ts#L41)
+[packages/datasource-toolkit/src/decorators/computed/collection.ts:46](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/decorators/computed/collection.ts#L46)
 
 ___
 
@@ -303,18 +309,19 @@ CollectionDecorator.markSchemaAsDirty
 
 #### Defined in
 
-[packages/datasource-toolkit/src/decorators/collection-decorator.ts:81](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/decorators/collection-decorator.ts#L81)
+[packages/datasource-toolkit/src/decorators/collection-decorator.ts:97](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/decorators/collection-decorator.ts#L97)
 
 ___
 
 ### refineFilter
 
-▸ `Protected` **refineFilter**(`filter?`): `Promise`<[`PaginatedFilter`](../wiki/@forestadmin.datasource-toolkit.PaginatedFilter)\>
+▸ `Protected` **refineFilter**(`caller`, `filter?`): `Promise`<[`PaginatedFilter`](../wiki/@forestadmin.datasource-toolkit.PaginatedFilter)\>
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
+| `caller` | [`Caller`](../wiki/@forestadmin.datasource-toolkit#caller-1) |
 | `filter?` | [`PaginatedFilter`](../wiki/@forestadmin.datasource-toolkit.PaginatedFilter) |
 
 #### Returns
@@ -327,23 +334,23 @@ CollectionDecorator.refineFilter
 
 #### Defined in
 
-[packages/datasource-toolkit/src/decorators/collection-decorator.ts:85](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/decorators/collection-decorator.ts#L85)
+[packages/datasource-toolkit/src/decorators/collection-decorator.ts:101](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/decorators/collection-decorator.ts#L101)
 
 ___
 
 ### refineSchema
 
-▸ `Protected` **refineSchema**(`childSchema`): [`CollectionSchema`](../wiki/@forestadmin.datasource-toolkit#collectionschema)
+▸ `Protected` **refineSchema**(`childSchema`): [`CollectionSchema`](../wiki/@forestadmin.datasource-toolkit#collectionschema-1)
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `childSchema` | [`CollectionSchema`](../wiki/@forestadmin.datasource-toolkit#collectionschema) |
+| `childSchema` | [`CollectionSchema`](../wiki/@forestadmin.datasource-toolkit#collectionschema-1) |
 
 #### Returns
 
-[`CollectionSchema`](../wiki/@forestadmin.datasource-toolkit#collectionschema)
+[`CollectionSchema`](../wiki/@forestadmin.datasource-toolkit#collectionschema-1)
 
 #### Overrides
 
@@ -351,7 +358,7 @@ CollectionDecorator.refineSchema
 
 #### Defined in
 
-[packages/datasource-toolkit/src/decorators/computed/collection.ts:63](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/decorators/computed/collection.ts#L63)
+[packages/datasource-toolkit/src/decorators/computed/collection.ts:77](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/decorators/computed/collection.ts#L77)
 
 ___
 
@@ -364,7 +371,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `name` | `string` |
-| `computed` | [`ComputedDefinition`](../wiki/@forestadmin.datasource-toolkit.ComputedDefinition) |
+| `computed` | [`ComputedDefinition`](../wiki/@forestadmin.datasource-toolkit.ComputedDefinition)<[`TSchema`](../wiki/@forestadmin.datasource-toolkit#tschema-1), `string`\> |
 
 #### Returns
 
@@ -372,20 +379,21 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/decorators/computed/collection.ts:31](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/decorators/computed/collection.ts#L31)
+[packages/datasource-toolkit/src/decorators/computed/collection.ts:32](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/decorators/computed/collection.ts#L32)
 
 ___
 
 ### update
 
-▸ **update**(`filter`, `patch`): `Promise`<`void`\>
+▸ **update**(`caller`, `filter`, `patch`): `Promise`<`void`\>
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
+| `caller` | [`Caller`](../wiki/@forestadmin.datasource-toolkit#caller-1) |
 | `filter` | [`Filter`](../wiki/@forestadmin.datasource-toolkit.Filter) |
-| `patch` | [`RecordData`](../wiki/@forestadmin.datasource-toolkit#recorddata) |
+| `patch` | [`RecordData`](../wiki/@forestadmin.datasource-toolkit#recorddata-1) |
 
 #### Returns
 
@@ -397,4 +405,4 @@ CollectionDecorator.update
 
 #### Defined in
 
-[packages/datasource-toolkit/src/decorators/collection-decorator.ts:59](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/decorators/collection-decorator.ts#L59)
+[packages/datasource-toolkit/src/decorators/collection-decorator.ts:74](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/decorators/collection-decorator.ts#L74)

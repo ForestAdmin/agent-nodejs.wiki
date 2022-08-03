@@ -6,11 +6,11 @@
 
 ### Constructors
 
-- [constructor](../wiki/@forestadmin.datasource-toolkit.SortFactory#constructor)
+- [constructor](../wiki/@forestadmin.datasource-toolkit.SortFactory#constructor-1)
 
 ### Methods
 
-- [byPrimaryKeys](../wiki/@forestadmin.datasource-toolkit.SortFactory#byprimarykeys)
+- [byPrimaryKeys](../wiki/@forestadmin.datasource-toolkit.SortFactory#byprimarykeys-1)
 
 ## Constructors
 
@@ -36,4 +36,4 @@
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/sort/factory.ts:6](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/interfaces/query/sort/factory.ts#L6)
+[packages/datasource-toolkit/src/interfaces/query/sort/factory.ts:6](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/interfaces/query/sort/factory.ts#L6)

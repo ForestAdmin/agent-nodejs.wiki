@@ -1,59 +1,80 @@
-# Class: Collection
+# Class: Collection<S, N\>
 
 [@forestadmin/agent](../wiki/@forestadmin.agent).Collection
+
+## Type parameters
+
+| Name | Type |
+| :------ | :------ |
+| `S` | extends `TSchema` = `TSchema` |
+| `N` | extends `TCollectionName`<`S`\> = `TCollectionName`<`S`\> |
 
 ## Table of contents
 
 ### Constructors
 
-- [constructor](../wiki/@forestadmin.agent.Collection#constructor)
+- [constructor](../wiki/@forestadmin.agent.Collection#constructor-1)
 
 ### Methods
 
-- [addAction](../wiki/@forestadmin.agent.Collection#addaction)
-- [addField](../wiki/@forestadmin.agent.Collection#addfield)
-- [addRelation](../wiki/@forestadmin.agent.Collection#addrelation)
-- [addSegment](../wiki/@forestadmin.agent.Collection#addsegment)
-- [emulateFieldFiltering](../wiki/@forestadmin.agent.Collection#emulatefieldfiltering)
-- [emulateFieldOperator](../wiki/@forestadmin.agent.Collection#emulatefieldoperator)
-- [emulateFieldSorting](../wiki/@forestadmin.agent.Collection#emulatefieldsorting)
-- [importField](../wiki/@forestadmin.agent.Collection#importfield)
-- [removeField](../wiki/@forestadmin.agent.Collection#removefield)
-- [renameField](../wiki/@forestadmin.agent.Collection#renamefield)
-- [replaceFieldOperator](../wiki/@forestadmin.agent.Collection#replacefieldoperator)
-- [replaceFieldSorting](../wiki/@forestadmin.agent.Collection#replacefieldsorting)
-- [replaceFieldWriting](../wiki/@forestadmin.agent.Collection#replacefieldwriting)
+- [addAction](../wiki/@forestadmin.agent.Collection#addaction-1)
+- [addExternalRelation](../wiki/@forestadmin.agent.Collection#addexternalrelation-1)
+- [addField](../wiki/@forestadmin.agent.Collection#addfield-1)
+- [addHook](../wiki/@forestadmin.agent.Collection#addhook-1)
+- [addManyToManyRelation](../wiki/@forestadmin.agent.Collection#addmanytomanyrelation-1)
+- [addManyToOneRelation](../wiki/@forestadmin.agent.Collection#addmanytoonerelation-1)
+- [addOneToManyRelation](../wiki/@forestadmin.agent.Collection#addonetomanyrelation-1)
+- [addOneToOneRelation](../wiki/@forestadmin.agent.Collection#addonetoonerelation-1)
+- [addSegment](../wiki/@forestadmin.agent.Collection#addsegment-1)
+- [disableCount](../wiki/@forestadmin.agent.Collection#disablecount-1)
+- [emulateFieldFiltering](../wiki/@forestadmin.agent.Collection#emulatefieldfiltering-1)
+- [emulateFieldOperator](../wiki/@forestadmin.agent.Collection#emulatefieldoperator-1)
+- [emulateFieldSorting](../wiki/@forestadmin.agent.Collection#emulatefieldsorting-1)
+- [importField](../wiki/@forestadmin.agent.Collection#importfield-1)
+- [removeField](../wiki/@forestadmin.agent.Collection#removefield-1)
+- [renameField](../wiki/@forestadmin.agent.Collection#renamefield-1)
+- [replaceFieldOperator](../wiki/@forestadmin.agent.Collection#replacefieldoperator-1)
+- [replaceFieldSorting](../wiki/@forestadmin.agent.Collection#replacefieldsorting-1)
+- [replaceFieldWriting](../wiki/@forestadmin.agent.Collection#replacefieldwriting-1)
+- [replaceSearch](../wiki/@forestadmin.agent.Collection#replacesearch-1)
 
 ## Constructors
 
 ### constructor
 
-• **new Collection**(`agentBuilder`, `name`)
+• **new Collection**<`S`, `N`\>(`stack`, `name`)
+
+#### Type parameters
+
+| Name | Type |
+| :------ | :------ |
+| `S` | extends `TSchema` = `TSchema` |
+| `N` | extends `string` = `Extract`<keyof `S`, `string`\> |
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `agentBuilder` | [`default`](../wiki/@forestadmin.agent.default) |
+| `stack` | `default` |
 | `name` | `string` |
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:21](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/agent/src/builder/collection.ts#L21)
+[packages/agent/src/builder/collection.ts:35](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/agent/src/builder/collection.ts#L35)
 
 ## Methods
 
 ### addAction
 
-▸ **addAction**(`name`, `definition`): [`Collection`](../wiki/@forestadmin.agent.Collection)
+▸ **addAction**(`name`, `definition`): [`Collection`](../wiki/@forestadmin.agent.Collection)<`S`, `N`\>
 
 Add a new action on the collection.
 
 **`example`**
 .addAction('is live', {
    scope: 'Single',
-   execute: async (context, responseBuilder) => {
-     return responseBuilder.success(`Is live!`);
+   execute: async (context, resultBuilder) => {
+     return resultBuilder.success(`Is live!`);
    },
  })
 
@@ -62,21 +83,54 @@ Add a new action on the collection.
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `name` | `string` | the name of the action |
-| `definition` | `Action` | the definition of the action |
+| `definition` | `Action`<`S`, `N`\> | the definition of the action |
 
 #### Returns
 
-[`Collection`](../wiki/@forestadmin.agent.Collection)
+[`Collection`](../wiki/@forestadmin.agent.Collection)<`S`, `N`\>
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:97](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/agent/src/builder/collection.ts#L97)
+[packages/agent/src/builder/collection.ts:152](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/agent/src/builder/collection.ts#L152)
+
+___
+
+### addExternalRelation
+
+▸ **addExternalRelation**(`name`, `definition`): [`Collection`](../wiki/@forestadmin.agent.Collection)<`S`, `N`\>
+
+Add a virtual collection into the related data of a record.
+
+**`example`**
+.addExternalRelation('states', {
+  schema: { code: 'Number', name: 'String' },
+  listRecords: ({ id }) => {
+    return record.id == 34 ?
+     [{ code: 'AL', name: 'Alabama' }, { code: 'AK', name: 'Alaska' }] :
+     [{ code: 'AZ', name: 'Arizona' }, { code: 'TX', name: 'Texas' }];
+  }
+})
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `name` | `string` | name of the relation |
+| `definition` | `OneToManyEmbeddedDefinition`<`S`, `N`\> | the definition of the new relation |
+
+#### Returns
+
+[`Collection`](../wiki/@forestadmin.agent.Collection)<`S`, `N`\>
+
+#### Defined in
+
+[packages/agent/src/builder/collection.ts:303](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/agent/src/builder/collection.ts#L303)
 
 ___
 
 ### addField
 
-▸ **addField**(`name`, `definition`): [`Collection`](../wiki/@forestadmin.agent.Collection)
+▸ **addField**(`name`, `definition`): [`Collection`](../wiki/@forestadmin.agent.Collection)<`S`, `N`\>
 
 Add a new field on the collection.
 
@@ -92,58 +146,204 @@ Add a new field on the collection.
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `name` | `string` | the name of the field |
-| `definition` | `FieldDefinition` | The definition of the field |
+| `definition` | `FieldDefinition`<`S`, `N`\> | The definition of the field |
 
 #### Returns
 
-[`Collection`](../wiki/@forestadmin.agent.Collection)
+[`Collection`](../wiki/@forestadmin.agent.Collection)<`S`, `N`\>
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:114](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/agent/src/builder/collection.ts#L114)
+[packages/agent/src/builder/collection.ts:172](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/agent/src/builder/collection.ts#L172)
 
 ___
 
-### addRelation
+### addHook
 
-▸ **addRelation**(`name`, `definition`): [`Collection`](../wiki/@forestadmin.agent.Collection)
+▸ **addHook**<`P`, `T`\>(`position`, `type`, `handler`): [`Collection`](../wiki/@forestadmin.agent.Collection)<`S`, `N`\>
 
-Add a relation between two collections.
+#### Type parameters
+
+| Name | Type |
+| :------ | :------ |
+| `P` | extends `HookPosition` |
+| `T` | extends ``"List"`` \| ``"Create"`` \| ``"Update"`` \| ``"Delete"`` \| ``"Aggregate"`` |
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `position` | `P` |
+| `type` | `T` |
+| `handler` | `HookHandler`<`HooksContext`<`S`, `N`\>[`P`][`T`], `void`, `TSchema`, `string`\> |
+
+#### Returns
+
+[`Collection`](../wiki/@forestadmin.agent.Collection)<`S`, `N`\>
+
+#### Defined in
+
+[packages/agent/src/builder/collection.ts:477](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/agent/src/builder/collection.ts#L477)
+
+___
+
+### addManyToManyRelation
+
+▸ **addManyToManyRelation**<`Foreign`, `Through`\>(`name`, `foreignCollection`, `throughCollection`, `options`): [`Collection`](../wiki/@forestadmin.agent.Collection)<`S`, `N`\>
+
+Add a many to many relation to the collection
 
 **`example`**
-.addRelation('author', {
-  type: 'ManyToOne',
-  foreignCollection: 'persons',
-  foreignKey: 'authorId'
-});
+dvds.addManyToManyRelation('rentalsOfThisDvd', 'rentals', 'dvdRentals', {
+  originKey: 'dvdId',
+  foreignKey: 'rentalId'
+})
+
+#### Type parameters
+
+| Name | Type |
+| :------ | :------ |
+| `Foreign` | extends `string` |
+| `Through` | extends `string` |
 
 #### Parameters
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `name` | `string` | name of the new relation |
-| `definition` | `PartialRelationSchema` | definition of the new relation |
+| `foreignCollection` | `Foreign` | name of the targeted collection |
+| `throughCollection` | `Through` | name of the intermediary collection |
+| `options` | `Object` | extra information about the relation |
+| `options.foreignKey` | `Extract`<keyof `S`[`Through`][``"plain"``], `string`\> | - |
+| `options.foreignKeyTarget?` | `Extract`<keyof `S`[`Foreign`][``"plain"``], `string`\> | - |
+| `options.originKey` | `Extract`<keyof `S`[`Through`][``"plain"``], `string`\> | - |
+| `options.originKeyTarget?` | `Extract`<keyof `S`[`N`][``"plain"``], `string`\> | - |
 
 #### Returns
 
-[`Collection`](../wiki/@forestadmin.agent.Collection)
+[`Collection`](../wiki/@forestadmin.agent.Collection)<`S`, `N`\>
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:136](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/agent/src/builder/collection.ts#L136)
+[packages/agent/src/builder/collection.ts:264](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/agent/src/builder/collection.ts#L264)
+
+___
+
+### addManyToOneRelation
+
+▸ **addManyToOneRelation**<`T`\>(`name`, `foreignCollection`, `options`): [`Collection`](../wiki/@forestadmin.agent.Collection)<`S`, `N`\>
+
+Add a many to one relation to the collection
+
+**`example`**
+books.addManyToOneRelation('myAuthor', 'persons', { foreignKey: 'authorId' })
+
+#### Type parameters
+
+| Name | Type |
+| :------ | :------ |
+| `T` | extends `string` |
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `name` | `string` | name of the new relation |
+| `foreignCollection` | `T` | name of the targeted collection |
+| `options` | `Object` | extra information about the relation |
+| `options.foreignKey` | `Extract`<keyof `S`[`N`][``"plain"``], `string`\> | - |
+| `options.foreignKeyTarget?` | `Extract`<keyof `S`[`T`][``"plain"``], `string`\> | - |
+
+#### Returns
+
+[`Collection`](../wiki/@forestadmin.agent.Collection)<`S`, `N`\>
+
+#### Defined in
+
+[packages/agent/src/builder/collection.ts:191](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/agent/src/builder/collection.ts#L191)
+
+___
+
+### addOneToManyRelation
+
+▸ **addOneToManyRelation**<`T`\>(`name`, `foreignCollection`, `options`): [`Collection`](../wiki/@forestadmin.agent.Collection)<`S`, `N`\>
+
+Add a one to many relation to the collection
+
+**`example`**
+persons.addOneToManyRelation('writtenBooks', 'books', { originKey: 'authorId' })
+
+#### Type parameters
+
+| Name | Type |
+| :------ | :------ |
+| `T` | extends `string` |
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `name` | `string` | name of the new relation |
+| `foreignCollection` | `T` | name of the targeted collection |
+| `options` | `Object` | extra information about the relation |
+| `options.originKey` | `Extract`<keyof `S`[`T`][``"plain"``], `string`\> | - |
+| `options.originKeyTarget?` | `Extract`<keyof `S`[`N`][``"plain"``], `string`\> | - |
+
+#### Returns
+
+[`Collection`](../wiki/@forestadmin.agent.Collection)<`S`, `N`\>
+
+#### Defined in
+
+[packages/agent/src/builder/collection.ts:214](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/agent/src/builder/collection.ts#L214)
+
+___
+
+### addOneToOneRelation
+
+▸ **addOneToOneRelation**<`T`\>(`name`, `foreignCollection`, `options`): [`Collection`](../wiki/@forestadmin.agent.Collection)<`S`, `N`\>
+
+Add a one to one relation to the collection
+
+**`example`**
+persons.addOneToOneRelation('bestFriend', 'persons', { originKey: 'bestFriendId' })
+
+#### Type parameters
+
+| Name | Type |
+| :------ | :------ |
+| `T` | extends `string` |
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `name` | `string` | name of the new relation |
+| `foreignCollection` | `T` | name of the targeted collection |
+| `options` | `Object` | extra information about the relation |
+| `options.originKey` | `Extract`<keyof `S`[`T`][``"plain"``], `string`\> | - |
+| `options.originKeyTarget?` | `Extract`<keyof `S`[`N`][``"plain"``], `string`\> | - |
+
+#### Returns
+
+[`Collection`](../wiki/@forestadmin.agent.Collection)<`S`, `N`\>
+
+#### Defined in
+
+[packages/agent/src/builder/collection.ts:237](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/agent/src/builder/collection.ts#L237)
 
 ___
 
 ### addSegment
 
-▸ **addSegment**(`name`, `definition`): [`Collection`](../wiki/@forestadmin.agent.Collection)
+▸ **addSegment**(`name`, `definition`): [`Collection`](../wiki/@forestadmin.agent.Collection)<`S`, `N`\>
 
 Add a new segment on the collection.
 
 **`example`**
 .addSegment(
    'Wrote more than 2 books',
-   new ConditionTreeLeaf('booksCount', 'GreaterThan', 2),
+   { field: 'booksCount', operator: 'GreaterThan', value: 2 }
 );
 
 #### Parameters
@@ -151,21 +351,40 @@ Add a new segment on the collection.
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `name` | `string` | the name of the segment |
-| `definition` | `SegmentDefinition` | a function used to generate a condition tree or a condition tree |
+| `definition` | `SegmentDefinition`<`S`, `N`\> | a function used to generate a condition tree or a condition tree |
 
 #### Returns
 
-[`Collection`](../wiki/@forestadmin.agent.Collection)
+[`Collection`](../wiki/@forestadmin.agent.Collection)<`S`, `N`\>
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:153](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/agent/src/builder/collection.ts#L153)
+[packages/agent/src/builder/collection.ts:326](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/agent/src/builder/collection.ts#L326)
+
+___
+
+### disableCount
+
+▸ **disableCount**(): [`Collection`](../wiki/@forestadmin.agent.Collection)<`S`, `N`\>
+
+Disable count in list view pagination for improved performance.
+
+**`example`**
+.disableCount()
+
+#### Returns
+
+[`Collection`](../wiki/@forestadmin.agent.Collection)<`S`, `N`\>
+
+#### Defined in
+
+[packages/agent/src/builder/collection.ts:46](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/agent/src/builder/collection.ts#L46)
 
 ___
 
 ### emulateFieldFiltering
 
-▸ **emulateFieldFiltering**(`name`): [`Collection`](../wiki/@forestadmin.agent.Collection)
+▸ **emulateFieldFiltering**(`name`): [`Collection`](../wiki/@forestadmin.agent.Collection)<`S`, `N`\>
 
 Enable filtering on a specific field using emulation.
 As for all the emulation method, the field filtering will be done in-memory.
@@ -177,21 +396,21 @@ As for all the emulation method, the field filtering will be done in-memory.
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `name` | `string` | the name of the field to enable emulation on |
+| `name` | `Extract`<keyof `S`[`N`][``"plain"``], `string`\> | the name of the field to enable emulation on |
 
 #### Returns
 
-[`Collection`](../wiki/@forestadmin.agent.Collection)
+[`Collection`](../wiki/@forestadmin.agent.Collection)<`S`, `N`\>
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:201](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/agent/src/builder/collection.ts#L201)
+[packages/agent/src/builder/collection.ts:374](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/agent/src/builder/collection.ts#L374)
 
 ___
 
 ### emulateFieldOperator
 
-▸ **emulateFieldOperator**(`name`, `operator`): [`Collection`](../wiki/@forestadmin.agent.Collection)
+▸ **emulateFieldOperator**(`name`, `operator`): [`Collection`](../wiki/@forestadmin.agent.Collection)<`S`, `N`\>
 
 Enable filtering on a specific field with a specific operator using emulation.
 As for all the emulation method, the field filtering will be done in-memory.
@@ -203,22 +422,22 @@ As for all the emulation method, the field filtering will be done in-memory.
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `name` | `string` | the name of the field to enable emulation on |
-| `operator` | ``"Equal"`` \| ``"NotEqual"`` \| ``"LessThan"`` \| ``"GreaterThan"`` \| ``"Like"`` \| ``"NotContains"`` \| ``"LongerThan"`` \| ``"ShorterThan"`` \| ``"IncludesAll"`` \| ``"Today"`` \| ``"Yesterday"`` \| ``"PreviousMonth"`` \| ``"PreviousQuarter"`` \| ``"PreviousWeek"`` \| ``"PreviousYear"`` \| ``"PreviousMonthToDate"`` \| ``"PreviousQuarterToDate"`` \| ``"PreviousWeekToDate"`` \| ``"PreviousXDaysToDate"`` \| ``"PreviousXDays"`` \| ``"PreviousYearToDate"`` \| ``"Present"`` \| ``"Blank"`` \| ``"Missing"`` \| ``"In"`` \| ``"NotIn"`` \| ``"StartsWith"`` \| ``"EndsWith"`` \| ``"Contains"`` \| ``"Before"`` \| ``"After"`` \| ``"AfterXHoursAgo"`` \| ``"BeforeXHoursAgo"`` \| ``"Future"`` \| ``"Past"`` | the operator to emulate |
+| `name` | `Extract`<keyof `S`[`N`][``"plain"``], `string`\> | the name of the field to enable emulation on |
+| `operator` | ``"Equal"`` \| ``"NotEqual"`` \| ``"LessThan"`` \| ``"GreaterThan"`` \| ``"Like"`` \| ``"ILike"`` \| ``"NotContains"`` \| ``"LongerThan"`` \| ``"ShorterThan"`` \| ``"IncludesAll"`` \| ``"Today"`` \| ``"Yesterday"`` \| ``"PreviousMonth"`` \| ``"PreviousQuarter"`` \| ``"PreviousWeek"`` \| ``"PreviousYear"`` \| ``"PreviousMonthToDate"`` \| ``"PreviousQuarterToDate"`` \| ``"PreviousWeekToDate"`` \| ``"PreviousXDaysToDate"`` \| ``"PreviousXDays"`` \| ``"PreviousYearToDate"`` \| ``"Present"`` \| ``"Blank"`` \| ``"Missing"`` \| ``"In"`` \| ``"NotIn"`` \| ``"StartsWith"`` \| ``"EndsWith"`` \| ``"Contains"`` \| ``"IStartsWith"`` \| ``"IEndsWith"`` \| ``"IContains"`` \| ``"Before"`` \| ``"After"`` \| ``"AfterXHoursAgo"`` \| ``"BeforeXHoursAgo"`` \| ``"Future"`` \| ``"Past"`` | the operator to emulate |
 
 #### Returns
 
-[`Collection`](../wiki/@forestadmin.agent.Collection)
+[`Collection`](../wiki/@forestadmin.agent.Collection)<`S`, `N`\>
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:222](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/agent/src/builder/collection.ts#L222)
+[packages/agent/src/builder/collection.ts:395](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/agent/src/builder/collection.ts#L395)
 
 ___
 
 ### emulateFieldSorting
 
-▸ **emulateFieldSorting**(`name`): [`Collection`](../wiki/@forestadmin.agent.Collection)
+▸ **emulateFieldSorting**(`name`): [`Collection`](../wiki/@forestadmin.agent.Collection)<`S`, `N`\>
 
 Enable sorting on a specific field using emulation.
 As for all the emulation method, the field sorting will be done in-memory.
@@ -230,21 +449,21 @@ As for all the emulation method, the field sorting will be done in-memory.
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `name` | `string` | the name of the field to enable emulation on |
+| `name` | `Extract`<keyof `S`[`N`][``"plain"``], `string`\> | the name of the field to enable emulation on |
 
 #### Returns
 
-[`Collection`](../wiki/@forestadmin.agent.Collection)
+[`Collection`](../wiki/@forestadmin.agent.Collection)<`S`, `N`\>
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:166](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/agent/src/builder/collection.ts#L166)
+[packages/agent/src/builder/collection.ts:339](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/agent/src/builder/collection.ts#L339)
 
 ___
 
 ### importField
 
-▸ **importField**(`name`, `options`): [`Collection`](../wiki/@forestadmin.agent.Collection)
+▸ **importField**(`name`, `options`): [`Collection`](../wiki/@forestadmin.agent.Collection)<`S`, `N`\>
 
 Import a field from a many to one or one to one relation.
 
@@ -258,46 +477,47 @@ Import a field from a many to one or one to one relation.
 | `name` | `string` | the name of the field that will be created on the collection |
 | `options` | `Object` | options to import the field |
 | `options.beforeRelations?` | `boolean` | - |
-| `options.path` | `string` | - |
+| `options.path` | `TFieldName`<`S`, `N`\> | - |
+| `options.readonly?` | `boolean` | - |
 
 #### Returns
 
-[`Collection`](../wiki/@forestadmin.agent.Collection)
+[`Collection`](../wiki/@forestadmin.agent.Collection)<`S`, `N`\>
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:34](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/agent/src/builder/collection.ts#L34)
+[packages/agent/src/builder/collection.ts:60](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/agent/src/builder/collection.ts#L60)
 
 ___
 
 ### removeField
 
-▸ **removeField**(...`names`): [`Collection`](../wiki/@forestadmin.agent.Collection)
+▸ **removeField**(...`names`): [`Collection`](../wiki/@forestadmin.agent.Collection)<`S`, `N`\>
 
 Remove field by setting its visibility to false.
 
 **`example`**
-.removeField('aFieldToRemove', 'anOtherFieldToRemove');
+.removeField('aFieldToRemove', 'anotherFieldToRemove');
 
 #### Parameters
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `...names` | `string`[] | the fields to remove |
+| `...names` | `Extract`<keyof `S`[`N`][``"plain"``], `string`\>[] | the fields to remove |
 
 #### Returns
 
-[`Collection`](../wiki/@forestadmin.agent.Collection)
+[`Collection`](../wiki/@forestadmin.agent.Collection)<`S`, `N`\>
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:78](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/agent/src/builder/collection.ts#L78)
+[packages/agent/src/builder/collection.ts:133](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/agent/src/builder/collection.ts#L133)
 
 ___
 
 ### renameField
 
-▸ **renameField**(`oldName`, `newName`): [`Collection`](../wiki/@forestadmin.agent.Collection)
+▸ **renameField**(`oldName`, `newName`): [`Collection`](../wiki/@forestadmin.agent.Collection)<`S`, `N`\>
 
 Allow to rename a field of a given collection.
 
@@ -308,52 +528,69 @@ Allow to rename a field of a given collection.
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `oldName` | `string` | the current name of the field in a given collection |
+| `oldName` | `Extract`<keyof `S`[`N`][``"plain"``], `string`\> | the current name of the field in a given collection |
 | `newName` | `string` | the new name of the field |
 
 #### Returns
 
-[`Collection`](../wiki/@forestadmin.agent.Collection)
+[`Collection`](../wiki/@forestadmin.agent.Collection)<`S`, `N`\>
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:66](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/agent/src/builder/collection.ts#L66)
+[packages/agent/src/builder/collection.ts:121](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/agent/src/builder/collection.ts#L121)
 
 ___
 
 ### replaceFieldOperator
 
-▸ **replaceFieldOperator**(`name`, `operator`, `replacer`): [`Collection`](../wiki/@forestadmin.agent.Collection)
+▸ **replaceFieldOperator**<`C`\>(`name`, `operator`, `replacer`): [`Collection`](../wiki/@forestadmin.agent.Collection)<`S`, `N`\>
 
 Replace an implementation for a specific operator on a specific field.
 The operator replacement will be done by the datasource.
 
 **`example`**
-.replaceFieldOperator('booksCount', 'Equal', ({ value }) => new ConditionTreeNot(
-  new ConditionTreeLeaf('booksCount', 'Equal', value),
-));
+.replaceFieldOperator('fullName', 'Contains', (value) => {
+   return {
+     aggregator: 'Or',
+     conditions: [{
+       field: 'firstName',
+       operator: 'Contains',
+       value
+     }, {
+       field: 'lastName',
+       operator: 'Contains',
+       value
+     }]
+   }
+});
+
+#### Type parameters
+
+| Name | Type |
+| :------ | :------ |
+| `C` | extends `string` |
 
 #### Parameters
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `name` | `string` | the name of the field to filter on |
-| `operator` | ``"Equal"`` \| ``"NotEqual"`` \| ``"LessThan"`` \| ``"GreaterThan"`` \| ``"Like"`` \| ``"NotContains"`` \| ``"LongerThan"`` \| ``"ShorterThan"`` \| ``"IncludesAll"`` \| ``"Today"`` \| ``"Yesterday"`` \| ``"PreviousMonth"`` \| ``"PreviousQuarter"`` \| ``"PreviousWeek"`` \| ``"PreviousYear"`` \| ``"PreviousMonthToDate"`` \| ``"PreviousQuarterToDate"`` \| ``"PreviousWeekToDate"`` \| ``"PreviousXDaysToDate"`` \| ``"PreviousXDays"`` \| ``"PreviousYearToDate"`` \| ``"Present"`` \| ``"Blank"`` \| ``"Missing"`` \| ``"In"`` \| ``"NotIn"`` \| ``"StartsWith"`` \| ``"EndsWith"`` \| ``"Contains"`` \| ``"Before"`` \| ``"After"`` \| ``"AfterXHoursAgo"`` \| ``"BeforeXHoursAgo"`` \| ``"Future"`` \| ``"Past"`` | the operator to replace |
-| `replacer` | `OperatorReplacer` | the proposed implementation |
+| `name` | `C` | the name of the field to filter on |
+| `operator` | ``"Equal"`` \| ``"NotEqual"`` \| ``"LessThan"`` \| ``"GreaterThan"`` \| ``"Like"`` \| ``"ILike"`` \| ``"NotContains"`` \| ``"LongerThan"`` \| ``"ShorterThan"`` \| ``"IncludesAll"`` \| ``"Today"`` \| ``"Yesterday"`` \| ``"PreviousMonth"`` \| ``"PreviousQuarter"`` \| ``"PreviousWeek"`` \| ``"PreviousYear"`` \| ``"PreviousMonthToDate"`` \| ``"PreviousQuarterToDate"`` \| ``"PreviousWeekToDate"`` \| ``"PreviousXDaysToDate"`` \| ``"PreviousXDays"`` \| ``"PreviousYearToDate"`` \| ``"Present"`` \| ``"Blank"`` \| ``"Missing"`` \| ``"In"`` \| ``"NotIn"`` \| ``"StartsWith"`` \| ``"EndsWith"`` \| ``"Contains"`` \| ``"IStartsWith"`` \| ``"IEndsWith"`` \| ``"IContains"`` \| ``"Before"`` \| ``"After"`` \| ``"AfterXHoursAgo"`` \| ``"BeforeXHoursAgo"`` \| ``"Future"`` \| ``"Past"`` | the operator to replace |
+| `replacer` | `OperatorReplacer`<`S`, `N`, `C`\> | the proposed implementation |
 
 #### Returns
 
-[`Collection`](../wiki/@forestadmin.agent.Collection)
+[`Collection`](../wiki/@forestadmin.agent.Collection)<`S`, `N`\>
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:243](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/agent/src/builder/collection.ts#L243)
+[packages/agent/src/builder/collection.ts:427](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/agent/src/builder/collection.ts#L427)
 
 ___
 
 ### replaceFieldSorting
 
-▸ **replaceFieldSorting**(`name`, `equivalentSort`): [`Collection`](../wiki/@forestadmin.agent.Collection)
+▸ **replaceFieldSorting**(`name`, `equivalentSort`): [`Collection`](../wiki/@forestadmin.agent.Collection)<`S`, `N`\>
 
 Replace an implementation for the sorting.
 The field sorting will be done by the datasource.
@@ -371,42 +608,75 @@ The field sorting will be done by the datasource.
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `name` | `string` | the name of the field to enable sort |
-| `equivalentSort` | `PlainSortClause`[] | the sort equivalent |
+| `name` | `Extract`<keyof `S`[`N`][``"plain"``], `string`\> | the name of the field to enable sort |
+| `equivalentSort` | `PlainSortClause`<`S`, `N`\>[] | the sort equivalent |
 
 #### Returns
 
-[`Collection`](../wiki/@forestadmin.agent.Collection)
+[`Collection`](../wiki/@forestadmin.agent.Collection)<`S`, `N`\>
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:186](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/agent/src/builder/collection.ts#L186)
+[packages/agent/src/builder/collection.ts:359](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/agent/src/builder/collection.ts#L359)
 
 ___
 
 ### replaceFieldWriting
 
-▸ **replaceFieldWriting**(`name`, `definition`): [`Collection`](../wiki/@forestadmin.agent.Collection)
+▸ **replaceFieldWriting**<`C`\>(`name`, `definition`): [`Collection`](../wiki/@forestadmin.agent.Collection)<`S`, `N`\>
 
 Replace the write behavior of a field.
 
 **`example`**
-.replaceFieldWriting('fullName', ({ patch: fullName }) => {
+.replaceFieldWriting('fullName', fullName => {
   const [firstName, lastName] = fullName.split(' ');
   return { firstName, lastName };
+});
+
+#### Type parameters
+
+| Name | Type |
+| :------ | :------ |
+| `C` | extends `string` |
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `name` | `C` | the name of the field |
+| `definition` | `WriteDefinition`<`S`, `N`, `C`\> | the function or a value to represent the write behavior |
+
+#### Returns
+
+[`Collection`](../wiki/@forestadmin.agent.Collection)<`S`, `N`\>
+
+#### Defined in
+
+[packages/agent/src/builder/collection.ts:451](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/agent/src/builder/collection.ts#L451)
+
+___
+
+### replaceSearch
+
+▸ **replaceSearch**(`definition`): [`Collection`](../wiki/@forestadmin.agent.Collection)<`S`, `N`\>
+
+Replace the behavior of the search bar
+
+**`example`**
+.replaceSearch(async (searchString) => {
+  return { field: 'name', operator: 'Contains', value: searchString };
 });
 
 #### Parameters
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `name` | `string` | the name of the field |
-| `definition` | `WriteDefinition` | the function or a value to represent the write behavior |
+| `definition` | `SearchReplacer`<`S`, `N`\> | handler to describe the new behavior |
 
 #### Returns
 
-[`Collection`](../wiki/@forestadmin.agent.Collection)
+[`Collection`](../wiki/@forestadmin.agent.Collection)<`S`, `N`\>
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:263](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/agent/src/builder/collection.ts#L263)
+[packages/agent/src/builder/collection.ts:468](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/agent/src/builder/collection.ts#L468)

@@ -10,28 +10,29 @@
 
 ### Constructors
 
-- [constructor](../wiki/@forestadmin.datasource-toolkit.BaseCollection#constructor)
+- [constructor](../wiki/@forestadmin.datasource-toolkit.BaseCollection#constructor-1)
 
 ### Properties
 
-- [dataSource](../wiki/@forestadmin.datasource-toolkit.BaseCollection#datasource)
-- [name](../wiki/@forestadmin.datasource-toolkit.BaseCollection#name)
-- [schema](../wiki/@forestadmin.datasource-toolkit.BaseCollection#schema)
+- [dataSource](../wiki/@forestadmin.datasource-toolkit.BaseCollection#datasource-1)
+- [name](../wiki/@forestadmin.datasource-toolkit.BaseCollection#name-1)
+- [schema](../wiki/@forestadmin.datasource-toolkit.BaseCollection#schema-1)
 
 ### Methods
 
-- [addAction](../wiki/@forestadmin.datasource-toolkit.BaseCollection#addaction)
-- [addField](../wiki/@forestadmin.datasource-toolkit.BaseCollection#addfield)
-- [addFields](../wiki/@forestadmin.datasource-toolkit.BaseCollection#addfields)
-- [addSegments](../wiki/@forestadmin.datasource-toolkit.BaseCollection#addsegments)
-- [aggregate](../wiki/@forestadmin.datasource-toolkit.BaseCollection#aggregate)
-- [create](../wiki/@forestadmin.datasource-toolkit.BaseCollection#create)
-- [delete](../wiki/@forestadmin.datasource-toolkit.BaseCollection#delete)
-- [enableSearch](../wiki/@forestadmin.datasource-toolkit.BaseCollection#enablesearch)
-- [execute](../wiki/@forestadmin.datasource-toolkit.BaseCollection#execute)
-- [getForm](../wiki/@forestadmin.datasource-toolkit.BaseCollection#getform)
-- [list](../wiki/@forestadmin.datasource-toolkit.BaseCollection#list)
-- [update](../wiki/@forestadmin.datasource-toolkit.BaseCollection#update)
+- [addAction](../wiki/@forestadmin.datasource-toolkit.BaseCollection#addaction-1)
+- [addField](../wiki/@forestadmin.datasource-toolkit.BaseCollection#addfield-1)
+- [addFields](../wiki/@forestadmin.datasource-toolkit.BaseCollection#addfields-1)
+- [addSegments](../wiki/@forestadmin.datasource-toolkit.BaseCollection#addsegments-1)
+- [aggregate](../wiki/@forestadmin.datasource-toolkit.BaseCollection#aggregate-1)
+- [create](../wiki/@forestadmin.datasource-toolkit.BaseCollection#create-1)
+- [delete](../wiki/@forestadmin.datasource-toolkit.BaseCollection#delete-1)
+- [enableCount](../wiki/@forestadmin.datasource-toolkit.BaseCollection#enablecount-1)
+- [enableSearch](../wiki/@forestadmin.datasource-toolkit.BaseCollection#enablesearch-1)
+- [execute](../wiki/@forestadmin.datasource-toolkit.BaseCollection#execute-1)
+- [getForm](../wiki/@forestadmin.datasource-toolkit.BaseCollection#getform-1)
+- [list](../wiki/@forestadmin.datasource-toolkit.BaseCollection#list-1)
+- [update](../wiki/@forestadmin.datasource-toolkit.BaseCollection#update-1)
 
 ## Constructors
 
@@ -48,7 +49,7 @@
 
 #### Defined in
 
-[packages/datasource-toolkit/src/base-collection.ts:15](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/base-collection.ts#L15)
+[packages/datasource-toolkit/src/base-collection.ts:16](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/base-collection.ts#L16)
 
 ## Properties
 
@@ -58,11 +59,11 @@
 
 #### Implementation of
 
-[Collection](../wiki/@forestadmin.datasource-toolkit.Collection).[dataSource](../wiki/@forestadmin.datasource-toolkit.Collection#datasource)
+[Collection](../wiki/@forestadmin.datasource-toolkit.Collection).[dataSource](../wiki/@forestadmin.datasource-toolkit.Collection#datasource-1)
 
 #### Defined in
 
-[packages/datasource-toolkit/src/base-collection.ts:11](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/base-collection.ts#L11)
+[packages/datasource-toolkit/src/base-collection.ts:12](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/base-collection.ts#L12)
 
 ___
 
@@ -72,25 +73,25 @@ ___
 
 #### Implementation of
 
-[Collection](../wiki/@forestadmin.datasource-toolkit.Collection).[name](../wiki/@forestadmin.datasource-toolkit.Collection#name)
+[Collection](../wiki/@forestadmin.datasource-toolkit.Collection).[name](../wiki/@forestadmin.datasource-toolkit.Collection#name-1)
 
 #### Defined in
 
-[packages/datasource-toolkit/src/base-collection.ts:12](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/base-collection.ts#L12)
+[packages/datasource-toolkit/src/base-collection.ts:13](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/base-collection.ts#L13)
 
 ___
 
 ### schema
 
-• `Readonly` **schema**: [`CollectionSchema`](../wiki/@forestadmin.datasource-toolkit#collectionschema) = `null`
+• `Readonly` **schema**: [`CollectionSchema`](../wiki/@forestadmin.datasource-toolkit#collectionschema-1) = `null`
 
 #### Implementation of
 
-[Collection](../wiki/@forestadmin.datasource-toolkit.Collection).[schema](../wiki/@forestadmin.datasource-toolkit.Collection#schema)
+[Collection](../wiki/@forestadmin.datasource-toolkit.Collection).[schema](../wiki/@forestadmin.datasource-toolkit.Collection#schema-1)
 
 #### Defined in
 
-[packages/datasource-toolkit/src/base-collection.ts:13](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/base-collection.ts#L13)
+[packages/datasource-toolkit/src/base-collection.ts:14](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/base-collection.ts#L14)
 
 ## Methods
 
@@ -103,7 +104,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `name` | `string` |
-| `schema` | [`ActionSchema`](../wiki/@forestadmin.datasource-toolkit#actionschema) |
+| `schema` | [`ActionSchema`](../wiki/@forestadmin.datasource-toolkit#actionschema-1) |
 
 #### Returns
 
@@ -111,7 +112,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/base-collection.ts:26](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/base-collection.ts#L26)
+[packages/datasource-toolkit/src/base-collection.ts:28](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/base-collection.ts#L28)
 
 ___
 
@@ -124,7 +125,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `name` | `string` |
-| `schema` | [`FieldSchema`](../wiki/@forestadmin.datasource-toolkit#fieldschema) |
+| `schema` | [`FieldSchema`](../wiki/@forestadmin.datasource-toolkit#fieldschema-1) |
 
 #### Returns
 
@@ -132,7 +133,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/base-collection.ts:34](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/base-collection.ts#L34)
+[packages/datasource-toolkit/src/base-collection.ts:36](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/base-collection.ts#L36)
 
 ___
 
@@ -152,7 +153,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/base-collection.ts:42](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/base-collection.ts#L42)
+[packages/datasource-toolkit/src/base-collection.ts:44](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/base-collection.ts#L44)
 
 ___
 
@@ -172,68 +173,71 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/base-collection.ts:48](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/base-collection.ts#L48)
+[packages/datasource-toolkit/src/base-collection.ts:50](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/base-collection.ts#L50)
 
 ___
 
 ### aggregate
 
-▸ `Abstract` **aggregate**(`filter`, `aggregation`, `limit?`): `Promise`<[`AggregateResult`](../wiki/@forestadmin.datasource-toolkit#aggregateresult)[]\>
+▸ `Abstract` **aggregate**(`caller`, `filter`, `aggregation`, `limit?`): `Promise`<[`AggregateResult`](../wiki/@forestadmin.datasource-toolkit#aggregateresult-1)<[`TSchema`](../wiki/@forestadmin.datasource-toolkit#tschema-1), `string`\>[]\>
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
+| `caller` | [`Caller`](../wiki/@forestadmin.datasource-toolkit#caller-1) |
 | `filter` | [`Filter`](../wiki/@forestadmin.datasource-toolkit.Filter) |
 | `aggregation` | [`Aggregation`](../wiki/@forestadmin.datasource-toolkit.Aggregation) |
 | `limit?` | `number` |
 
 #### Returns
 
-`Promise`<[`AggregateResult`](../wiki/@forestadmin.datasource-toolkit#aggregateresult)[]\>
+`Promise`<[`AggregateResult`](../wiki/@forestadmin.datasource-toolkit#aggregateresult-1)<[`TSchema`](../wiki/@forestadmin.datasource-toolkit#tschema-1), `string`\>[]\>
 
 #### Implementation of
 
-[Collection](../wiki/@forestadmin.datasource-toolkit.Collection).[aggregate](../wiki/@forestadmin.datasource-toolkit.Collection#aggregate)
+[Collection](../wiki/@forestadmin.datasource-toolkit.Collection).[aggregate](../wiki/@forestadmin.datasource-toolkit.Collection#aggregate-1)
 
 #### Defined in
 
-[packages/datasource-toolkit/src/base-collection.ts:64](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/base-collection.ts#L64)
+[packages/datasource-toolkit/src/base-collection.ts:74](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/base-collection.ts#L74)
 
 ___
 
 ### create
 
-▸ `Abstract` **create**(`data`): `Promise`<[`RecordData`](../wiki/@forestadmin.datasource-toolkit#recorddata)[]\>
+▸ `Abstract` **create**(`caller`, `data`): `Promise`<[`RecordData`](../wiki/@forestadmin.datasource-toolkit#recorddata-1)[]\>
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `data` | [`RecordData`](../wiki/@forestadmin.datasource-toolkit#recorddata)[] |
+| `caller` | [`Caller`](../wiki/@forestadmin.datasource-toolkit#caller-1) |
+| `data` | [`RecordData`](../wiki/@forestadmin.datasource-toolkit#recorddata-1)[] |
 
 #### Returns
 
-`Promise`<[`RecordData`](../wiki/@forestadmin.datasource-toolkit#recorddata)[]\>
+`Promise`<[`RecordData`](../wiki/@forestadmin.datasource-toolkit#recorddata-1)[]\>
 
 #### Implementation of
 
-[Collection](../wiki/@forestadmin.datasource-toolkit.Collection).[create](../wiki/@forestadmin.datasource-toolkit.Collection#create)
+[Collection](../wiki/@forestadmin.datasource-toolkit.Collection).[create](../wiki/@forestadmin.datasource-toolkit.Collection#create-1)
 
 #### Defined in
 
-[packages/datasource-toolkit/src/base-collection.ts:56](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/base-collection.ts#L56)
+[packages/datasource-toolkit/src/base-collection.ts:62](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/base-collection.ts#L62)
 
 ___
 
 ### delete
 
-▸ `Abstract` **delete**(`filter`): `Promise`<`void`\>
+▸ `Abstract` **delete**(`caller`, `filter`): `Promise`<`void`\>
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
+| `caller` | [`Caller`](../wiki/@forestadmin.datasource-toolkit#caller-1) |
 | `filter` | [`Filter`](../wiki/@forestadmin.datasource-toolkit.Filter) |
 
 #### Returns
@@ -242,11 +246,25 @@ ___
 
 #### Implementation of
 
-[Collection](../wiki/@forestadmin.datasource-toolkit.Collection).[delete](../wiki/@forestadmin.datasource-toolkit.Collection#delete)
+[Collection](../wiki/@forestadmin.datasource-toolkit.Collection).[delete](../wiki/@forestadmin.datasource-toolkit.Collection#delete-1)
 
 #### Defined in
 
-[packages/datasource-toolkit/src/base-collection.ts:62](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/base-collection.ts#L62)
+[packages/datasource-toolkit/src/base-collection.ts:72](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/base-collection.ts#L72)
+
+___
+
+### enableCount
+
+▸ `Protected` **enableCount**(): `void`
+
+#### Returns
+
+`void`
+
+#### Defined in
+
+[packages/datasource-toolkit/src/base-collection.ts:54](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/base-collection.ts#L54)
 
 ___
 
@@ -260,31 +278,32 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/base-collection.ts:52](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/base-collection.ts#L52)
+[packages/datasource-toolkit/src/base-collection.ts:58](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/base-collection.ts#L58)
 
 ___
 
 ### execute
 
-▸ **execute**(`name`): `Promise`<[`ActionResult`](../wiki/@forestadmin.datasource-toolkit#actionresult)\>
+▸ **execute**(`caller`, `name`): `Promise`<[`ActionResult`](../wiki/@forestadmin.datasource-toolkit#actionresult-1)\>
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
+| `caller` | [`Caller`](../wiki/@forestadmin.datasource-toolkit#caller-1) |
 | `name` | `string` |
 
 #### Returns
 
-`Promise`<[`ActionResult`](../wiki/@forestadmin.datasource-toolkit#actionresult)\>
+`Promise`<[`ActionResult`](../wiki/@forestadmin.datasource-toolkit#actionresult-1)\>
 
 #### Implementation of
 
-[Collection](../wiki/@forestadmin.datasource-toolkit.Collection).[execute](../wiki/@forestadmin.datasource-toolkit.Collection#execute)
+[Collection](../wiki/@forestadmin.datasource-toolkit.Collection).[execute](../wiki/@forestadmin.datasource-toolkit.Collection#execute-1)
 
 #### Defined in
 
-[packages/datasource-toolkit/src/base-collection.ts:70](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/base-collection.ts#L70)
+[packages/datasource-toolkit/src/base-collection.ts:81](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/base-collection.ts#L81)
 
 ___
 
@@ -298,49 +317,51 @@ ___
 
 #### Implementation of
 
-[Collection](../wiki/@forestadmin.datasource-toolkit.Collection).[getForm](../wiki/@forestadmin.datasource-toolkit.Collection#getform)
+[Collection](../wiki/@forestadmin.datasource-toolkit.Collection).[getForm](../wiki/@forestadmin.datasource-toolkit.Collection#getform-1)
 
 #### Defined in
 
-[packages/datasource-toolkit/src/base-collection.ts:78](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/base-collection.ts#L78)
+[packages/datasource-toolkit/src/base-collection.ts:89](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/base-collection.ts#L89)
 
 ___
 
 ### list
 
-▸ `Abstract` **list**(`filter`, `projection`): `Promise`<[`RecordData`](../wiki/@forestadmin.datasource-toolkit#recorddata)[]\>
+▸ `Abstract` **list**(`caller`, `filter`, `projection`): `Promise`<[`RecordData`](../wiki/@forestadmin.datasource-toolkit#recorddata-1)[]\>
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
+| `caller` | [`Caller`](../wiki/@forestadmin.datasource-toolkit#caller-1) |
 | `filter` | [`PaginatedFilter`](../wiki/@forestadmin.datasource-toolkit.PaginatedFilter) |
 | `projection` | [`Projection`](../wiki/@forestadmin.datasource-toolkit.Projection) |
 
 #### Returns
 
-`Promise`<[`RecordData`](../wiki/@forestadmin.datasource-toolkit#recorddata)[]\>
+`Promise`<[`RecordData`](../wiki/@forestadmin.datasource-toolkit#recorddata-1)[]\>
 
 #### Implementation of
 
-[Collection](../wiki/@forestadmin.datasource-toolkit.Collection).[list](../wiki/@forestadmin.datasource-toolkit.Collection#list)
+[Collection](../wiki/@forestadmin.datasource-toolkit.Collection).[list](../wiki/@forestadmin.datasource-toolkit.Collection#list-1)
 
 #### Defined in
 
-[packages/datasource-toolkit/src/base-collection.ts:58](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/base-collection.ts#L58)
+[packages/datasource-toolkit/src/base-collection.ts:64](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/base-collection.ts#L64)
 
 ___
 
 ### update
 
-▸ `Abstract` **update**(`filter`, `patch`): `Promise`<`void`\>
+▸ `Abstract` **update**(`caller`, `filter`, `patch`): `Promise`<`void`\>
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
+| `caller` | [`Caller`](../wiki/@forestadmin.datasource-toolkit#caller-1) |
 | `filter` | [`Filter`](../wiki/@forestadmin.datasource-toolkit.Filter) |
-| `patch` | [`RecordData`](../wiki/@forestadmin.datasource-toolkit#recorddata) |
+| `patch` | [`RecordData`](../wiki/@forestadmin.datasource-toolkit#recorddata-1) |
 
 #### Returns
 
@@ -348,8 +369,8 @@ ___
 
 #### Implementation of
 
-[Collection](../wiki/@forestadmin.datasource-toolkit.Collection).[update](../wiki/@forestadmin.datasource-toolkit.Collection#update)
+[Collection](../wiki/@forestadmin.datasource-toolkit.Collection).[update](../wiki/@forestadmin.datasource-toolkit.Collection#update-1)
 
 #### Defined in
 
-[packages/datasource-toolkit/src/base-collection.ts:60](https://github.com/ForestAdmin/agent-nodejs/blob/63ddba6/packages/datasource-toolkit/src/base-collection.ts#L60)
+[packages/datasource-toolkit/src/base-collection.ts:70](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/base-collection.ts#L70)
