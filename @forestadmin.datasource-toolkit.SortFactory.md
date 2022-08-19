@@ -36,4 +36,4 @@
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/query/sort/factory.ts:6](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/interfaces/query/sort/factory.ts#L6)
+[packages/datasource-toolkit/src/interfaces/query/sort/factory.ts:6](https://github.com/ForestAdmin/agent-nodejs/blob/c775ad1/packages/datasource-toolkit/src/interfaces/query/sort/factory.ts#L6)

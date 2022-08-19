@@ -63,7 +63,7 @@
 
 #### Defined in
 
-[packages/datasource-toolkit/src/base-datasource.ts:7](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/base-datasource.ts#L7)
+[packages/datasource-toolkit/src/base-datasource.ts:7](https://github.com/ForestAdmin/agent-nodejs/blob/c775ad1/packages/datasource-toolkit/src/base-datasource.ts#L7)
 
 ## Accessors
 
@@ -81,7 +81,7 @@ DataSource.collections
 
 #### Defined in
 
-[packages/datasource-toolkit/src/base-datasource.ts:9](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/base-datasource.ts#L9)
+[packages/datasource-toolkit/src/base-datasource.ts:9](https://github.com/ForestAdmin/agent-nodejs/blob/c775ad1/packages/datasource-toolkit/src/base-datasource.ts#L9)
 
 ___
 
@@ -99,7 +99,7 @@ DataSource.schema
 
 #### Defined in
 
-[packages/datasource-toolkit/src/base-datasource.ts:13](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/base-datasource.ts#L13)
+[packages/datasource-toolkit/src/base-datasource.ts:13](https://github.com/ForestAdmin/agent-nodejs/blob/c775ad1/packages/datasource-toolkit/src/base-datasource.ts#L13)
 
 ## Methods
 
@@ -123,7 +123,7 @@ DataSource.schema
 
 #### Defined in
 
-[packages/datasource-toolkit/src/base-datasource.ts:25](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/base-datasource.ts#L25)
+[packages/datasource-toolkit/src/base-datasource.ts:25](https://github.com/ForestAdmin/agent-nodejs/blob/c775ad1/packages/datasource-toolkit/src/base-datasource.ts#L25)
 
 ___
 
@@ -147,7 +147,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/base-datasource.ts:17](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/base-datasource.ts#L17)
+[packages/datasource-toolkit/src/base-datasource.ts:17](https://github.com/ForestAdmin/agent-nodejs/blob/c775ad1/packages/datasource-toolkit/src/base-datasource.ts#L17)
 
 ___
 
@@ -172,4 +172,4 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/base-datasource.ts:32](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/datasource-toolkit/src/base-datasource.ts#L32)
+[packages/datasource-toolkit/src/base-datasource.ts:32](https://github.com/ForestAdmin/agent-nodejs/blob/c775ad1/packages/datasource-toolkit/src/base-datasource.ts#L32)

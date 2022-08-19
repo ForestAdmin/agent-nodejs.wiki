@@ -43,7 +43,7 @@ Options to configure behavior of an agent's forestadmin driver
 
 #### Defined in
 
-[packages/agent/src/types.ts:4](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/agent/src/types.ts#L4)
+[packages/agent/src/types.ts:4](https://github.com/ForestAdmin/agent-nodejs/blob/c775ad1/packages/agent/src/types.ts#L4)
 
 ## Functions
 
@@ -69,4 +69,4 @@ Options to configure behavior of an agent's forestadmin driver
 
 #### Defined in
 
-[packages/agent/src/index.ts:10](https://github.com/ForestAdmin/agent-nodejs/blob/ed90aa6/packages/agent/src/index.ts#L10)
+[packages/agent/src/index.ts:10](https://github.com/ForestAdmin/agent-nodejs/blob/c775ad1/packages/agent/src/index.ts#L10)
