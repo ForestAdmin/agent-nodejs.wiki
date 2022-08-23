@@ -29,7 +29,8 @@ Options to configure behavior of an agent's forestadmin driver
 | :------ | :------ |
 | `agentUrl` | `string` |
 | `authSecret` | `string` |
-| `clientId?` | `string` |
+| `clientId?` | `string` \| ``null`` |
+| `customizeErrorMessage?` | (`error`: `Error`) => `string` \| ``null`` \| ``null`` |
 | `envSecret` | `string` |
 | `forestServerUrl?` | `string` |
 | `isProduction` | `boolean` |
@@ -39,11 +40,11 @@ Options to configure behavior of an agent's forestadmin driver
 | `prefix?` | `string` |
 | `schemaPath?` | `string` |
 | `typingsMaxDepth?` | `number` |
-| `typingsPath?` | `string` |
+| `typingsPath?` | `string` \| ``null`` |
 
 #### Defined in
 
-[packages/agent/src/types.ts:4](https://github.com/ForestAdmin/agent-nodejs/blob/7f0e863/packages/agent/src/types.ts#L4)
+[packages/agent/src/types.ts:4](https://github.com/ForestAdmin/agent-nodejs/blob/ac74caf/packages/agent/src/types.ts#L4)
 
 ## Functions
 
@@ -69,4 +70,4 @@ Options to configure behavior of an agent's forestadmin driver
 
 #### Defined in
 
-[packages/agent/src/index.ts:10](https://github.com/ForestAdmin/agent-nodejs/blob/7f0e863/packages/agent/src/index.ts#L10)
+[packages/agent/src/index.ts:10](https://github.com/ForestAdmin/agent-nodejs/blob/ac74caf/packages/agent/src/index.ts#L10)

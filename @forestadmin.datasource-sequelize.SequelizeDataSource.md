@@ -50,7 +50,7 @@ BaseDataSource&lt;SequelizeCollection\&gt;.constructor
 
 #### Defined in
 
-[packages/datasource-sequelize/src/datasource.ts:15](https://github.com/ForestAdmin/agent-nodejs/blob/7f0e863/packages/datasource-sequelize/src/datasource.ts#L15)
+[packages/datasource-sequelize/src/datasource.ts:15](https://github.com/ForestAdmin/agent-nodejs/blob/ac74caf/packages/datasource-sequelize/src/datasource.ts#L15)
 
 ## Properties
 
@@ -83,7 +83,7 @@ To ensure compatibility, we need to only import types from Sequelize,
 
 #### Defined in
 
-[packages/datasource-sequelize/src/datasource.ts:13](https://github.com/ForestAdmin/agent-nodejs/blob/7f0e863/packages/datasource-sequelize/src/datasource.ts#L13)
+[packages/datasource-sequelize/src/datasource.ts:13](https://github.com/ForestAdmin/agent-nodejs/blob/ac74caf/packages/datasource-sequelize/src/datasource.ts#L13)
 
 ## Accessors
 
@@ -164,7 +164,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-sequelize/src/datasource.ts:25](https://github.com/ForestAdmin/agent-nodejs/blob/7f0e863/packages/datasource-sequelize/src/datasource.ts#L25)
+[packages/datasource-sequelize/src/datasource.ts:25](https://github.com/ForestAdmin/agent-nodejs/blob/ac74caf/packages/datasource-sequelize/src/datasource.ts#L25)
 
 ___
 
