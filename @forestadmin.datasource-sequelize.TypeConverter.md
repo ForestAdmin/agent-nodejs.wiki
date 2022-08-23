@@ -38,7 +38,7 @@
 
 #### Defined in
 
-[packages/datasource-sequelize/src/utils/type-converter.ts:24](https://github.com/ForestAdmin/agent-nodejs/blob/c775ad1/packages/datasource-sequelize/src/utils/type-converter.ts#L24)
+[packages/datasource-sequelize/src/utils/type-converter.ts:24](https://github.com/ForestAdmin/agent-nodejs/blob/7f0e863/packages/datasource-sequelize/src/utils/type-converter.ts#L24)
 
 ___
 
@@ -58,7 +58,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-sequelize/src/utils/type-converter.ts:73](https://github.com/ForestAdmin/agent-nodejs/blob/c775ad1/packages/datasource-sequelize/src/utils/type-converter.ts#L73)
+[packages/datasource-sequelize/src/utils/type-converter.ts:73](https://github.com/ForestAdmin/agent-nodejs/blob/7f0e863/packages/datasource-sequelize/src/utils/type-converter.ts#L73)
 
 ___
 
@@ -78,4 +78,4 @@ ___
 
 #### Defined in
 
-[packages/datasource-sequelize/src/utils/type-converter.ts:91](https://github.com/ForestAdmin/agent-nodejs/blob/c775ad1/packages/datasource-sequelize/src/utils/type-converter.ts#L91)
+[packages/datasource-sequelize/src/utils/type-converter.ts:91](https://github.com/ForestAdmin/agent-nodejs/blob/7f0e863/packages/datasource-sequelize/src/utils/type-converter.ts#L91)
