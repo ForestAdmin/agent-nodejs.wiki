@@ -60,7 +60,7 @@
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:35](https://github.com/ForestAdmin/agent-nodejs/blob/12e4cbd/packages/agent/src/builder/collection.ts#L35)
+[packages/agent/src/builder/collection.ts:35](https://github.com/ForestAdmin/agent-nodejs/blob/89b977f/packages/agent/src/builder/collection.ts#L35)
 
 ## Methods
 
@@ -91,7 +91,7 @@ Add a new action on the collection.
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:152](https://github.com/ForestAdmin/agent-nodejs/blob/12e4cbd/packages/agent/src/builder/collection.ts#L152)
+[packages/agent/src/builder/collection.ts:152](https://github.com/ForestAdmin/agent-nodejs/blob/89b977f/packages/agent/src/builder/collection.ts#L152)
 
 ___
 
@@ -124,7 +124,7 @@ Add a virtual collection into the related data of a record.
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:303](https://github.com/ForestAdmin/agent-nodejs/blob/12e4cbd/packages/agent/src/builder/collection.ts#L303)
+[packages/agent/src/builder/collection.ts:303](https://github.com/ForestAdmin/agent-nodejs/blob/89b977f/packages/agent/src/builder/collection.ts#L303)
 
 ___
 
@@ -154,7 +154,7 @@ Add a new field on the collection.
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:172](https://github.com/ForestAdmin/agent-nodejs/blob/12e4cbd/packages/agent/src/builder/collection.ts#L172)
+[packages/agent/src/builder/collection.ts:172](https://github.com/ForestAdmin/agent-nodejs/blob/89b977f/packages/agent/src/builder/collection.ts#L172)
 
 ___
 
@@ -183,7 +183,7 @@ ___
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:477](https://github.com/ForestAdmin/agent-nodejs/blob/12e4cbd/packages/agent/src/builder/collection.ts#L477)
+[packages/agent/src/builder/collection.ts:477](https://github.com/ForestAdmin/agent-nodejs/blob/89b977f/packages/agent/src/builder/collection.ts#L477)
 
 ___
 
@@ -225,7 +225,7 @@ dvds.addManyToManyRelation('rentalsOfThisDvd', 'rentals', 'dvdRentals', {
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:264](https://github.com/ForestAdmin/agent-nodejs/blob/12e4cbd/packages/agent/src/builder/collection.ts#L264)
+[packages/agent/src/builder/collection.ts:264](https://github.com/ForestAdmin/agent-nodejs/blob/89b977f/packages/agent/src/builder/collection.ts#L264)
 
 ___
 
@@ -260,7 +260,7 @@ books.addManyToOneRelation('myAuthor', 'persons', { foreignKey: 'authorId' })
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:191](https://github.com/ForestAdmin/agent-nodejs/blob/12e4cbd/packages/agent/src/builder/collection.ts#L191)
+[packages/agent/src/builder/collection.ts:191](https://github.com/ForestAdmin/agent-nodejs/blob/89b977f/packages/agent/src/builder/collection.ts#L191)
 
 ___
 
@@ -295,7 +295,7 @@ persons.addOneToManyRelation('writtenBooks', 'books', { originKey: 'authorId' })
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:214](https://github.com/ForestAdmin/agent-nodejs/blob/12e4cbd/packages/agent/src/builder/collection.ts#L214)
+[packages/agent/src/builder/collection.ts:214](https://github.com/ForestAdmin/agent-nodejs/blob/89b977f/packages/agent/src/builder/collection.ts#L214)
 
 ___
 
@@ -330,7 +330,7 @@ persons.addOneToOneRelation('bestFriend', 'persons', { originKey: 'bestFriendId'
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:237](https://github.com/ForestAdmin/agent-nodejs/blob/12e4cbd/packages/agent/src/builder/collection.ts#L237)
+[packages/agent/src/builder/collection.ts:237](https://github.com/ForestAdmin/agent-nodejs/blob/89b977f/packages/agent/src/builder/collection.ts#L237)
 
 ___
 
@@ -359,7 +359,7 @@ Add a new segment on the collection.
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:326](https://github.com/ForestAdmin/agent-nodejs/blob/12e4cbd/packages/agent/src/builder/collection.ts#L326)
+[packages/agent/src/builder/collection.ts:326](https://github.com/ForestAdmin/agent-nodejs/blob/89b977f/packages/agent/src/builder/collection.ts#L326)
 
 ___
 
@@ -378,7 +378,7 @@ Disable count in list view pagination for improved performance.
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:46](https://github.com/ForestAdmin/agent-nodejs/blob/12e4cbd/packages/agent/src/builder/collection.ts#L46)
+[packages/agent/src/builder/collection.ts:46](https://github.com/ForestAdmin/agent-nodejs/blob/89b977f/packages/agent/src/builder/collection.ts#L46)
 
 ___
 
@@ -404,7 +404,7 @@ As for all the emulation method, the field filtering will be done in-memory.
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:374](https://github.com/ForestAdmin/agent-nodejs/blob/12e4cbd/packages/agent/src/builder/collection.ts#L374)
+[packages/agent/src/builder/collection.ts:374](https://github.com/ForestAdmin/agent-nodejs/blob/89b977f/packages/agent/src/builder/collection.ts#L374)
 
 ___
 
@@ -431,7 +431,7 @@ As for all the emulation method, the field filtering will be done in-memory.
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:395](https://github.com/ForestAdmin/agent-nodejs/blob/12e4cbd/packages/agent/src/builder/collection.ts#L395)
+[packages/agent/src/builder/collection.ts:395](https://github.com/ForestAdmin/agent-nodejs/blob/89b977f/packages/agent/src/builder/collection.ts#L395)
 
 ___
 
@@ -457,7 +457,7 @@ As for all the emulation method, the field sorting will be done in-memory.
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:339](https://github.com/ForestAdmin/agent-nodejs/blob/12e4cbd/packages/agent/src/builder/collection.ts#L339)
+[packages/agent/src/builder/collection.ts:339](https://github.com/ForestAdmin/agent-nodejs/blob/89b977f/packages/agent/src/builder/collection.ts#L339)
 
 ___
 
@@ -486,7 +486,7 @@ Import a field from a many to one or one to one relation.
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:60](https://github.com/ForestAdmin/agent-nodejs/blob/12e4cbd/packages/agent/src/builder/collection.ts#L60)
+[packages/agent/src/builder/collection.ts:60](https://github.com/ForestAdmin/agent-nodejs/blob/89b977f/packages/agent/src/builder/collection.ts#L60)
 
 ___
 
@@ -511,7 +511,7 @@ Remove field by setting its visibility to false.
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:133](https://github.com/ForestAdmin/agent-nodejs/blob/12e4cbd/packages/agent/src/builder/collection.ts#L133)
+[packages/agent/src/builder/collection.ts:133](https://github.com/ForestAdmin/agent-nodejs/blob/89b977f/packages/agent/src/builder/collection.ts#L133)
 
 ___
 
@@ -537,7 +537,7 @@ Allow to rename a field of a given collection.
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:121](https://github.com/ForestAdmin/agent-nodejs/blob/12e4cbd/packages/agent/src/builder/collection.ts#L121)
+[packages/agent/src/builder/collection.ts:121](https://github.com/ForestAdmin/agent-nodejs/blob/89b977f/packages/agent/src/builder/collection.ts#L121)
 
 ___
 
@@ -584,7 +584,7 @@ The operator replacement will be done by the datasource.
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:427](https://github.com/ForestAdmin/agent-nodejs/blob/12e4cbd/packages/agent/src/builder/collection.ts#L427)
+[packages/agent/src/builder/collection.ts:427](https://github.com/ForestAdmin/agent-nodejs/blob/89b977f/packages/agent/src/builder/collection.ts#L427)
 
 ___
 
@@ -617,7 +617,7 @@ The field sorting will be done by the datasource.
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:359](https://github.com/ForestAdmin/agent-nodejs/blob/12e4cbd/packages/agent/src/builder/collection.ts#L359)
+[packages/agent/src/builder/collection.ts:359](https://github.com/ForestAdmin/agent-nodejs/blob/89b977f/packages/agent/src/builder/collection.ts#L359)
 
 ___
 
@@ -652,7 +652,7 @@ Replace the write behavior of a field.
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:451](https://github.com/ForestAdmin/agent-nodejs/blob/12e4cbd/packages/agent/src/builder/collection.ts#L451)
+[packages/agent/src/builder/collection.ts:451](https://github.com/ForestAdmin/agent-nodejs/blob/89b977f/packages/agent/src/builder/collection.ts#L451)
 
 ___
 
@@ -679,4 +679,4 @@ Replace the behavior of the search bar
 
 #### Defined in
 
-[packages/agent/src/builder/collection.ts:468](https://github.com/ForestAdmin/agent-nodejs/blob/12e4cbd/packages/agent/src/builder/collection.ts#L468)
+[packages/agent/src/builder/collection.ts:468](https://github.com/ForestAdmin/agent-nodejs/blob/89b977f/packages/agent/src/builder/collection.ts#L468)
