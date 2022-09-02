@@ -40,7 +40,7 @@ Get value of field from record
 
 #### Defined in
 
-[packages/datasource-toolkit/src/utils/record.ts:17](https://github.com/ForestAdmin/agent-nodejs/blob/820fbe9/packages/datasource-toolkit/src/utils/record.ts#L17)
+[packages/datasource-toolkit/src/utils/record.ts:17](https://github.com/ForestAdmin/agent-nodejs/blob/d9a68f8/packages/datasource-toolkit/src/utils/record.ts#L17)
 
 ___
 
@@ -61,4 +61,4 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/utils/record.ts:6](https://github.com/ForestAdmin/agent-nodejs/blob/820fbe9/packages/datasource-toolkit/src/utils/record.ts#L6)
+[packages/datasource-toolkit/src/utils/record.ts:6](https://github.com/ForestAdmin/agent-nodejs/blob/d9a68f8/packages/datasource-toolkit/src/utils/record.ts#L6)
