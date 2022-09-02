@@ -31,7 +31,7 @@
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/collection.ts:12](https://github.com/ForestAdmin/agent-nodejs/blob/d9a68f8/packages/datasource-toolkit/src/interfaces/collection.ts#L12)
+[packages/datasource-toolkit/src/interfaces/collection.ts:12](https://github.com/ForestAdmin/agent-nodejs/blob/367ed0f/packages/datasource-toolkit/src/interfaces/collection.ts#L12)
 
 ___
 
@@ -45,7 +45,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/collection.ts:13](https://github.com/ForestAdmin/agent-nodejs/blob/d9a68f8/packages/datasource-toolkit/src/interfaces/collection.ts#L13)
+[packages/datasource-toolkit/src/interfaces/collection.ts:13](https://github.com/ForestAdmin/agent-nodejs/blob/367ed0f/packages/datasource-toolkit/src/interfaces/collection.ts#L13)
 
 ## Methods
 
@@ -65,7 +65,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/collection.ts:16](https://github.com/ForestAdmin/agent-nodejs/blob/d9a68f8/packages/datasource-toolkit/src/interfaces/collection.ts#L16)
+[packages/datasource-toolkit/src/interfaces/collection.ts:16](https://github.com/ForestAdmin/agent-nodejs/blob/367ed0f/packages/datasource-toolkit/src/interfaces/collection.ts#L16)
 
 ___
 
@@ -85,7 +85,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/collection.ts:15](https://github.com/ForestAdmin/agent-nodejs/blob/d9a68f8/packages/datasource-toolkit/src/interfaces/collection.ts#L15)
+[packages/datasource-toolkit/src/interfaces/collection.ts:15](https://github.com/ForestAdmin/agent-nodejs/blob/367ed0f/packages/datasource-toolkit/src/interfaces/collection.ts#L15)
 
 ___
 
@@ -106,4 +106,4 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/collection.ts:18](https://github.com/ForestAdmin/agent-nodejs/blob/d9a68f8/packages/datasource-toolkit/src/interfaces/collection.ts#L18)
+[packages/datasource-toolkit/src/interfaces/collection.ts:18](https://github.com/ForestAdmin/agent-nodejs/blob/367ed0f/packages/datasource-toolkit/src/interfaces/collection.ts#L18)
