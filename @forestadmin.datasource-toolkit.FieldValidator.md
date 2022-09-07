@@ -10,7 +10,6 @@
 
 ### Methods
 
-- [checkEnumValue](../wiki/@forestadmin.datasource-toolkit.FieldValidator#checkenumvalue-1)
 - [validate](../wiki/@forestadmin.datasource-toolkit.FieldValidator#validate-1)
 - [validateValue](../wiki/@forestadmin.datasource-toolkit.FieldValidator#validatevalue-1)
 
@@ -21,28 +20,6 @@
 • **new FieldValidator**()
 
 ## Methods
-
-### checkEnumValue
-
-▸ `Static` **checkEnumValue**(`type`, `columnSchema`, `enumValue`): `void`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `type` | [`PrimitiveTypes`](../wiki/@forestadmin.datasource-toolkit#primitivetypes-1) \| `ValidationTypes` |
-| `columnSchema` | [`ColumnSchema`](../wiki/@forestadmin.datasource-toolkit#columnschema-1) |
-| `enumValue` | `unknown` |
-
-#### Returns
-
-`void`
-
-#### Defined in
-
-[packages/datasource-toolkit/src/validation/field.ts:77](https://github.com/ForestAdmin/agent-nodejs/blob/4adb3a2/packages/datasource-toolkit/src/validation/field.ts#L77)
-
-___
 
 ### validate
 
@@ -62,7 +39,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/validation/field.ts:8](https://github.com/ForestAdmin/agent-nodejs/blob/4adb3a2/packages/datasource-toolkit/src/validation/field.ts#L8)
+[packages/datasource-toolkit/src/validation/field.ts:8](https://github.com/ForestAdmin/agent-nodejs/blob/9fb6194/packages/datasource-toolkit/src/validation/field.ts#L8)
 
 ___
 
@@ -77,7 +54,7 @@ ___
 | `field` | `string` |
 | `schema` | [`ColumnSchema`](../wiki/@forestadmin.datasource-toolkit#columnschema-1) |
 | `value` | `unknown` |
-| `allowedTypes?` | readonly ([`PrimitiveTypes`](../wiki/@forestadmin.datasource-toolkit#primitivetypes-1) \| `ValidationTypes`)[] |
+| `allowedTypes` | readonly ([`PrimitiveTypes`](../wiki/@forestadmin.datasource-toolkit#primitivetypes-1) \| `ValidationTypes`)[] |
 
 #### Returns
 
@@ -85,4 +62,4 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/validation/field.ts:49](https://github.com/ForestAdmin/agent-nodejs/blob/4adb3a2/packages/datasource-toolkit/src/validation/field.ts#L49)
+[packages/datasource-toolkit/src/validation/field.ts:54](https://github.com/ForestAdmin/agent-nodejs/blob/9fb6194/packages/datasource-toolkit/src/validation/field.ts#L54)
