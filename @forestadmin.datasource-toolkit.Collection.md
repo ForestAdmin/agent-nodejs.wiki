@@ -36,7 +36,7 @@
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/collection.ts:22](https://github.com/ForestAdmin/agent-nodejs/blob/1c00029/packages/datasource-toolkit/src/interfaces/collection.ts#L22)
+[packages/datasource-toolkit/src/interfaces/collection.ts:22](https://github.com/ForestAdmin/agent-nodejs/blob/5e1cd85/packages/datasource-toolkit/src/interfaces/collection.ts#L22)
 
 ___
 
@@ -50,7 +50,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/collection.ts:23](https://github.com/ForestAdmin/agent-nodejs/blob/1c00029/packages/datasource-toolkit/src/interfaces/collection.ts#L23)
+[packages/datasource-toolkit/src/interfaces/collection.ts:23](https://github.com/ForestAdmin/agent-nodejs/blob/5e1cd85/packages/datasource-toolkit/src/interfaces/collection.ts#L23)
 
 ___
 
@@ -64,7 +64,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/collection.ts:24](https://github.com/ForestAdmin/agent-nodejs/blob/1c00029/packages/datasource-toolkit/src/interfaces/collection.ts#L24)
+[packages/datasource-toolkit/src/interfaces/collection.ts:24](https://github.com/ForestAdmin/agent-nodejs/blob/5e1cd85/packages/datasource-toolkit/src/interfaces/collection.ts#L24)
 
 ## Methods
 
@@ -87,7 +87,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/collection.ts:48](https://github.com/ForestAdmin/agent-nodejs/blob/1c00029/packages/datasource-toolkit/src/interfaces/collection.ts#L48)
+[packages/datasource-toolkit/src/interfaces/collection.ts:48](https://github.com/ForestAdmin/agent-nodejs/blob/5e1cd85/packages/datasource-toolkit/src/interfaces/collection.ts#L48)
 
 ___
 
@@ -108,7 +108,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/collection.ts:40](https://github.com/ForestAdmin/agent-nodejs/blob/1c00029/packages/datasource-toolkit/src/interfaces/collection.ts#L40)
+[packages/datasource-toolkit/src/interfaces/collection.ts:40](https://github.com/ForestAdmin/agent-nodejs/blob/5e1cd85/packages/datasource-toolkit/src/interfaces/collection.ts#L40)
 
 ___
 
@@ -129,7 +129,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/collection.ts:46](https://github.com/ForestAdmin/agent-nodejs/blob/1c00029/packages/datasource-toolkit/src/interfaces/collection.ts#L46)
+[packages/datasource-toolkit/src/interfaces/collection.ts:46](https://github.com/ForestAdmin/agent-nodejs/blob/5e1cd85/packages/datasource-toolkit/src/interfaces/collection.ts#L46)
 
 ___
 
@@ -152,7 +152,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/collection.ts:26](https://github.com/ForestAdmin/agent-nodejs/blob/1c00029/packages/datasource-toolkit/src/interfaces/collection.ts#L26)
+[packages/datasource-toolkit/src/interfaces/collection.ts:26](https://github.com/ForestAdmin/agent-nodejs/blob/5e1cd85/packages/datasource-toolkit/src/interfaces/collection.ts#L26)
 
 ___
 
@@ -175,7 +175,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/collection.ts:33](https://github.com/ForestAdmin/agent-nodejs/blob/1c00029/packages/datasource-toolkit/src/interfaces/collection.ts#L33)
+[packages/datasource-toolkit/src/interfaces/collection.ts:33](https://github.com/ForestAdmin/agent-nodejs/blob/5e1cd85/packages/datasource-toolkit/src/interfaces/collection.ts#L33)
 
 ___
 
@@ -197,7 +197,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/collection.ts:42](https://github.com/ForestAdmin/agent-nodejs/blob/1c00029/packages/datasource-toolkit/src/interfaces/collection.ts#L42)
+[packages/datasource-toolkit/src/interfaces/collection.ts:42](https://github.com/ForestAdmin/agent-nodejs/blob/5e1cd85/packages/datasource-toolkit/src/interfaces/collection.ts#L42)
 
 ___
 
@@ -219,4 +219,4 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/interfaces/collection.ts:44](https://github.com/ForestAdmin/agent-nodejs/blob/1c00029/packages/datasource-toolkit/src/interfaces/collection.ts#L44)
+[packages/datasource-toolkit/src/interfaces/collection.ts:44](https://github.com/ForestAdmin/agent-nodejs/blob/5e1cd85/packages/datasource-toolkit/src/interfaces/collection.ts#L44)
