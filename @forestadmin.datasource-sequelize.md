@@ -30,4 +30,4 @@
 
 #### Defined in
 
-[packages/datasource-sequelize/src/index.ts:10](https://github.com/ForestAdmin/agent-nodejs/blob/7608f0a/packages/datasource-sequelize/src/index.ts#L10)
+[packages/datasource-sequelize/src/index.ts:10](https://github.com/ForestAdmin/agent-nodejs/blob/ee2a663/packages/datasource-sequelize/src/index.ts#L10)
