@@ -65,7 +65,7 @@
 
 #### Defined in
 
-[packages/datasource-toolkit/src/decorators/datasource-decorator.ts:22](https://github.com/ForestAdmin/agent-nodejs/blob/8bc6fb3/packages/datasource-toolkit/src/decorators/datasource-decorator.ts#L22)
+[packages/datasource-toolkit/src/decorators/datasource-decorator.ts:22](https://github.com/ForestAdmin/agent-nodejs/blob/48b7271/packages/datasource-toolkit/src/decorators/datasource-decorator.ts#L22)
 
 ## Properties
 
@@ -83,7 +83,7 @@
 
 #### Defined in
 
-[packages/datasource-toolkit/src/base-datasource.ts:7](https://github.com/ForestAdmin/agent-nodejs/blob/8bc6fb3/packages/datasource-toolkit/src/base-datasource.ts#L7)
+[packages/datasource-toolkit/src/base-datasource.ts:7](https://github.com/ForestAdmin/agent-nodejs/blob/48b7271/packages/datasource-toolkit/src/base-datasource.ts#L7)
 
 ___
 
@@ -93,7 +93,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/decorators/datasource-decorator.ts:14](https://github.com/ForestAdmin/agent-nodejs/blob/8bc6fb3/packages/datasource-toolkit/src/decorators/datasource-decorator.ts#L14)
+[packages/datasource-toolkit/src/decorators/datasource-decorator.ts:14](https://github.com/ForestAdmin/agent-nodejs/blob/48b7271/packages/datasource-toolkit/src/decorators/datasource-decorator.ts#L14)
 
 ## Accessors
 
@@ -111,7 +111,7 @@ BaseDataSource.collections
 
 #### Defined in
 
-[packages/datasource-toolkit/src/base-datasource.ts:9](https://github.com/ForestAdmin/agent-nodejs/blob/8bc6fb3/packages/datasource-toolkit/src/base-datasource.ts#L9)
+[packages/datasource-toolkit/src/base-datasource.ts:9](https://github.com/ForestAdmin/agent-nodejs/blob/48b7271/packages/datasource-toolkit/src/base-datasource.ts#L9)
 
 ___
 
@@ -129,7 +129,7 @@ BaseDataSource.schema
 
 #### Defined in
 
-[packages/datasource-toolkit/src/decorators/datasource-decorator.ts:18](https://github.com/ForestAdmin/agent-nodejs/blob/8bc6fb3/packages/datasource-toolkit/src/decorators/datasource-decorator.ts#L18)
+[packages/datasource-toolkit/src/decorators/datasource-decorator.ts:18](https://github.com/ForestAdmin/agent-nodejs/blob/48b7271/packages/datasource-toolkit/src/decorators/datasource-decorator.ts#L18)
 
 ## Methods
 
@@ -153,7 +153,7 @@ BaseDataSource.schema
 
 #### Defined in
 
-[packages/datasource-toolkit/src/base-datasource.ts:25](https://github.com/ForestAdmin/agent-nodejs/blob/8bc6fb3/packages/datasource-toolkit/src/base-datasource.ts#L25)
+[packages/datasource-toolkit/src/base-datasource.ts:25](https://github.com/ForestAdmin/agent-nodejs/blob/48b7271/packages/datasource-toolkit/src/base-datasource.ts#L25)
 
 ___
 
@@ -177,7 +177,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/base-datasource.ts:17](https://github.com/ForestAdmin/agent-nodejs/blob/8bc6fb3/packages/datasource-toolkit/src/base-datasource.ts#L17)
+[packages/datasource-toolkit/src/base-datasource.ts:17](https://github.com/ForestAdmin/agent-nodejs/blob/48b7271/packages/datasource-toolkit/src/base-datasource.ts#L17)
 
 ___
 
@@ -202,4 +202,4 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/decorators/datasource-decorator.ts:41](https://github.com/ForestAdmin/agent-nodejs/blob/8bc6fb3/packages/datasource-toolkit/src/decorators/datasource-decorator.ts#L41)
+[packages/datasource-toolkit/src/decorators/datasource-decorator.ts:41](https://github.com/ForestAdmin/agent-nodejs/blob/48b7271/packages/datasource-toolkit/src/decorators/datasource-decorator.ts#L41)
