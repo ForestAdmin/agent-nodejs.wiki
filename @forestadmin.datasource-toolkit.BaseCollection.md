@@ -49,7 +49,7 @@
 
 #### Defined in
 
-[packages/datasource-toolkit/src/base-collection.ts:16](https://github.com/ForestAdmin/agent-nodejs/blob/6103fc4/packages/datasource-toolkit/src/base-collection.ts#L16)
+[packages/datasource-toolkit/src/base-collection.ts:16](https://github.com/ForestAdmin/agent-nodejs/blob/4fba9e3/packages/datasource-toolkit/src/base-collection.ts#L16)
 
 ## Properties
 
@@ -63,7 +63,7 @@
 
 #### Defined in
 
-[packages/datasource-toolkit/src/base-collection.ts:12](https://github.com/ForestAdmin/agent-nodejs/blob/6103fc4/packages/datasource-toolkit/src/base-collection.ts#L12)
+[packages/datasource-toolkit/src/base-collection.ts:12](https://github.com/ForestAdmin/agent-nodejs/blob/4fba9e3/packages/datasource-toolkit/src/base-collection.ts#L12)
 
 ___
 
@@ -77,7 +77,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/base-collection.ts:13](https://github.com/ForestAdmin/agent-nodejs/blob/6103fc4/packages/datasource-toolkit/src/base-collection.ts#L13)
+[packages/datasource-toolkit/src/base-collection.ts:13](https://github.com/ForestAdmin/agent-nodejs/blob/4fba9e3/packages/datasource-toolkit/src/base-collection.ts#L13)
 
 ___
 
@@ -91,7 +91,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/base-collection.ts:14](https://github.com/ForestAdmin/agent-nodejs/blob/6103fc4/packages/datasource-toolkit/src/base-collection.ts#L14)
+[packages/datasource-toolkit/src/base-collection.ts:14](https://github.com/ForestAdmin/agent-nodejs/blob/4fba9e3/packages/datasource-toolkit/src/base-collection.ts#L14)
 
 ## Methods
 
@@ -112,7 +112,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/base-collection.ts:28](https://github.com/ForestAdmin/agent-nodejs/blob/6103fc4/packages/datasource-toolkit/src/base-collection.ts#L28)
+[packages/datasource-toolkit/src/base-collection.ts:28](https://github.com/ForestAdmin/agent-nodejs/blob/4fba9e3/packages/datasource-toolkit/src/base-collection.ts#L28)
 
 ___
 
@@ -133,7 +133,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/base-collection.ts:36](https://github.com/ForestAdmin/agent-nodejs/blob/6103fc4/packages/datasource-toolkit/src/base-collection.ts#L36)
+[packages/datasource-toolkit/src/base-collection.ts:36](https://github.com/ForestAdmin/agent-nodejs/blob/4fba9e3/packages/datasource-toolkit/src/base-collection.ts#L36)
 
 ___
 
@@ -153,7 +153,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/base-collection.ts:44](https://github.com/ForestAdmin/agent-nodejs/blob/6103fc4/packages/datasource-toolkit/src/base-collection.ts#L44)
+[packages/datasource-toolkit/src/base-collection.ts:44](https://github.com/ForestAdmin/agent-nodejs/blob/4fba9e3/packages/datasource-toolkit/src/base-collection.ts#L44)
 
 ___
 
@@ -173,7 +173,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/base-collection.ts:50](https://github.com/ForestAdmin/agent-nodejs/blob/6103fc4/packages/datasource-toolkit/src/base-collection.ts#L50)
+[packages/datasource-toolkit/src/base-collection.ts:50](https://github.com/ForestAdmin/agent-nodejs/blob/4fba9e3/packages/datasource-toolkit/src/base-collection.ts#L50)
 
 ___
 
@@ -200,7 +200,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/base-collection.ts:74](https://github.com/ForestAdmin/agent-nodejs/blob/6103fc4/packages/datasource-toolkit/src/base-collection.ts#L74)
+[packages/datasource-toolkit/src/base-collection.ts:74](https://github.com/ForestAdmin/agent-nodejs/blob/4fba9e3/packages/datasource-toolkit/src/base-collection.ts#L74)
 
 ___
 
@@ -225,7 +225,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/base-collection.ts:62](https://github.com/ForestAdmin/agent-nodejs/blob/6103fc4/packages/datasource-toolkit/src/base-collection.ts#L62)
+[packages/datasource-toolkit/src/base-collection.ts:62](https://github.com/ForestAdmin/agent-nodejs/blob/4fba9e3/packages/datasource-toolkit/src/base-collection.ts#L62)
 
 ___
 
@@ -250,7 +250,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/base-collection.ts:72](https://github.com/ForestAdmin/agent-nodejs/blob/6103fc4/packages/datasource-toolkit/src/base-collection.ts#L72)
+[packages/datasource-toolkit/src/base-collection.ts:72](https://github.com/ForestAdmin/agent-nodejs/blob/4fba9e3/packages/datasource-toolkit/src/base-collection.ts#L72)
 
 ___
 
@@ -264,7 +264,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/base-collection.ts:54](https://github.com/ForestAdmin/agent-nodejs/blob/6103fc4/packages/datasource-toolkit/src/base-collection.ts#L54)
+[packages/datasource-toolkit/src/base-collection.ts:54](https://github.com/ForestAdmin/agent-nodejs/blob/4fba9e3/packages/datasource-toolkit/src/base-collection.ts#L54)
 
 ___
 
@@ -278,7 +278,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/base-collection.ts:58](https://github.com/ForestAdmin/agent-nodejs/blob/6103fc4/packages/datasource-toolkit/src/base-collection.ts#L58)
+[packages/datasource-toolkit/src/base-collection.ts:58](https://github.com/ForestAdmin/agent-nodejs/blob/4fba9e3/packages/datasource-toolkit/src/base-collection.ts#L58)
 
 ___
 
@@ -303,7 +303,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/base-collection.ts:81](https://github.com/ForestAdmin/agent-nodejs/blob/6103fc4/packages/datasource-toolkit/src/base-collection.ts#L81)
+[packages/datasource-toolkit/src/base-collection.ts:81](https://github.com/ForestAdmin/agent-nodejs/blob/4fba9e3/packages/datasource-toolkit/src/base-collection.ts#L81)
 
 ___
 
@@ -321,7 +321,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/base-collection.ts:89](https://github.com/ForestAdmin/agent-nodejs/blob/6103fc4/packages/datasource-toolkit/src/base-collection.ts#L89)
+[packages/datasource-toolkit/src/base-collection.ts:89](https://github.com/ForestAdmin/agent-nodejs/blob/4fba9e3/packages/datasource-toolkit/src/base-collection.ts#L89)
 
 ___
 
@@ -347,7 +347,7 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/base-collection.ts:64](https://github.com/ForestAdmin/agent-nodejs/blob/6103fc4/packages/datasource-toolkit/src/base-collection.ts#L64)
+[packages/datasource-toolkit/src/base-collection.ts:64](https://github.com/ForestAdmin/agent-nodejs/blob/4fba9e3/packages/datasource-toolkit/src/base-collection.ts#L64)
 
 ___
 
@@ -373,4 +373,4 @@ ___
 
 #### Defined in
 
-[packages/datasource-toolkit/src/base-collection.ts:70](https://github.com/ForestAdmin/agent-nodejs/blob/6103fc4/packages/datasource-toolkit/src/base-collection.ts#L70)
+[packages/datasource-toolkit/src/base-collection.ts:70](https://github.com/ForestAdmin/agent-nodejs/blob/4fba9e3/packages/datasource-toolkit/src/base-collection.ts#L70)
