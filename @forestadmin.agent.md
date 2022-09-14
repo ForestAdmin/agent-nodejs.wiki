@@ -27,9 +27,7 @@ Options to configure behavior of an agent's forestadmin driver
 
 | Name | Type |
 | :------ | :------ |
-| `agentUrl` | `string` |
 | `authSecret` | `string` |
-| `clientId?` | `string` \| ``null`` |
 | `customizeErrorMessage?` | (`error`: `Error`) => `string` \| ``null`` \| ``null`` |
 | `envSecret` | `string` |
 | `forestServerUrl?` | `string` |
@@ -44,7 +42,7 @@ Options to configure behavior of an agent's forestadmin driver
 
 #### Defined in
 
-[packages/agent/src/types.ts:4](https://github.com/ForestAdmin/agent-nodejs/blob/4fba9e3/packages/agent/src/types.ts#L4)
+[packages/agent/src/types.ts:4](https://github.com/ForestAdmin/agent-nodejs/blob/39d6ac7/packages/agent/src/types.ts#L4)
 
 ## Functions
 
@@ -70,4 +68,4 @@ Options to configure behavior of an agent's forestadmin driver
 
 #### Defined in
 
-[packages/agent/src/index.ts:10](https://github.com/ForestAdmin/agent-nodejs/blob/4fba9e3/packages/agent/src/index.ts#L10)
+[packages/agent/src/index.ts:10](https://github.com/ForestAdmin/agent-nodejs/blob/39d6ac7/packages/agent/src/index.ts#L10)
